@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Italian）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Impostazioni di ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Impostazioni</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Generale</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Coperchio</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Informazioni</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher non è in esecuzione</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>L&apos;impostazione del coperchio e NumLock non verranno cambiati. Le impostazioni sono salvate e verranno usate all&apos;avvio.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Avvia</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Errore</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Impossibile salvare le impostazioni. Controlla il log.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Impossibile inviare la richiesta a ClamshellWatcher. Assicurati che sia in esecuzione.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Impossibile avviare ClamshellWatcher. Controlla il log.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Sconosciuto</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Sì</value></data>
+  <data name="Common_No" xml:space="preserve"><value>No</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Attivato</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Disattivato</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Attivato</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Disattivato</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Annulla</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Predefinita di sistema</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (batteria)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS o simile</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Aperto</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Chiuso</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Non fare nulla</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Sospensione</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Ibernazione</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Arresta il sistema</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Sconosciuto ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (principale)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Schermo esterno</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Schermo esterno ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Schermo esterno</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Sì ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Alimentazione / Coperchio</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Alimentazione: {0} / Coperchio: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Sconosciuto perché ClamshellWatcher non è in esecuzione.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Impossibile leggere lo stato.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (in esecuzione)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (in pausa)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>In pausa</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Ripreso</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Schermo esterno: {0} / Alimentazione: {1} / Coperchio: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Quando chiudo il coperchio (alimentazione da rete): {0} (tua impostazione: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Impossibile modificare: autorizzazioni insufficienti</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Stato</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Funzionalità</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Comportamento</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Impostazioni aggiuntive</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Sospendi</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>In pausa</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Interrompe il cambio dell&apos;impostazione del coperchio e di NumLock. L&apos;impostazione del coperchio torna alla tua impostazione.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>L&apos;impostazione del coperchio e NumLock non vengono cambiati. L&apos;impostazione del coperchio resta sulla tua impostazione.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Sospendi</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Riprendi</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Quando chiudo il coperchio (alimentazione da rete): {0} (tua impostazione: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Esegui all&apos;avvio</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Avvia ClamshellWatcher quando accedi.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Impossibile modificare perché ClamshellWatcher non è in esecuzione.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>L&apos;attività di avvio non è registrata oppure non è possibile leggerne lo stato.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Lingua</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Riapri la finestra delle impostazioni per applicare la lingua. Le notifiche e la Jump List cambiano subito.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Riapri</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Esci da ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Ripristina la tua impostazione del coperchio, quindi esce. Verrà riavviato al prossimo accesso.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Esci</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Ripristina tutte le impostazioni predefinite</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Cancella le impostazioni del coperchio, di NumLock e dei monitor e torna allo stato iniziale. Riprende anche se in pausa.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Reimposta</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Reimpostare tutte le impostazioni?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Le impostazioni del coperchio, di NumLock e dei monitor verranno riportate ai valori predefiniti. L&apos;operazione non può essere annullata.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Mentre è collegato uno schermo esterno, imposta &quot;Quando chiudo il coperchio&quot; (alimentazione da rete) su &quot;Non fare nulla&quot;.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Cambia l&apos;impostazione del coperchio</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Mentre è collegato uno schermo esterno, imposta &quot;Quando chiudo il coperchio&quot; (alimentazione da rete) su &quot;Non fare nulla&quot;. Ripristina la tua impostazione quando lo schermo viene scollegato.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Quando chiudo il coperchio (alimentazione da rete)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>La tua impostazione</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Valore ripristinato quando non è collegato alcuno schermo esterno. Se lo modifichi nelle impostazioni di Windows, viene aggiornato anche qui.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Non modificato per autorizzazioni insufficienti. Assicurati di aver eseguito l&apos;accesso con un account amministratore.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>In pausa: la tua impostazione viene mantenuta.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Questa funzionalità è disattivata: la tua impostazione viene mantenuta.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Come funziona</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Viene modificato solo il valore &quot;Alimentazione da rete&quot; della combinazione per il risparmio di energia attiva. L&apos;impostazione a batteria non viene mai toccata.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Se lo schermo esterno viene scollegato con il coperchio chiuso, ClamshellWatcher esegue ciò che Windows farebbe alla chiusura del coperchio (sospensione o ibernazione). Non arresta mai il sistema.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Cambia NumLock in base ai monitor collegati.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Cambia NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Cambia NumLock in base ai monitor collegati. Cambia solo quando cambiano i monitor collegati e all&apos;avvio, alla ripresa e allo sblocco.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Stato attuale di NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>In pausa: NumLock non viene cambiato.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Questa funzionalità è disattivata: NumLock non viene cambiato.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Valori predefiniti</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Quando è collegato un monitor esterno</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Usato quando né la combinazione né alcun singolo monitor ha un&apos;impostazione.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Quando non è collegato alcun monitor esterno</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;Ripristina stato precedente&quot; riporta NumLock allo stato in cui era subito prima del collegamento di un monitor esterno.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Non cambiare</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Ripristina stato precedente</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Non impostato (segui altre impostazioni)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Monitor collegati</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Ordine di ricerca: impostazione della combinazione → impostazione del singolo monitor (prima lo schermo principale) → valore predefinito.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Nessun monitor esterno collegato</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Segue l&apos;impostazione &quot;Quando non è collegato alcun monitor esterno&quot; ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Impostazione in uso</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Questa combinazione</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Modello {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Impostazioni salvate</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Impostazioni per monitor e combinazioni non collegati al momento. Quelli collegati possono essere modificati sopra.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Nessuna impostazione per monitor scollegati</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Se configuri un altro monitor, potrai modificarne o eliminarne l&apos;impostazione qui dopo averlo scollegato.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Combinazione: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} monitor</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Elimina questa impostazione</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Impostazione senza monitor esterno</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Impostazione della combinazione &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Impostazione di &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Impostazione di &quot;{0}&quot; (corrispondenza per modello)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Predefinito con monitor collegato</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Mentre è collegato uno schermo esterno, imposta &quot;Quando chiudo il coperchio&quot; (alimentazione da rete) su &quot;Non fare nulla&quot;. Può anche cambiare NumLock in base ai monitor collegati.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Versione: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Codice sorgente</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>File</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Apri cartella dei log</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Apri cartella delle impostazioni</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Sospendi</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Sospendi il cambio dell&apos;impostazione del coperchio e di NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Riprendi</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Riprendi il cambio dell&apos;impostazione del coperchio e di NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Mostra stato</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Mostra lo stato attuale in una notifica</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Apri impostazioni</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Apri le impostazioni di ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher non è in esecuzione</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Avvialo da ClamshellWatcher nel menu Start.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Impossibile modificare l&apos;impostazione del coperchio</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Autorizzazioni insufficienti. Assicurati di aver eseguito l&apos;accesso con un account amministratore.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Arresto non eseguito</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;Quando chiudo il coperchio&quot; è impostato su &quot;Arresta il sistema&quot;, quindi l&apos;operazione non è stata eseguita automaticamente.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Impossibile attivare l&apos;ibernazione. Assicurati che l&apos;ibernazione non sia disattivata.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Impossibile attivare la sospensione o l&apos;ibernazione. Controlla il log.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Impossibile modificare &quot;Esegui all&apos;avvio&quot;</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Autorizzazioni insufficienti oppure l&apos;attività non è registrata. Assicurati di aver eseguito l&apos;accesso con un account amministratore.</value></data>
+</root>

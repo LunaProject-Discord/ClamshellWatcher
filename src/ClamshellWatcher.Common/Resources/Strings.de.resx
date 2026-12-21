@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（German）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher-Einstellungen</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Einstellungen</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Allgemein</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Deckel</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Info</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher wird nicht ausgeführt</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Die Deckeleinstellung und NumLock werden nicht umgeschaltet. Ihre Einstellungen sind gespeichert und werden beim Start verwendet.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Starten</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Fehler</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Die Einstellungen konnten nicht gespeichert werden. Überprüfen Sie das Protokoll.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Die Anforderung konnte nicht an ClamshellWatcher gesendet werden. Stellen Sie sicher, dass es ausgeführt wird.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>ClamshellWatcher konnte nicht gestartet werden. Überprüfen Sie das Protokoll.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Unbekannt</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Ja</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Nein</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Ein</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Aus</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Ein</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Aus</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Systemstandard</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (Akku)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS o. Ä.</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Geöffnet</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Geschlossen</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Nichts unternehmen</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Energie sparen</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Ruhezustand</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Herunterfahren</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Unbekannt ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (Hauptanzeige)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Externe Anzeige</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Externe Anzeige ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Externe Anzeige</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Ja ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Stromversorgung / Deckel</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Stromversorgung: {0} / Deckel: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Unbekannt, da ClamshellWatcher nicht ausgeführt wird.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Der Status konnte nicht gelesen werden.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (aktiv)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (angehalten)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Angehalten</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Fortgesetzt</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Externe Anzeige: {0} / Stromversorgung: {1} / Deckel: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Beim Schließen des Deckels (Netzbetrieb): {0} (Ihre Einstellung: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Kann nicht geändert werden: unzureichende Berechtigungen</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Status</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Funktionen</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Verhalten</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Weitere Einstellungen</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Anhalten</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Angehalten</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Beendet das Umschalten der Deckeleinstellung und von NumLock. Die Deckeleinstellung wird auf Ihre Einstellung zurückgesetzt.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Die Deckeleinstellung und NumLock werden nicht umgeschaltet. Die Deckeleinstellung bleibt bei Ihrer Einstellung.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Anhalten</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Fortsetzen</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Beim Schließen des Deckels (Netzbetrieb): {0} (Ihre Einstellung: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Beim Start ausführen</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Startet ClamshellWatcher, wenn Sie sich anmelden.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Kann nicht geändert werden, da ClamshellWatcher nicht ausgeführt wird.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Die Startaufgabe ist nicht registriert, oder ihr Status kann nicht gelesen werden.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Sprache</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Öffnen Sie das Einstellungsfenster erneut, um die Sprache anzuwenden. Benachrichtigungen und die Sprungliste ändern sich sofort.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Erneut öffnen</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>ClamshellWatcher beenden</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Setzt die Deckeleinstellung auf Ihre Einstellung zurück und wird dann beendet. Bei der nächsten Anmeldung wird es erneut gestartet.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Beenden</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Alle Einstellungen auf Standard zurücksetzen</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Löscht die Deckel-, NumLock- und Monitoreinstellungen und stellt den Ausgangszustand wieder her. Hebt auch eine Pause auf.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Zurücksetzen</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Alle Einstellungen zurücksetzen?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Die Deckel-, NumLock- und Monitoreinstellungen werden auf die Standardwerte zurückgesetzt. Dies kann nicht rückgängig gemacht werden.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Solange eine externe Anzeige angeschlossen ist, wird „Beim Schließen des Deckels“ (Netzbetrieb) auf „Nichts unternehmen“ gesetzt.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Deckeleinstellung umschalten</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Solange eine externe Anzeige angeschlossen ist, wird „Beim Schließen des Deckels“ (Netzbetrieb) auf „Nichts unternehmen“ gesetzt. Wenn die Anzeige getrennt wird, wird Ihre Einstellung wiederhergestellt.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Beim Schließen des Deckels (Netzbetrieb)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Ihre Einstellung</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Der Wert, der wiederhergestellt wird, wenn keine externe Anzeige angeschlossen ist. Wenn Sie ihn in den Windows-Einstellungen ändern, wird er hier übernommen.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Wegen unzureichender Berechtigungen nicht geändert. Stellen Sie sicher, dass Sie mit einem Administratorkonto angemeldet sind.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Angehalten, daher bleibt Ihre Einstellung erhalten.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Diese Funktion ist deaktiviert, daher bleibt Ihre Einstellung erhalten.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Funktionsweise</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Nur der Wert für „Netzbetrieb“ des aktiven Energiesparplans wird geändert. Die Einstellung für Akkubetrieb wird nie verändert.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Wird die externe Anzeige bei geschlossenem Deckel getrennt, führt ClamshellWatcher aus, was Windows beim Schließen des Deckels tun würde (Energie sparen oder Ruhezustand). Heruntergefahren wird nie.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Schaltet NumLock passend zu den angeschlossenen Monitoren um.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>NumLock umschalten</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Schaltet NumLock passend zu den angeschlossenen Monitoren um. Umgeschaltet wird nur, wenn sich die angeschlossenen Monitore ändern, sowie beim Start, beim Reaktivieren und beim Entsperren.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Aktueller NumLock-Status</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Angehalten, daher wird NumLock nicht umgeschaltet.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Diese Funktion ist deaktiviert, daher wird NumLock nicht umgeschaltet.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Standardwerte</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Wenn ein externer Monitor angeschlossen ist</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Wird verwendet, wenn weder für die Kombination noch für einen einzelnen Monitor eine Einstellung vorhanden ist.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Wenn kein externer Monitor angeschlossen ist</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>„Vorherigen Zustand wiederherstellen“ setzt NumLock auf den Zustand direkt vor dem Anschließen eines externen Monitors zurück.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Nicht ändern</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Vorherigen Zustand wiederherstellen</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Nicht festgelegt (anderen Einstellungen folgen)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Angeschlossene Monitore</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Reihenfolge der Suche: Einstellung der Kombination → Einstellung des einzelnen Monitors (Hauptanzeige zuerst) → Standardwert.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Kein externer Monitor angeschlossen</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Folgt der Einstellung „Wenn kein externer Monitor angeschlossen ist“ ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Verwendete Einstellung</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Diese Kombination</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Modell {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Gespeicherte Einstellungen</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Einstellungen für Monitore und Kombinationen, die derzeit nicht angeschlossen sind. Angeschlossene können oben geändert werden.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Keine Einstellungen für getrennte Monitore</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Wenn Sie einen anderen Monitor einrichten, können Sie dessen Einstellung hier ändern oder löschen, nachdem Sie ihn getrennt haben.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Kombination: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} Monitore</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Diese Einstellung löschen</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Einstellung ohne externen Monitor</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Einstellung für Kombination „{0}“</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Einstellung für „{0}“</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Einstellung für „{0}“ (über Modell zugeordnet)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Standard bei angeschlossenem Monitor</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Solange eine externe Anzeige angeschlossen ist, wird „Beim Schließen des Deckels“ (Netzbetrieb) auf „Nichts unternehmen“ gesetzt. Außerdem kann NumLock passend zu den angeschlossenen Monitoren umgeschaltet werden.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Quellcode</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Dateien</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Protokollordner öffnen</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Einstellungsordner öffnen</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Anhalten</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Umschalten der Deckeleinstellung und von NumLock anhalten</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Fortsetzen</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Umschalten der Deckeleinstellung und von NumLock fortsetzen</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Status anzeigen</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Aktuellen Status in einer Benachrichtigung anzeigen</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Einstellungen öffnen</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>ClamshellWatcher-Einstellungen öffnen</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher wird nicht ausgeführt</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Starten Sie es über ClamshellWatcher im Startmenü.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Deckeleinstellung kann nicht geändert werden</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Unzureichende Berechtigungen. Stellen Sie sicher, dass Sie mit einem Administratorkonto angemeldet sind.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Nicht heruntergefahren</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>„Beim Schließen des Deckels“ ist auf „Herunterfahren“ festgelegt, daher wurde dies nicht automatisch ausgeführt.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Ruhezustand nicht möglich. Stellen Sie sicher, dass der Ruhezustand nicht deaktiviert ist.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Weder Energie sparen noch Ruhezustand war möglich. Überprüfen Sie das Protokoll.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>„Beim Start ausführen“ konnte nicht geändert werden</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Unzureichende Berechtigungen, oder die Aufgabe ist nicht registriert. Stellen Sie sicher, dass Sie mit einem Administratorkonto angemeldet sind.</value></data>
+</root>

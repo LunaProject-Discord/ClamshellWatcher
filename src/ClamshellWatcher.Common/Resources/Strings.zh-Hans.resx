@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Chinese (Simplified)）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher 设置</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>设置</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>常规</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>盖子</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>关于</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher 未运行</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>盖子设置和 NumLock 不会切换。你的设置已保存，将在启动后使用。</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>启动</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>错误</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>无法保存设置。请检查日志。</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>无法向 ClamshellWatcher 发送请求。请确认它正在运行。</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>无法启动 ClamshellWatcher。请检查日志。</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>有</value></data>
+  <data name="Common_No" xml:space="preserve"><value>无</value></data>
+  <data name="Common_On" xml:space="preserve"><value>开</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>关</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>开</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>关</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>系统默认值</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC（电池）</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS 等</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>打开</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>合上</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>不采取任何操作</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>睡眠</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>休眠</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>关机</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>未知（{0}）</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0}（主）</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>外部显示器</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>外部显示器（{0}）</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>外部显示器</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>有（{0} 台）</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>电源 / 盖子</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>电源: {0} / 盖子: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>ClamshellWatcher 未运行，因此无法获知。</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>无法读取状态。</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher（正在运行）</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher（已暂停）</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>已暂停</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>已继续</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>外部显示器: {0} / 电源: {1} / 盖子: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>关闭盖子时（接通电源）: {0}（你的设置: {1}）</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> ※ 权限不足，无法更改</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>状态</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>功能</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>行为</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>其他设置</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>暂停</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>已暂停</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>停止切换盖子设置和 NumLock。盖子设置将恢复为你的设置。</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>盖子设置和 NumLock 不会切换。盖子设置保持为你的设置。</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>暂停</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>继续</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>关闭盖子时（接通电源）: {0}（你的设置: {1}）</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0}（{1}: {2}）</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>启动时运行</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>登录时启动 ClamshellWatcher。</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>ClamshellWatcher 未运行，因此无法更改。</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>启动任务未注册，或无法读取其状态。</value></data>
+  <data name="General_Language" xml:space="preserve"><value>语言</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>重新打开设置窗口后将应用语言。通知和跳转列表会立即更改。</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>重新打开</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>退出 ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>将盖子设置恢复为你的设置后退出。下次登录时会再次启动。</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>退出</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>将所有设置重置为默认值</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>清除盖子、NumLock 和显示器设置，恢复到初始状态。如已暂停，也会继续运行。</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>重置</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>要重置所有设置吗？</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>盖子、NumLock 和显示器设置将恢复为默认值。此操作无法撤消。</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>连接外部显示器时，将“关闭盖子时”（接通电源）设置为“不采取任何操作”。</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>切换盖子设置</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>连接外部显示器时，将“关闭盖子时”（接通电源）设置为“不采取任何操作”。断开显示器后恢复为你的设置。</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>关闭盖子时（接通电源）</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>你的设置</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>未连接外部显示器时恢复的值。如果在 Windows 设置中更改，此处也会随之更改。</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>由于权限不足，未能更改。请确认你已使用管理员帐户登录。</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>已暂停，因此保持你的设置。</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>此功能已关闭，因此保持你的设置。</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>工作原理</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>仅更改当前电源计划的“接通电源”值。不会更改电池设置。</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>如果在盖子合上时断开外部显示器，ClamshellWatcher 将执行 Windows 在合上盖子时会执行的操作（睡眠或休眠）。但不会关机。</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>根据所连接的显示器切换 NumLock。</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>切换 NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>根据所连接的显示器切换 NumLock。仅在所连接的显示器发生变化时，以及启动、唤醒和解锁时切换。</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>当前 NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>已暂停，因此不切换 NumLock。</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>此功能已关闭，因此不切换 NumLock。</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>默认值</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>连接外部显示器时</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>当组合和单个显示器均无设置时使用。</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>未连接外部显示器时</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>“恢复之前的状态”会将 NumLock 恢复为连接外部显示器之前的状态。</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>不更改</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>恢复之前的状态</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>未设置（遵循其他设置）</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>已连接的显示器</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>按以下顺序查找：组合设置 → 单个显示器设置（优先主显示器）→ 默认值。</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>未连接外部显示器</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>遵循“未连接外部显示器时”的设置（{0}）。</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>正在使用的设置</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>此组合</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>型号 {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>已保存的设置</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>当前未连接的显示器和组合的设置。已连接的可以在上方更改。</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>没有未连接显示器的设置</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>如果为其他显示器进行了设置，断开连接后可以在此处更改或删除其设置。</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>组合: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} 台显示器</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>删除此设置</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>未连接外部显示器时的设置</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>组合“{0}”的设置</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>“{0}”的设置</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>“{0}”的设置（按型号匹配）</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>连接时的默认值</value></data>
+  <data name="About_Description" xml:space="preserve"><value>连接外部显示器时，将“关闭盖子时”（接通电源）设置为“不采取任何操作”。还可以根据所连接的显示器切换 NumLock。</value></data>
+  <data name="About_Version" xml:space="preserve"><value>版本: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>源代码</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>文件</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>打开日志文件夹</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>打开设置文件夹</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>暂停</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>暂停切换盖子设置和 NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>继续</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>继续切换盖子设置和 NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>显示状态</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>在通知中显示当前状态</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>打开设置</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>打开 ClamshellWatcher 设置</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher 未运行</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>请从“开始”菜单中的 ClamshellWatcher 启动。</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>无法更改盖子设置</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>权限不足。请确认你已使用管理员帐户登录。</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>未关机</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>“关闭盖子时”设置为“关机”，因此未自动执行。</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>无法休眠。请确认休眠未被关闭。</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>无法睡眠，也无法休眠。请检查日志。</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>无法更改“启动时运行”</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>权限不足，或任务未注册。请确认你已使用管理员帐户登录。</value></data>
+</root>

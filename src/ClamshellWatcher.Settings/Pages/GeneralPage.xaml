@@ -1,0 +1,119 @@
+<Page
+    x:Class="ClamshellWatcher.SettingsApp.Pages.GeneralPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:tk="using:CommunityToolkit.WinUI.Controls"
+    xmlns:res="using:ClamshellWatcher.Resources">
+
+    <ScrollViewer>
+        <!-- Grid を挟む。ScrollViewer の直下だと、最大幅のパネルが中央寄せのまま広がらない（ModernFlyouts と同じ）。 -->
+        <Grid>
+            <StackPanel Style="{StaticResource SettingsPagePanelStyle}">
+
+                <!-- ============================ 状態 ============================ -->
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.General_StatusHeader}" />
+
+                <tk:SettingsCard x:Name="ExternalCard" Header="{x:Bind res:Strings.Status_ExternalDisplay}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE7F4;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <TextBlock x:Name="ExternalText" />
+                </tk:SettingsCard>
+
+                <tk:SettingsCard Header="{x:Bind res:Strings.Status_PowerLid}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE83F;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <TextBlock x:Name="PowerLidText" />
+                </tk:SettingsCard>
+
+                <!-- ============================ 機能 ============================ -->
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.General_FeaturesHeader}" />
+
+                <!--
+                    設定ではなく操作なので、スイッチではなくボタンにする。
+                    ボタンの文字と説明は、今の状態に合わせて GeneralPage.xaml.cs で入れ替える。
+                -->
+                <tk:SettingsCard x:Name="PauseCard">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon x:Name="PauseIcon" Glyph="&#xE769;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <Button x:Name="PauseButton" MinWidth="120" Click="PauseButton_Click" />
+                </tk:SettingsCard>
+
+                <tk:SettingsCard x:Name="LidCard"
+                                 Header="{x:Bind res:Strings.Nav_Lid}"
+                                 IsClickEnabled="True"
+                                 Click="LidCard_Click">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE7F8;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <!-- 有効・無効はここで切り替え、カードを押すと詳しい設定のページへ移る。 -->
+                    <ToggleSwitch x:Name="LidSwitch" Toggled="LidSwitch_Toggled" />
+                </tk:SettingsCard>
+
+                <tk:SettingsCard x:Name="NumLockCard"
+                                 Header="{x:Bind res:Strings.Nav_NumLock}"
+                                 IsClickEnabled="True"
+                                 Click="NumLockCard_Click">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE765;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <ToggleSwitch x:Name="NumLockSwitch" Toggled="NumLockSwitch_Toggled" />
+                </tk:SettingsCard>
+
+                <!-- ============================ 動作設定（ModernFlyouts の「一般」と同じ並び） ============================ -->
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.General_BehaviorHeader}" />
+
+                <tk:SettingsCard x:Name="AutoStartCard" Header="{x:Bind res:Strings.General_AutoStart}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE7E8;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <ToggleSwitch x:Name="AutoStartSwitch" Toggled="AutoStartSwitch_Toggled" />
+                </tk:SettingsCard>
+
+                <tk:SettingsCard Header="{x:Bind res:Strings.General_Language}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xF2B7;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <ComboBox x:Name="LanguageBox" MinWidth="200" SelectionChanged="LanguageBox_SelectionChanged" />
+                </tk:SettingsCard>
+
+                <!--
+                    言語を変えたら、設定ウィンドウを開き直すと反映される（常駐の通知・ジャンプリストはすぐに変わる）。
+                    閉じた InfoBar も高さ 0 の要素として残り、StackPanel の間隔が余計に入るので、閉じているときは Collapsed にする。
+                -->
+                <InfoBar x:Name="LanguageRestartBar"
+                         Severity="Informational"
+                         IsClosable="False"
+                         IsOpen="False"
+                         Visibility="Collapsed"
+                         Message="{x:Bind res:Strings.General_LanguageRestart}">
+                    <InfoBar.ActionButton>
+                        <Button Content="{x:Bind res:Strings.General_LanguageRestartButton}" Click="RestartWindow_Click" />
+                    </InfoBar.ActionButton>
+                </InfoBar>
+
+                <tk:SettingsCard Header="{x:Bind res:Strings.General_Exit}"
+                                 Description="{x:Bind res:Strings.General_ExitDescription}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE711;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <Button x:Name="ExitButton" Content="{x:Bind res:Strings.General_ExitButton}" Click="Exit_Click" />
+                </tk:SettingsCard>
+
+                <!-- ============================ 追加設定 ============================ -->
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.General_AdditionalHeader}" />
+
+                <tk:SettingsCard Header="{x:Bind res:Strings.General_Reset}"
+                                 Description="{x:Bind res:Strings.General_ResetDescription}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE777;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <Button Content="{x:Bind res:Strings.General_ResetButton}" Click="Reset_Click" />
+                </tk:SettingsCard>
+
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

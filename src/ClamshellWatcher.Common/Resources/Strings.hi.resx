@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Hindi）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher सेटिंग्स</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>सेटिंग्स</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>सामान्य</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>ढक्कन</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>परिचय</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher नहीं चल रहा है</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>ढक्कन सेटिंग और NumLock नहीं बदले जाएँगे। आपकी सेटिंग्स सहेजी गई हैं और इसके शुरू होने पर उपयोग की जाएँगी।</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>प्रारंभ करें</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>त्रुटि</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>सेटिंग्स सहेजी नहीं जा सकीं। लॉग देखें।</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>ClamshellWatcher को अनुरोध नहीं भेजा जा सका। सुनिश्चित करें कि यह चल रहा है।</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>ClamshellWatcher प्रारंभ नहीं किया जा सका। लॉग देखें।</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>अज्ञात</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>हाँ</value></data>
+  <data name="Common_No" xml:space="preserve"><value>नहीं</value></data>
+  <data name="Common_On" xml:space="preserve"><value>चालू</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>बंद</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>चालू</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>बंद</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>रद्द करें</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>सिस्टम डिफ़ॉल्ट</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (बैटरी)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS या समान</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>खुला</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>बंद</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>कुछ न करें</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>स्लीप</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>हाइबरनेट</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>शट डाउन</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>अज्ञात ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (मुख्य)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>बाहरी डिस्प्ले</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>बाहरी डिस्प्ले ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>बाहरी डिस्प्ले</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>हाँ ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>पावर / ढक्कन</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>पावर: {0} / ढक्कन: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>अज्ञात, क्योंकि ClamshellWatcher नहीं चल रहा है।</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>स्थिति पढ़ी नहीं जा सकी।</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (चल रहा है)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (रोका गया)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>रोका गया</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>फिर से शुरू किया गया</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>बाहरी डिस्प्ले: {0} / पावर: {1} / ढक्कन: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>ढक्कन बंद होने पर (प्लग इन): {0} (आपकी सेटिंग: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * इसे बदला नहीं जा सकता: अपर्याप्त अनुमतियाँ</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>स्थिति</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>सुविधाएँ</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>व्यवहार</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>अतिरिक्त सेटिंग्स</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>रोकें</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>रोका गया</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>ढक्कन सेटिंग और NumLock बदलना रोकता है। ढक्कन सेटिंग आपकी सेटिंग पर वापस चली जाती है।</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>ढक्कन सेटिंग और NumLock नहीं बदले जा रहे हैं। ढक्कन सेटिंग आपकी सेटिंग पर ही रहती है।</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>रोकें</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>फिर से शुरू करें</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>ढक्कन बंद होने पर (प्लग इन): {0} (आपकी सेटिंग: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>स्टार्टअप पर चलाएँ</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>आपके साइन इन करने पर ClamshellWatcher प्रारंभ करता है।</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>बदला नहीं जा सकता, क्योंकि ClamshellWatcher नहीं चल रहा है।</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>स्टार्टअप कार्य पंजीकृत नहीं है, या उसकी स्थिति पढ़ी नहीं जा सकती।</value></data>
+  <data name="General_Language" xml:space="preserve"><value>भाषा</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>भाषा लागू करने के लिए सेटिंग्स विंडो फिर से खोलें। सूचनाएँ और जंप सूची तुरंत बदल जाती हैं।</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>फिर से खोलें</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>ClamshellWatcher से बाहर निकलें</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>ढक्कन सेटिंग को आपकी सेटिंग पर वापस लाता है, फिर बाहर निकलता है। अगली बार साइन इन करने पर यह फिर से प्रारंभ होता है।</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>बाहर निकलें</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>सभी सेटिंग्स को डिफ़ॉल्ट पर रीसेट करें</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>ढक्कन, NumLock और मॉनिटर सेटिंग्स साफ़ करता है और प्रारंभिक स्थिति पर लौटता है। रोका गया हो तो फिर से शुरू भी करता है।</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>रीसेट करें</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>सभी सेटिंग्स रीसेट करें?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>ढक्कन, NumLock और मॉनिटर सेटिंग्स डिफ़ॉल्ट पर लौटा दी जाएँगी। इसे पूर्ववत नहीं किया जा सकता।</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>बाहरी डिस्प्ले कनेक्ट रहने के दौरान, &quot;जब मैं ढक्कन बंद करूँ&quot; (प्लग इन) को &quot;कुछ न करें&quot; पर सेट करता है।</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>ढक्कन सेटिंग बदलें</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>बाहरी डिस्प्ले कनेक्ट रहने के दौरान, &quot;जब मैं ढक्कन बंद करूँ&quot; (प्लग इन) को &quot;कुछ न करें&quot; पर सेट करता है। डिस्प्ले डिस्कनेक्ट होने पर इसे आपकी सेटिंग पर वापस लाता है।</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>जब मैं ढक्कन बंद करूँ (प्लग इन)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>आपकी सेटिंग</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>कोई बाहरी डिस्प्ले कनेक्ट न होने पर पुनर्स्थापित किया जाने वाला मान। यदि आप इसे Windows सेटिंग्स में बदलते हैं, तो यह भी उसके अनुसार बदलता है।</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>अपर्याप्त अनुमतियों के कारण नहीं बदला गया। सुनिश्चित करें कि आपने व्यवस्थापक खाते से साइन इन किया है।</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>रोका गया है, इसलिए आपकी सेटिंग बनी रहती है।</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>यह सुविधा बंद है, इसलिए आपकी सेटिंग बनी रहती है।</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>यह कैसे काम करता है</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>केवल सक्रिय पावर प्लान का &quot;प्लग इन&quot; मान बदला जाता है। बैटरी सेटिंग को कभी नहीं छुआ जाता।</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>यदि ढक्कन बंद रहते हुए बाहरी डिस्प्ले डिस्कनेक्ट हो जाता है, तो ClamshellWatcher वही करता है जो ढक्कन बंद होने पर Windows करता (स्लीप या हाइबरनेट)। यह कभी शट डाउन नहीं करता।</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>कनेक्ट किए गए मॉनिटर के अनुसार NumLock बदलता है।</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>NumLock बदलें</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>कनेक्ट किए गए मॉनिटर के अनुसार NumLock बदलता है। यह केवल तब बदलता है जब कनेक्ट किए गए मॉनिटर बदलते हैं, और स्टार्टअप, फिर से शुरू होने और अनलॉक के समय।</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>वर्तमान NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>रोका गया है, इसलिए NumLock नहीं बदला जाता।</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>यह सुविधा बंद है, इसलिए NumLock नहीं बदला जाता।</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>डिफ़ॉल्ट</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>जब कोई बाहरी मॉनिटर कनेक्ट हो</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>तब उपयोग किया जाता है जब न तो संयोजन की और न ही किसी एकल मॉनिटर की कोई सेटिंग हो।</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>जब कोई बाहरी मॉनिटर कनेक्ट न हो</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;पिछली स्थिति पुनर्स्थापित करें&quot; NumLock को उस स्थिति में लौटाता है जो बाहरी मॉनिटर कनेक्ट होने से ठीक पहले थी।</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>न बदलें</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>पिछली स्थिति पुनर्स्थापित करें</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>सेट नहीं (अन्य सेटिंग्स का पालन करें)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>कनेक्ट किए गए मॉनिटर</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>इस क्रम में देखता है: संयोजन सेटिंग → एकल मॉनिटर सेटिंग (पहले मुख्य डिस्प्ले) → डिफ़ॉल्ट।</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>कोई बाहरी मॉनिटर कनेक्ट नहीं है</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>&quot;जब कोई बाहरी मॉनिटर कनेक्ट न हो&quot; सेटिंग ({0}) का पालन करता है।</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>उपयोग में सेटिंग</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>यह संयोजन</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>मॉडल {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>सहेजी गई सेटिंग्स</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>उन मॉनिटर और संयोजनों की सेटिंग्स जो अभी कनेक्ट नहीं हैं। कनेक्ट किए गए को ऊपर बदला जा सकता है।</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>डिस्कनेक्ट किए गए मॉनिटर के लिए कोई सेटिंग नहीं</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>यदि आप किसी अन्य मॉनिटर के लिए सेटिंग करते हैं, तो उसे डिस्कनेक्ट करने के बाद आप उसकी सेटिंग यहाँ बदल या हटा सकते हैं।</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>संयोजन: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} मॉनिटर</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>यह सेटिंग हटाएँ</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>बाहरी मॉनिटर न होने की सेटिंग</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>संयोजन &quot;{0}&quot; की सेटिंग</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>&quot;{0}&quot; की सेटिंग</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>&quot;{0}&quot; की सेटिंग (मॉडल से मिलान)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>कनेक्ट होने पर डिफ़ॉल्ट</value></data>
+  <data name="About_Description" xml:space="preserve"><value>बाहरी डिस्प्ले कनेक्ट रहने के दौरान, &quot;जब मैं ढक्कन बंद करूँ&quot; (प्लग इन) को &quot;कुछ न करें&quot; पर सेट करता है। यह कनेक्ट किए गए मॉनिटर के अनुसार NumLock भी बदल सकता है।</value></data>
+  <data name="About_Version" xml:space="preserve"><value>संस्करण: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>सोर्स कोड</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>फ़ाइलें</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>लॉग फ़ोल्डर खोलें</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>सेटिंग्स फ़ोल्डर खोलें</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>रोकें</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>ढक्कन सेटिंग और NumLock बदलना रोकें</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>फिर से शुरू करें</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>ढक्कन सेटिंग और NumLock बदलना फिर से शुरू करें</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>स्थिति दिखाएँ</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>वर्तमान स्थिति को सूचना में दिखाएँ</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>सेटिंग्स खोलें</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>ClamshellWatcher सेटिंग्स खोलें</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher नहीं चल रहा है</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>इसे प्रारंभ मेनू में ClamshellWatcher से प्रारंभ करें।</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>ढक्कन सेटिंग नहीं बदली जा सकती</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>अपर्याप्त अनुमतियाँ। सुनिश्चित करें कि आपने व्यवस्थापक खाते से साइन इन किया है।</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>शट डाउन नहीं किया गया</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;जब मैं ढक्कन बंद करूँ&quot; को &quot;शट डाउन&quot; पर सेट किया गया है, इसलिए यह स्वचालित रूप से नहीं किया गया।</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>हाइबरनेट नहीं किया जा सका। सुनिश्चित करें कि हाइबरनेशन बंद नहीं है।</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>न स्लीप किया जा सका और न हाइबरनेट। लॉग देखें।</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>&quot;स्टार्टअप पर चलाएँ&quot; नहीं बदला जा सका</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>अनुमतियाँ अपर्याप्त हैं, या कार्य पंजीकृत नहीं है। सुनिश्चित करें कि आपने व्यवस्थापक खाते से साइन इन किया है।</value></data>
+</root>

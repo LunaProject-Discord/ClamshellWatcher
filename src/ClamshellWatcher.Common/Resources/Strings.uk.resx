@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Ukrainian）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Настройки ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Настройки</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Загальні</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Кришка</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Про програму</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher не запущено</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Параметр кришки та NumLock не перемикатимуться. Настройки збережено, їх буде застосовано після запуску.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Запустити</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Помилка</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Не вдалося зберегти настройки. Перевірте журнал.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Не вдалося надіслати запит до ClamshellWatcher. Переконайтеся, що програму запущено.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Не вдалося запустити ClamshellWatcher. Перевірте журнал.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Невідомо</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Так</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Ні</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Увімк.</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Вимк.</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Увімк.</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Вимк.</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Скасувати</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Стандартна мова системи</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (акумулятор)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS або подібне джерело</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Відкрито</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Закрито</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Нічого не робити</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Сон</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Глибокий сон</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Завершити роботу</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Невідомо ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (основний)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Зовнішній дисплей</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Зовнішній дисплей ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Зовнішній дисплей</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Так ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Живлення / кришка</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Живлення: {0} / кришка: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Невідомо, оскільки ClamshellWatcher не запущено.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Не вдалося прочитати стан.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (працює)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (призупинено)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Призупинено</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Відновлено</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Зовнішній дисплей: {0} / живлення: {1} / кришка: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Під час закриття кришки (від мережі): {0} (ваш параметр: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Не вдається змінити: недостатньо прав</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Стан</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Функції</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Поведінка</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Додаткові настройки</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Призупинити</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Призупинено</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Зупиняє перемикання параметра кришки та NumLock. Для кришки відновлюється ваш параметр.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Параметр кришки та NumLock не перемикаються. Для кришки діє ваш параметр.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Призупинити</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Відновити</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Під час закриття кришки (від мережі): {0} (ваш параметр: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Запускати під час входу в систему</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Запускає ClamshellWatcher під час входу в систему.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Не можна змінити, оскільки ClamshellWatcher не запущено.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Завдання автозапуску не зареєстровано, або не вдається прочитати його стан.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Мова</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Щоб застосувати мову, знову відкрийте вікно настройок. Сповіщення та список переходів зміняться одразу.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Відкрити знову</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Вийти з ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Відновлює ваш параметр кришки та завершує роботу. Програма знову запуститься під час наступного входу в систему.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Вийти</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Скинути всі настройки до стандартних</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Видаляє настройки кришки, NumLock і моніторів та повертає початковий стан. Також скасовує призупинення.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Скинути</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Скинути всі настройки?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Для настройок кришки, NumLock і моніторів буде відновлено стандартні значення. Цю дію не можна скасувати.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Поки підключено зовнішній дисплей, для параметра «Під час закриття кришки» (від мережі) встановлюється значення «Нічого не робити».</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Перемикати параметр кришки</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Поки підключено зовнішній дисплей, для параметра «Під час закриття кришки» (від мережі) встановлюється значення «Нічого не робити». Після відключення дисплея відновлюється ваш параметр.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Під час закриття кришки (від мережі)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Ваш параметр</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Значення, яке відновлюється, коли зовнішній дисплей не підключено. Якщо змінити його в настройках Windows, воно оновиться й тут.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Не змінено через недостатні права. Переконайтеся, що ви ввійшли з обліковим записом адміністратора.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Роботу призупинено, тому діє ваш параметр.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Цю функцію вимкнуто, тому діє ваш параметр.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Як це працює</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Змінюється лише значення «Від мережі» активного плану живлення. Параметр для роботи від акумулятора не змінюється.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Якщо зовнішній дисплей відключається при закритій кришці, ClamshellWatcher виконує те, що зробила б Windows під час закриття кришки (сон або глибокий сон). Завершення роботи ніколи не виконується.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Перемикає NumLock відповідно до підключених моніторів.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Перемикати NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Перемикає NumLock відповідно до підключених моніторів. Перемикання відбувається лише після зміни підключених моніторів, а також під час запуску, виходу зі сну й розблокування.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Поточний стан NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Роботу призупинено, тому NumLock не перемикається.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Цю функцію вимкнуто, тому NumLock не перемикається.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Стандартні значення</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Коли підключено зовнішній монітор</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Використовується, якщо параметр не задано ні для комбінації, ні для окремого монітора.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Коли зовнішній монітор не підключено</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>«Відновити попередній стан» повертає NumLock у стан, у якому він був безпосередньо перед підключенням зовнішнього монітора.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Не змінювати</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Відновити попередній стан</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Не задано (використовувати інші настройки)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Підключені монітори</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Порядок пошуку: параметр комбінації → параметр окремого монітора (спочатку основний дисплей) → стандартне значення.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Зовнішній монітор не підключено</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Використовується параметр «Коли зовнішній монітор не підключено» ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Параметр, що використовується</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Ця комбінація</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Модель {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Збережені настройки</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Настройки для моніторів і комбінацій, які зараз не підключено. Настройки підключених можна змінити вище.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Немає настройок для відключених моніторів</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Якщо налаштувати інший монітор, після його відключення тут можна буде змінити або видалити його параметр.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Комбінація: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>Моніторів: {0}</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Видалити цей параметр</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Параметр без зовнішнього монітора</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Параметр для комбінації «{0}»</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Параметр для «{0}»</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Параметр для «{0}» (збіг за моделлю)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Стандартне значення під час підключення</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Поки підключено зовнішній дисплей, для параметра «Під час закриття кришки» (від мережі) встановлюється значення «Нічого не робити». Також може перемикати NumLock відповідно до підключених моніторів.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Версія: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Вихідний код</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Файли</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Відкрити папку журналів</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Відкрити папку настройок</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Призупинити</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Призупинити перемикання параметра кришки та NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Відновити</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Відновити перемикання параметра кришки та NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Показати стан</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Показати поточний стан у сповіщенні</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Відкрити настройки</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Відкрити настройки ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher не запущено</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Запустіть програму за допомогою пункту ClamshellWatcher у меню «Пуск».</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Не вдається змінити параметр кришки</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Недостатньо прав. Переконайтеся, що ви ввійшли з обліковим записом адміністратора.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Роботу не завершено</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>Для параметра «Під час закриття кришки» вибрано «Завершити роботу», тому цю дію не виконано автоматично.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Не вдалося перейти в режим глибокого сну. Переконайтеся, що глибокий сон не вимкнуто.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Не вдалося перейти ні в режим сну, ні в режим глибокого сну. Перевірте журнал.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Не вдалося змінити параметр «Запускати під час входу в систему»</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Недостатньо прав, або завдання не зареєстровано. Переконайтеся, що ви ввійшли з обліковим записом адміністратора.</value></data>
+</root>

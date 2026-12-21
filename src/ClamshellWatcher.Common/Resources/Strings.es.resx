@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Spanish）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Configuración de ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Configuración</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>General</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Tapa</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Acerca de</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher no se está ejecutando</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>La configuración de la tapa y NumLock no se cambiarán. Tu configuración está guardada y se usará cuando se inicie.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Iniciar</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Error</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>No se pudo guardar la configuración. Revisa el registro.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>No se pudo enviar la solicitud a ClamshellWatcher. Asegúrate de que se esté ejecutando.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>No se pudo iniciar ClamshellWatcher. Revisa el registro.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Desconocido</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Sí</value></data>
+  <data name="Common_No" xml:space="preserve"><value>No</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Activado</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Desactivado</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Activado</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Desactivado</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Predeterminado del sistema</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (batería)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS o similar</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Abierta</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Cerrada</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>No hacer nada</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Suspender</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Hibernar</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Apagar</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Desconocido ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (principal)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Pantalla externa</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Pantalla externa ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Pantalla externa</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Sí ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Alimentación / Tapa</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Alimentación: {0} / Tapa: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Desconocido porque ClamshellWatcher no se está ejecutando.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>No se pudo leer el estado.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (en ejecución)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (en pausa)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>En pausa</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Reanudado</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Pantalla externa: {0} / Alimentación: {1} / Tapa: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Al cerrar la tapa (con corriente alterna): {0} (tu configuración: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * No se puede cambiar: permisos insuficientes</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Estado</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Características</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Comportamiento</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Configuración adicional</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Pausar</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>En pausa</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Deja de cambiar la configuración de la tapa y NumLock. La configuración de la tapa vuelve a tu configuración.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>La configuración de la tapa y NumLock no se están cambiando. La configuración de la tapa se mantiene en tu configuración.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Pausar</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Reanudar</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Al cerrar la tapa (con corriente alterna): {0} (tu configuración: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Ejecutar al iniciar</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Inicia ClamshellWatcher cuando inicias sesión.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>No se puede cambiar porque ClamshellWatcher no se está ejecutando.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>La tarea de inicio no está registrada o no se puede leer su estado.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Idioma</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Vuelve a abrir la ventana de configuración para aplicar el idioma. Las notificaciones y la lista de accesos directos cambian de inmediato.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Volver a abrir</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Salir de ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Restaura tu configuración de la tapa y luego se cierra. Se volverá a iniciar la próxima vez que inicies sesión.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Salir</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Restablecer toda la configuración a los valores predeterminados</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Borra la configuración de la tapa, NumLock y los monitores, y vuelve al estado inicial. También reanuda si está en pausa.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Restablecer</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>¿Restablecer toda la configuración?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>La configuración de la tapa, NumLock y los monitores volverá a los valores predeterminados. Esta acción no se puede deshacer.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Mientras haya una pantalla externa conectada, establece «Al cerrar la tapa» (con corriente alterna) en «No hacer nada».</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Cambiar la configuración de la tapa</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Mientras haya una pantalla externa conectada, establece «Al cerrar la tapa» (con corriente alterna) en «No hacer nada». Restaura tu configuración cuando se desconecta la pantalla.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Al cerrar la tapa (con corriente alterna)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Tu configuración</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Valor que se restaura cuando no hay ninguna pantalla externa conectada. Si lo cambias en la configuración de Windows, también se actualiza aquí.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>No se cambió por falta de permisos. Asegúrate de haber iniciado sesión con una cuenta de administrador.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>En pausa, por lo que se mantiene tu configuración.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Esta característica está desactivada, por lo que se mantiene tu configuración.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Cómo funciona</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Solo se cambia el valor «Con corriente alterna» del plan de energía activo. La configuración con batería nunca se modifica.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Si la pantalla externa se desconecta con la tapa cerrada, ClamshellWatcher hace lo que haría Windows al cerrar la tapa (suspender o hibernar). Nunca apaga el equipo.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Cambia NumLock según los monitores conectados.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Cambiar NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Cambia NumLock según los monitores conectados. Solo cambia cuando cambian los monitores conectados, y al iniciar, reanudar y desbloquear.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Estado actual de NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>En pausa, por lo que NumLock no se cambia.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Esta característica está desactivada, por lo que NumLock no se cambia.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Valores predeterminados</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Cuando hay un monitor externo conectado</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Se usa cuando ni la combinación ni ningún monitor individual tiene una configuración.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Cuando no hay ningún monitor externo conectado</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>«Restaurar estado anterior» devuelve NumLock al estado que tenía justo antes de conectar un monitor externo.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>No cambiar</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Restaurar estado anterior</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Sin establecer (seguir otras configuraciones)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Monitores conectados</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Orden de búsqueda: configuración de la combinación → configuración del monitor individual (primero la pantalla principal) → valor predeterminado.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>No hay ningún monitor externo conectado</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Sigue la configuración «Cuando no hay ningún monitor externo conectado» ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Configuración en uso</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Esta combinación</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Modelo {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Configuraciones guardadas</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Configuraciones de monitores y combinaciones que no están conectados ahora. Los conectados se pueden cambiar arriba.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>No hay configuraciones para monitores desconectados</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Si configuras otro monitor, podrás cambiar o eliminar su configuración aquí después de desconectarlo.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Combinación: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} monitores</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Eliminar esta configuración</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Configuración sin monitor externo</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Configuración de la combinación «{0}»</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Configuración de «{0}»</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Configuración de «{0}» (coincidencia por modelo)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Predeterminado con monitor conectado</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Mientras haya una pantalla externa conectada, establece «Al cerrar la tapa» (con corriente alterna) en «No hacer nada». También puede cambiar NumLock según los monitores conectados.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Versión: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Código fuente</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Archivos</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Abrir carpeta de registros</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Abrir carpeta de configuración</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Pausar</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Pausar el cambio de la configuración de la tapa y NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Reanudar</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Reanudar el cambio de la configuración de la tapa y NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Mostrar estado</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Mostrar el estado actual en una notificación</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Abrir configuración</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Abrir la configuración de ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher no se está ejecutando</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Inícialo desde ClamshellWatcher en el menú Inicio.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>No se puede cambiar la configuración de la tapa</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Permisos insuficientes. Asegúrate de haber iniciado sesión con una cuenta de administrador.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>No se apagó</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>«Al cerrar la tapa» está establecido en «Apagar», por lo que no se hizo automáticamente.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>No se pudo hibernar. Asegúrate de que la hibernación no esté desactivada.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>No se pudo suspender ni hibernar. Revisa el registro.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>No se pudo cambiar «Ejecutar al iniciar»</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Permisos insuficientes o la tarea no está registrada. Asegúrate de haber iniciado sesión con una cuenta de administrador.</value></data>
+</root>

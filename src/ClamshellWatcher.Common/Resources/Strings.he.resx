@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Hebrew）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>הגדרות ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>הגדרות</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>כללי</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>מכסה</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>אודות</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher אינו פועל</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>הגדרת המכסה ו-NumLock לא יוחלפו. ההגדרות שלך נשמרו ויופעלו כשהוא יתחיל לפעול.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>הפעל</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>שגיאה</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>לא ניתן לשמור את ההגדרות. בדוק את היומן.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>לא ניתן לשלוח את הבקשה ל-ClamshellWatcher. ודא שהוא פועל.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>לא ניתן להפעיל את ClamshellWatcher. בדוק את היומן.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>לא ידוע</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>כן</value></data>
+  <data name="Common_No" xml:space="preserve"><value>לא</value></data>
+  <data name="Common_On" xml:space="preserve"><value>מופעל</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>כבוי</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>מופעל</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>כבוי</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>ביטול</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>ברירת המחדל של המערכת</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (סוללה)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS או דומה</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>פתוח</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>סגור</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>אל תעשה דבר</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>שינה</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>מצב שינה עמוקה</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>כיבוי</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>לא ידוע ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (ראשי)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>צג חיצוני</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>צג חיצוני ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>צג חיצוני</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>כן ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>חשמל / מכסה</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>חשמל: {0} / מכסה: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>לא ידוע מכיוון ש-ClamshellWatcher אינו פועל.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>לא ניתן לקרוא את המצב.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (פועל)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (מושהה)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>הושהה</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>חודש</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>צג חיצוני: {0} / חשמל: {1} / מכסה: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>כאשר המכסה נסגר (מחובר לחשמל): {0} (ההגדרה שלך: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * לא ניתן לשנות: אין מספיק הרשאות</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>מצב</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>תכונות</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>אופן פעולה</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>הגדרות נוספות</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>השהיה</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>מושהה</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>מפסיק את החלפת הגדרת המכסה ו-NumLock. הגדרת המכסה חוזרת להגדרה שלך.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>הגדרת המכסה ו-NumLock אינם מוחלפים. הגדרת המכסה נשארת בהגדרה שלך.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>השהה</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>המשך</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>כאשר המכסה נסגר (מחובר לחשמל): {0} (ההגדרה שלך: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>הפעל בעת האתחול</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>מפעיל את ClamshellWatcher כשאתה נכנס.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>לא ניתן לשנות מכיוון ש-ClamshellWatcher אינו פועל.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>משימת האתחול אינה רשומה, או שלא ניתן לקרוא את מצבה.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>שפה</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>פתח מחדש את חלון ההגדרות כדי להחיל את השפה. ההודעות ורשימת הקפיצה משתנות מיד.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>פתח מחדש</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>צא מ-ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>מחזיר את הגדרת המכסה להגדרה שלך ולאחר מכן יוצא. הוא יופעל שוב בפעם הבאה שתיכנס.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>יציאה</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>אפס את כל ההגדרות לברירת המחדל</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>מנקה את הגדרות המכסה, NumLock והצגים וחוזר למצב ההתחלתי. כמו כן, מחדש את הפעולה אם היא מושהית.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>איפוס</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>לאפס את כל ההגדרות?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>הגדרות המכסה, NumLock והצגים יוחזרו לברירות המחדל. לא ניתן לבטל פעולה זו.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>כאשר צג חיצוני מחובר, מגדיר את &quot;כאשר אני סוגר את המכסה&quot; (מחובר לחשמל) ל&quot;אל תעשה דבר&quot;.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>החלף את הגדרת המכסה</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>כאשר צג חיצוני מחובר, מגדיר את &quot;כאשר אני סוגר את המכסה&quot; (מחובר לחשמל) ל&quot;אל תעשה דבר&quot;. מחזיר להגדרה שלך כשהצג מנותק.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>כאשר אני סוגר את המכסה (מחובר לחשמל)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>ההגדרה שלך</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>הערך שמשוחזר כאשר אין צג חיצוני מחובר. אם תשנה אותו בהגדרות Windows, ערך זה יתעדכן בהתאם.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>לא שונה עקב הרשאות לא מספיקות. ודא שאתה מחובר עם חשבון מנהל.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>מושהה, ולכן ההגדרה שלך נשמרת.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>תכונה זו כבויה, ולכן ההגדרה שלך נשמרת.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>איך זה עובד</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>רק הערך &quot;מחובר לחשמל&quot; של תוכנית צריכת החשמל הפעילה משתנה. הגדרת הסוללה לעולם אינה משתנה.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>אם הצג החיצוני מנותק כשהמכסה סגור, ClamshellWatcher מבצע את מה ש-Windows היה עושה בעת סגירת המכסה (שינה או מצב שינה עמוקה). הוא לעולם אינו מכבה את המחשב.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>מחליף את NumLock בהתאם לצגים המחוברים.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>החלף את NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>מחליף את NumLock בהתאם לצגים המחוברים. ההחלפה מתבצעת רק כאשר הצגים המחוברים משתנים, ובעת אתחול, חידוש ושחרור נעילה.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>NumLock נוכחי</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>מושהה, ולכן NumLock אינו מוחלף.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>תכונה זו כבויה, ולכן NumLock אינו מוחלף.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>ברירות מחדל</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>כאשר צג חיצוני מחובר</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>משמש כאשר אין הגדרה לשילוב ואף לא לצג בודד.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>כאשר אין צג חיצוני מחובר</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;שחזר מצב קודם&quot; מחזיר את NumLock למצב שבו היה רגע לפני שצג חיצוני חובר.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>אל תשנה</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>שחזר מצב קודם</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>לא מוגדר (לפי הגדרות אחרות)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>צגים מחוברים</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>מחפש בסדר הזה: הגדרת שילוב ← הגדרת צג בודד (הצג הראשי תחילה) ← ברירת מחדל.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>אין צג חיצוני מחובר</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>פועל לפי ההגדרה &quot;כאשר אין צג חיצוני מחובר&quot; ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>הגדרה בשימוש</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>שילוב זה</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>דגם {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>הגדרות שמורות</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>הגדרות עבור צגים ושילובים שאינם מחוברים כעת. ניתן לשנות את המחוברים למעלה.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>אין הגדרות עבור צגים מנותקים</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>אם תגדיר צג אחר, תוכל לשנות או למחוק את ההגדרה שלו כאן לאחר ניתוקו.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>שילוב: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} צגים</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>מחק הגדרה זו</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>הגדרה כאשר אין צג חיצוני</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>הגדרה עבור השילוב &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>הגדרה עבור &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>הגדרה עבור &quot;{0}&quot; (התאמה לפי דגם)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>ברירת מחדל כשמחובר</value></data>
+  <data name="About_Description" xml:space="preserve"><value>כאשר צג חיצוני מחובר, מגדיר את &quot;כאשר אני סוגר את המכסה&quot; (מחובר לחשמל) ל&quot;אל תעשה דבר&quot;. הוא יכול גם להחליף את NumLock בהתאם לצגים המחוברים.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>גרסה: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>קוד מקור</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>קבצים</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>פתח את תיקיית היומנים</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>פתח את תיקיית ההגדרות</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>השהה</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>השהה את החלפת הגדרת המכסה ו-NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>המשך</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>המשך את החלפת הגדרת המכסה ו-NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>הצג מצב</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>הצג את המצב הנוכחי בהודעה</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>פתח הגדרות</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>פתח את הגדרות ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher אינו פועל</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>הפעל אותו מ-ClamshellWatcher בתפריט התחל.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>לא ניתן לשנות את הגדרת המכסה</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>אין מספיק הרשאות. ודא שאתה מחובר עם חשבון מנהל.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>לא בוצע כיבוי</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;כאשר אני סוגר את המכסה&quot; מוגדר ל&quot;כיבוי&quot;, ולכן הפעולה לא בוצעה באופן אוטומטי.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>לא ניתן לעבור למצב שינה עמוקה. ודא שמצב שינה עמוקה אינו כבוי.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>לא ניתן לעבור למצב שינה או למצב שינה עמוקה. בדוק את היומן.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>לא ניתן לשנות את &quot;הפעל בעת האתחול&quot;</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>אין מספיק הרשאות, או שהמשימה אינה רשומה. ודא שאתה מחובר עם חשבון מנהל.</value></data>
+</root>

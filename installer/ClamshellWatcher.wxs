@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の MSI パッケージ定義（TouchKeyboard の installer/ と同じ作り）。
+
+  インストール時:
+    - Program Files\ClamshellWatcher に自己完結配置一式を置く
+      （常駐 ClamshellWatcher.exe と設定ウィンドウ ClamshellWatcher.Settings.exe が同じフォルダーに並ぶ）
+    - %ProgramData%\ClamshellWatcher を作り、Users に変更の権限を与える
+      （state.json・settings.json・status.json を端末全体で 1 つ持つ。
+      昇格して動く常駐と、昇格せずに動く設定ウィンドウの両方が読み書きできるように）
+    - スタートメニューに「ClamshellWatcher」（設定ウィンドウ）を置く。一時停止／再開はジャンプリストのタスク
+    - サインイン時に起動するタスクを登録し、その場で 1 度起動を試みる
+
+  アンインストール時（アップグレードで古い版を外すときも同じ）:
+    - 動作中の常駐と設定ウィンドウを止める
+    - ClamshellWatcher.exe を restore 引数で呼び、蓋の設定を利用者のものに戻す
+    - タスクを削除する（アップグレードのときは新しい版が置き換えるので消さない）
+
+  uiAccess を使わないので、TouchKeyboard と違って署名も証明書の登録も要らない。
+
+  ファイル一覧は手書きせず、generate-files.ps1 が dotnet build の出力（$(var.BuildDir)）から
+  Files.wxs を生成する（build-msi.ps1 がビルドの前に出力フォルダを空にする）。
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:util="http://wixtoolset.org/schemas/v4/wxs/util">
+
+  <Package Name="ClamshellWatcher"
+           Manufacturer="Luna Project"
+           Version="$(var.Version)"
+           UpgradeCode="3D8A61F2-6B0C-4E57-9A1B-7C2F4E8D9B30"
+           Scope="perMachine"
+           Codepage="65001">
+
+    <MajorUpgrade DowngradeErrorMessage="より新しいバージョンの ClamshellWatcher がすでにインストールされています。" />
+    <MediaTemplate EmbedCab="yes" />
+
+    <!--
+      動作中のアプリは下の StopApp で止める。util:CloseApplication は使わない。
+      あちらの遅延実行の部分は InstallFiles の直前（RemoveFiles より後）に並ぶため、
+      アンインストールでは exe を消そうとする時点でまだアプリが動いている。
+    -->
+
+    <!-- 「インストールされているアプリ」に出すアイコン。exe に埋め込んだものと同じ（tools\make-icon.ps1）。 -->
+    <Icon Id="AppIcon.ico" SourceFile="..\assets\AppIcon.ico" />
+    <Property Id="ARPPRODUCTICON" Value="AppIcon.ico" />
+
+    <Property Id="ARPNOMODIFY" Value="1" />
+    <Property Id="ARPNOREPAIR" Value="1" />
+
+    <StandardDirectory Id="ProgramFiles6432Folder">
+      <Directory Id="INSTALLFOLDER" Name="ClamshellWatcher">
+        <Component Id="MainExecutable">
+          <File Id="ClamshellWatcherExe" Name="ClamshellWatcher.exe" Source="$(var.BuildDir)\ClamshellWatcher.exe" KeyPath="yes" />
+        </Component>
+
+        <Component Id="SettingsExecutable">
+          <File Id="SettingsExe" Name="ClamshellWatcher.Settings.exe" Source="$(var.BuildDir)\ClamshellWatcher.Settings.exe" KeyPath="yes" />
+        </Component>
+
+        <Component Id="TaskDefinition">
+          <File Id="TaskXml" Name="ClamshellWatcher.task.xml" Source="ClamshellWatcher.task.xml" KeyPath="yes" />
+        </Component>
+      </Directory>
+    </StandardDirectory>
+
+    <StandardDirectory Id="CommonAppDataFolder">
+      <Directory Id="DATAFOLDER" Name="ClamshellWatcher">
+        <!--
+          フォルダそのものが KeyPath なので GUID は固定で書く。
+          中に state.json が残っていれば、アンインストールしてもフォルダは残る（README に記載）。
+        -->
+        <Component Id="DataFolder" Guid="5C0E2B7A-1D44-4F0B-8E6A-2B9F3C7D1E85">
+          <CreateFolder>
+            <util:PermissionEx User="Users" GenericAll="yes" />
+          </CreateFolder>
+        </Component>
+      </Directory>
+    </StandardDirectory>
+
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Component Id="ApplicationShortcut">
+        <!--
+          設定ウィンドウを開く（常駐が止まっていれば、設定ウィンドウが起動する）。
+          トースト通知の送り主として、常駐と同じ AppUserModelID を付ける（Core\Notifier.cs）。
+        -->
+        <Shortcut Id="ApplicationStartMenuShortcut"
+                  Name="ClamshellWatcher"
+                  Description="ClamshellWatcher の状態と設定を開く"
+                  Target="[#SettingsExe]"
+                  WorkingDirectory="INSTALLFOLDER">
+          <ShortcutProperty Key="System.AppUserModel.ID" Value="LunaProject.ClamshellWatcher" />
+        </Shortcut>
+
+        <!--
+          一時停止／再開は、専用のショートカットではなく、タスクバーのジャンプリストのタスクとして出す
+          （常駐と設定ウィンドウが起動時に登録する。Interop\JumpList.cs）。
+        -->
+        <!--
+          HKCU で問題ない。ALLUSERS=1（per-machine）のインストールでは
+          Windows Installer が HKCU への書き込みを HKEY_USERS\.DEFAULT へ振り替える。
+        -->
+        <RegistryValue Root="HKCU" Key="Software\ClamshellWatcher" Name="StartMenuShortcut" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </StandardDirectory>
+
+    <Feature Id="Main" Title="ClamshellWatcher" Level="1">
+      <ComponentRef Id="MainExecutable" />
+      <ComponentRef Id="SettingsExecutable" />
+      <ComponentRef Id="TaskDefinition" />
+      <ComponentRef Id="DataFolder" />
+      <ComponentRef Id="ApplicationShortcut" />
+      <ComponentGroupRef Id="PublishComponents" />
+    </Feature>
+
+    <!--
+      カスタムアクションはどれも SYSTEM として（Impersonate="no"）実行する。
+      [#ファイル] はアンインストール中に空になりうるので、[INSTALLFOLDER] から組み立てる。
+    -->
+
+    <!-- サインイン時に起動するタスクを登録する。同名があれば置き換える（/F）。 -->
+    <CustomAction Id="CreateTask"
+                  Directory="INSTALLFOLDER"
+                  ExeCommand='"[SystemFolder]schtasks.exe" /Create /TN ClamshellWatcher /XML "[INSTALLFOLDER]ClamshellWatcher.task.xml" /F'
+                  Execute="deferred"
+                  Impersonate="no"
+                  Return="check" />
+
+    <!--
+      インストールしたその場で起動する。
+      グループ（Users）を Principal にしたタスクでも、/Run でサインイン中のユーザーのセッションに
+      昇格して起動することを実機で確認した（2026-10-18、x64）。
+    -->
+    <CustomAction Id="RunTask"
+                  Directory="INSTALLFOLDER"
+                  ExeCommand='"[SystemFolder]schtasks.exe" /Run /TN ClamshellWatcher'
+                  Execute="deferred"
+                  Impersonate="no"
+                  Return="ignore" />
+
+    <!--
+      動作中の常駐と設定ウィンドウを止める。SYSTEM からは利用者のセッションのウィンドウへ
+      WM_CLOSE を送れないので、強制終了する（どのセッションで動いていても止まる）。
+      強制終了では常駐自身は設定を戻さないが、続く RestoreLidAction が戻す。
+      動いていなければ失敗するだけなので、結果は見ない。
+    -->
+    <CustomAction Id="StopApp"
+                  Directory="INSTALLFOLDER"
+                  ExeCommand='"[SystemFolder]taskkill.exe" /F /IM ClamshellWatcher.exe /IM ClamshellWatcher.Settings.exe'
+                  Execute="deferred"
+                  Impersonate="no"
+                  Return="ignore" />
+
+    <!-- 止めたアプリが 0（何もしない）を書いたままなので、蓋の設定を利用者のものに戻す。 -->
+    <CustomAction Id="RestoreLidAction"
+                  Directory="INSTALLFOLDER"
+                  ExeCommand='"[INSTALLFOLDER]ClamshellWatcher.exe" --restore'
+                  Execute="deferred"
+                  Impersonate="no"
+                  Return="ignore" />
+
+    <CustomAction Id="DeleteTask"
+                  Directory="INSTALLFOLDER"
+                  ExeCommand='"[SystemFolder]schtasks.exe" /Delete /TN ClamshellWatcher /F'
+                  Execute="deferred"
+                  Impersonate="no"
+                  Return="ignore" />
+
+    <InstallExecuteSequence>
+      <Custom Action="CreateTask" After="InstallFiles" Condition='NOT REMOVE~="ALL"' />
+      <Custom Action="RunTask" Before="InstallFinalize" Condition='NOT REMOVE~="ALL"' />
+
+      <!-- ファイルを消す前に止めて、戻す。exe が消えてからでは呼べない。 -->
+      <Custom Action="StopApp" Before="RestoreLidAction" Condition='REMOVE~="ALL"' />
+      <Custom Action="RestoreLidAction" Before="RemoveFiles" Condition='REMOVE~="ALL"' />
+
+      <!-- アップグレードで古い方を外すときは消さない。新しい方が直後に /F で置き換える。 -->
+      <Custom Action="DeleteTask" After="RestoreLidAction" Condition='REMOVE~="ALL" AND NOT UPGRADINGPRODUCTCODE' />
+    </InstallExecuteSequence>
+
+  </Package>
+</Wix>

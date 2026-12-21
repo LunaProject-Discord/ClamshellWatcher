@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Arabic）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>إعدادات ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>عام</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>الغطاء</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>حول</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher لا يعمل</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>لن يتم تبديل إعداد الغطاء وNumLock. تم حفظ إعداداتك وسيتم استخدامها عند بدء التشغيل.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>بدء</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>خطأ</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>تعذر حفظ الإعدادات. تحقق من السجل.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>تعذر إرسال الطلب إلى ClamshellWatcher. تأكد من أنه قيد التشغيل.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>تعذر بدء ClamshellWatcher. تحقق من السجل.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>غير معروف</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>نعم</value></data>
+  <data name="Common_No" xml:space="preserve"><value>لا</value></data>
+  <data name="Common_On" xml:space="preserve"><value>تشغيل</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>تشغيل</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>افتراضي النظام</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (البطارية)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS أو ما شابه</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>مفتوح</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>مغلق</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>عدم القيام بأي شيء</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>السكون</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>الإسبات</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>إيقاف التشغيل</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>غير معروف ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (الرئيسية)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>شاشة خارجية</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>شاشة خارجية ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>شاشة خارجية</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>نعم ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>الطاقة / الغطاء</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>الطاقة: {0} / الغطاء: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>غير معروف لأن ClamshellWatcher لا يعمل.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>تعذرت قراءة الحالة.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (قيد التشغيل)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (متوقف مؤقتاً)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>تم الإيقاف المؤقت</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>تم الاستئناف</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>الشاشة الخارجية: {0} / الطاقة: {1} / الغطاء: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>عند إغلاق الغطاء (عند التوصيل): {0} (إعدادك: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * لا يمكن تغييره: أذونات غير كافية</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>الحالة</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>الميزات</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>السلوك</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>إعدادات إضافية</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>إيقاف مؤقت</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>متوقف مؤقتاً</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>يوقف تبديل إعداد الغطاء وNumLock. يعود إعداد الغطاء إلى إعدادك.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>لا يتم تبديل إعداد الغطاء وNumLock. يبقى إعداد الغطاء على إعدادك.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>إيقاف مؤقت</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>استئناف</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>عند إغلاق الغطاء (عند التوصيل): {0} (إعدادك: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>التشغيل عند بدء التشغيل</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>يبدأ ClamshellWatcher عند تسجيل الدخول.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>لا يمكن تغييره لأن ClamshellWatcher لا يعمل.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>مهمة بدء التشغيل غير مسجلة، أو تتعذر قراءة حالتها.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>اللغة</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>أعد فتح نافذة الإعدادات لتطبيق اللغة. تتغير الإعلامات وقائمة الانتقال فوراً.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>إعادة الفتح</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>إنهاء ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>يعيد إعداد الغطاء إلى إعدادك، ثم ينتهي. يبدأ مرة أخرى عند تسجيل الدخول في المرة التالية.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>إنهاء</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>إعادة تعيين كل الإعدادات إلى الافتراضي</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>يمسح إعدادات الغطاء وNumLock والشاشات ويعود إلى الحالة الأولية. ويستأنف أيضاً إذا كان متوقفاً مؤقتاً.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>إعادة تعيين</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>هل تريد إعادة تعيين كل الإعدادات؟</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>ستتم إعادة إعدادات الغطاء وNumLock والشاشات إلى الإعدادات الافتراضية. لا يمكن التراجع عن هذا الإجراء.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>أثناء توصيل شاشة خارجية، يتم تعيين &quot;عند إغلاق الغطاء&quot; (عند التوصيل) إلى &quot;عدم القيام بأي شيء&quot;.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>تبديل إعداد الغطاء</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>أثناء توصيل شاشة خارجية، يتم تعيين &quot;عند إغلاق الغطاء&quot; (عند التوصيل) إلى &quot;عدم القيام بأي شيء&quot;. ويعود إلى إعدادك عند فصل الشاشة.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>عند إغلاق الغطاء (عند التوصيل)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>إعدادك</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>القيمة التي تتم استعادتها عند عدم توصيل شاشة خارجية. إذا غيرتها في إعدادات Windows، فستتبعها هذه القيمة.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>لم يتم التغيير بسبب عدم كفاية الأذونات. تأكد من تسجيل الدخول بحساب مسؤول.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>متوقف مؤقتاً، لذا يتم الاحتفاظ بإعدادك.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>هذه الميزة متوقفة، لذا يتم الاحتفاظ بإعدادك.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>طريقة العمل</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>يتم تغيير قيمة &quot;عند التوصيل&quot; فقط في خطة الطاقة النشطة. لا يتم المساس بإعداد البطارية أبداً.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>إذا تم فصل الشاشة الخارجية والغطاء مغلق، ينفذ ClamshellWatcher ما كان Windows سيفعله عند إغلاق الغطاء (السكون أو الإسبات). ولا يقوم أبداً بإيقاف التشغيل.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>يبدّل NumLock وفقاً للشاشات المتصلة.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>تبديل NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>يبدّل NumLock وفقاً للشاشات المتصلة. لا يتم التبديل إلا عند تغير الشاشات المتصلة، وعند بدء التشغيل والاستئناف وإلغاء القفل.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>NumLock الحالي</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>متوقف مؤقتاً، لذا لا يتم تبديل NumLock.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>هذه الميزة متوقفة، لذا لا يتم تبديل NumLock.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>الإعدادات الافتراضية</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>عند توصيل شاشة خارجية</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>يُستخدم عندما لا يكون هناك إعداد للمجموعة ولا لأي شاشة منفردة.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>عند عدم توصيل شاشة خارجية</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>يعيد &quot;استعادة الحالة السابقة&quot; NumLock إلى ما كان عليه قبل توصيل شاشة خارجية مباشرة.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>عدم التغيير</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>استعادة الحالة السابقة</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>غير معيّن (اتباع الإعدادات الأخرى)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>الشاشات المتصلة</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>يبحث بهذا الترتيب: إعداد المجموعة ← إعداد الشاشة المنفردة (الشاشة الرئيسية أولاً) ← الافتراضي.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>لا توجد شاشة خارجية متصلة</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>يتبع إعداد &quot;عند عدم توصيل شاشة خارجية&quot; ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>الإعداد المستخدم</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>هذه المجموعة</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>الطراز {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>الإعدادات المحفوظة</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>إعدادات الشاشات والمجموعات غير المتصلة حالياً. يمكن تغيير المتصلة منها أعلاه.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>لا توجد إعدادات لشاشات غير متصلة</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>إذا أعددت شاشة أخرى، يمكنك تغيير إعدادها أو حذفه هنا بعد فصلها.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>المجموعة: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>عدد الشاشات: {0}</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>حذف هذا الإعداد</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>الإعداد عند عدم وجود شاشة خارجية</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>إعداد المجموعة &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>إعداد &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>إعداد &quot;{0}&quot; (مطابق حسب الطراز)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>الافتراضي عند التوصيل</value></data>
+  <data name="About_Description" xml:space="preserve"><value>أثناء توصيل شاشة خارجية، يتم تعيين &quot;عند إغلاق الغطاء&quot; (عند التوصيل) إلى &quot;عدم القيام بأي شيء&quot;. ويمكنه أيضاً تبديل NumLock وفقاً للشاشات المتصلة.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>الإصدار: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>التعليمات البرمجية المصدر</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>الملفات</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>فتح مجلد السجلات</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>فتح مجلد الإعدادات</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>إيقاف مؤقت</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>إيقاف تبديل إعداد الغطاء وNumLock مؤقتاً</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>استئناف</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>استئناف تبديل إعداد الغطاء وNumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>إظهار الحالة</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>إظهار الحالة الحالية في إعلام</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>فتح الإعدادات</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>فتح إعدادات ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher لا يعمل</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>ابدأ تشغيله من ClamshellWatcher في قائمة &quot;ابدأ&quot;.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>لا يمكن تغيير إعداد الغطاء</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>أذونات غير كافية. تأكد من تسجيل الدخول بحساب مسؤول.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>لم يتم إيقاف التشغيل</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>تم تعيين &quot;عند إغلاق الغطاء&quot; إلى &quot;إيقاف التشغيل&quot;، لذا لم يتم تنفيذه تلقائياً.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>تعذر الإسبات. تأكد من عدم إيقاف تشغيل الإسبات.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>تعذر السكون والإسبات. تحقق من السجل.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>تعذر تغيير &quot;التشغيل عند بدء التشغيل&quot;</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>الأذونات غير كافية، أو المهمة غير مسجلة. تأكد من تسجيل الدخول بحساب مسؤول.</value></data>
+</root>

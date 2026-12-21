@@ -1,0 +1,65 @@
+<Page
+    x:Class="ClamshellWatcher.SettingsApp.Pages.AboutPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:tk="using:CommunityToolkit.WinUI.Controls"
+    xmlns:res="using:ClamshellWatcher.Resources">
+
+    <ScrollViewer>
+        <Grid>
+            <StackPanel Style="{StaticResource SettingsPagePanelStyle}">
+
+                <!--
+                    アプリの名前・アイコン・バージョンと、説明。TouchKeyboard・ModernFlyouts のバージョン情報と同じ組み方。
+                    説明文（Description）には AboutPage.xaml.cs でバージョンを入れる。
+                -->
+                <tk:SettingsExpander x:Name="AppCard" Margin="0,8,0,0" Header="ClamshellWatcher" IsExpanded="True">
+                    <tk:SettingsExpander.HeaderIcon>
+                        <ImageIcon Source="ms-appx:///Assets/AppIcon.ico" />
+                    </tk:SettingsExpander.HeaderIcon>
+                    <tk:SettingsExpander.Items>
+                        <!--
+                            文字だけの項目は見出し（Header）として書く（TouchKeyboard と同じ）。
+                            見出しなら、ほかの項目と同じく最小の高さの中で縦の中央に置かれる。
+                        -->
+                        <tk:SettingsCard Header="{x:Bind res:Strings.About_Description}" />
+                    </tk:SettingsExpander.Items>
+                </tk:SettingsExpander>
+
+                <!-- ソースコード（GitHub のリポジトリを開く）。TouchKeyboard と同じ組み方。 -->
+                <tk:SettingsCard x:Name="RepositoryCard"
+                                 Header="{x:Bind res:Strings.About_SourceCode}"
+                                 IsClickEnabled="True"
+                                 Click="OpenRepository_Click">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE943;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <tk:SettingsCard.ActionIcon>
+                        <FontIcon Glyph="&#xE8A7;" />
+                    </tk:SettingsCard.ActionIcon>
+                </tk:SettingsCard>
+
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.About_FilesHeader}" />
+
+                <tk:SettingsCard x:Name="LogsCard" Header="{x:Bind res:Strings.About_OpenLogs}" IsClickEnabled="True" Click="OpenLogs_Click">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE838;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <tk:SettingsCard.ActionIcon>
+                        <FontIcon Glyph="&#xE8A7;" />
+                    </tk:SettingsCard.ActionIcon>
+                </tk:SettingsCard>
+
+                <tk:SettingsCard x:Name="DataCard" Header="{x:Bind res:Strings.About_OpenData}" IsClickEnabled="True" Click="OpenData_Click">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE8B7;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <tk:SettingsCard.ActionIcon>
+                        <FontIcon Glyph="&#xE8A7;" />
+                    </tk:SettingsCard.ActionIcon>
+                </tk:SettingsCard>
+
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

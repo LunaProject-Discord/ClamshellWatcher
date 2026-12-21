@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    設定ウィンドウ（WinUI 3）。常駐（ClamshellWatcher.exe）とは別の exe にして、
+    常駐が WinUI を読み込まずに済むようにする。画面を開いている間だけ動く。
+    TouchKeyboard・ModernFlyouts の設定画面と同じく、Mica と CommunityToolkit の SettingsControls で組む。
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RootNamespace>ClamshellWatcher.SettingsApp</RootNamespace>
+    <AssemblyName>ClamshellWatcher.Settings</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <Product>ClamshellWatcher</Product>
+    <Description>ClamshellWatcher の設定</Description>
+
+    <UseWinUI>true</UseWinUI>
+
+    <!-- パッケージ化しない。単体の exe として動かす -->
+    <WindowsPackageType>None</WindowsPackageType>
+    <EnableMsixTooling>false</EnableMsixTooling>
+
+    <!-- 配布先に何も入れなくて済むよう、Windows App SDK も .NET も同梱する。 -->
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+
+    <!-- 常駐と同じフォルダーに出す（src\Directory.Build.props）。 -->
+    <Platforms>x64;arm64</Platforms>
+    <RuntimeIdentifier>win-$(CwPlatform)</RuntimeIdentifier>
+    <OutputPath>$(CwAppOutputPath)</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+
+    <!-- アンパッケージ実行では Per-Monitor DPI V2 を自分で宣言しないと、拡大率が合わない。 -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <!-- exe 本体の絵柄（エクスプローラー・スタートメニューのショートカット）。tools\make-icon.ps1 で作る。 -->
+    <ApplicationIcon>..\..\assets\AppIcon.ico</ApplicationIcon>
+
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClamshellWatcher.Common\ClamshellWatcher.Common.csproj" />
+
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.4.0" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      実行時に読む分（設定ウィンドウのタイトルバー・タスクバー、トースト通知の送り主）。exe への埋め込みとは別。
+      常駐と設定ウィンドウは同じフォルダーに出るので、どちらからも Assets\AppIcon.ico で読める。
+    -->
+    <Content Include="..\..\assets\AppIcon.ico" Link="Assets\AppIcon.ico" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

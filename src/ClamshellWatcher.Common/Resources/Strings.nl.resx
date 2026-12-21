@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Dutch）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher-instellingen</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Instellingen</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Algemeen</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Klep</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Info</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher wordt niet uitgevoerd</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>De klepinstelling en NumLock worden niet omgeschakeld. Je instellingen zijn opgeslagen en worden gebruikt zodra het programma start.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Starten</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Fout</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Kan de instellingen niet opslaan. Controleer het logboek.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Kan de aanvraag niet naar ClamshellWatcher verzenden. Controleer of het wordt uitgevoerd.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Kan ClamshellWatcher niet starten. Controleer het logboek.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Onbekend</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Ja</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Nee</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Aan</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Uit</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Aan</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Uit</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Annuleren</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Systeemstandaard</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (batterij)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS of vergelijkbaar</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Gesloten</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Geen actie ondernemen</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Slaapstand</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Sluimerstand</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Afsluiten</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Onbekend ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (hoofdbeeldscherm)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Extern beeldscherm</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Extern beeldscherm ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Extern beeldscherm</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Ja ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Voeding / klep</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Voeding: {0} / klep: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Onbekend omdat ClamshellWatcher niet wordt uitgevoerd.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Kan de status niet lezen.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (actief)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (onderbroken)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Onderbroken</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Hervat</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Extern beeldscherm: {0} / voeding: {1} / klep: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Als de klep wordt gesloten (aangesloten): {0} (je instelling: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Kan niet worden gewijzigd: onvoldoende machtigingen</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Status</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Functies</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Gedrag</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Aanvullende instellingen</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Onderbreken</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Onderbroken</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Stopt met het omschakelen van de klepinstelling en NumLock. De klepinstelling gaat terug naar je eigen instelling.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>De klepinstelling en NumLock worden niet omgeschakeld. De klepinstelling blijft op je eigen instelling.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Onderbreken</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Hervatten</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Als de klep wordt gesloten (aangesloten): {0} (je instelling: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Uitvoeren bij opstarten</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Start ClamshellWatcher wanneer je je aanmeldt.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Kan niet worden gewijzigd omdat ClamshellWatcher niet wordt uitgevoerd.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>De opstarttaak is niet geregistreerd of de status ervan kan niet worden gelezen.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Taal</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Open het instellingenvenster opnieuw om de taal toe te passen. Meldingen en de jumplist worden direct gewijzigd.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Opnieuw openen</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>ClamshellWatcher afsluiten</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Zet de klepinstelling terug naar je eigen instelling en sluit dan af. Het programma start opnieuw wanneer je je de volgende keer aanmeldt.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Afsluiten</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Alle instellingen terugzetten naar de standaardwaarden</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Wist de instellingen voor de klep, NumLock en beeldschermen en keert terug naar de begintoestand. Hervat ook als het is onderbroken.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Opnieuw instellen</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Alle instellingen opnieuw instellen?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>De instellingen voor de klep, NumLock en beeldschermen worden teruggezet naar de standaardwaarden. Dit kan niet ongedaan worden gemaakt.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Stelt &apos;Als ik de klep sluit&apos; (aangesloten) in op &apos;Geen actie ondernemen&apos; zolang er een extern beeldscherm is aangesloten.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Klepinstelling omschakelen</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Stelt &apos;Als ik de klep sluit&apos; (aangesloten) in op &apos;Geen actie ondernemen&apos; zolang er een extern beeldscherm is aangesloten. Zet het terug naar je eigen instelling wanneer het beeldscherm wordt losgekoppeld.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Als ik de klep sluit (aangesloten)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Je instelling</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>De waarde die wordt hersteld als er geen extern beeldscherm is aangesloten. Als je deze wijzigt in de Windows-instellingen, wordt dit aangepast.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Niet gewijzigd vanwege onvoldoende machtigingen. Controleer of je bent aangemeld met een beheerdersaccount.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Onderbroken, dus je instelling blijft behouden.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Deze functie is uitgeschakeld, dus je instelling blijft behouden.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Hoe het werkt</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Alleen de waarde voor &apos;aangesloten&apos; van het actieve energiebeheerschema wordt gewijzigd. De batterij-instelling wordt nooit aangeraakt.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Als het externe beeldscherm wordt losgekoppeld terwijl de klep gesloten is, doet ClamshellWatcher wat Windows zou doen bij het sluiten van de klep (slaapstand of sluimerstand). Het wordt nooit afgesloten.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Schakelt NumLock om op basis van de aangesloten beeldschermen.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>NumLock omschakelen</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Schakelt NumLock om op basis van de aangesloten beeldschermen. Er wordt alleen omgeschakeld wanneer de aangesloten beeldschermen veranderen, en bij opstarten, hervatten en ontgrendelen.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Huidige NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Onderbroken, dus NumLock wordt niet omgeschakeld.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Deze functie is uitgeschakeld, dus NumLock wordt niet omgeschakeld.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Standaardwaarden</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Als er een extern beeldscherm is aangesloten</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Wordt gebruikt als er geen instelling is voor de combinatie of voor een afzonderlijk beeldscherm.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Als er geen extern beeldscherm is aangesloten</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&apos;Vorige status herstellen&apos; zet NumLock terug zoals het was vlak voordat een extern beeldscherm werd aangesloten.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Niet wijzigen</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Vorige status herstellen</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Niet ingesteld (andere instellingen volgen)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Aangesloten beeldschermen</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Zoekt in deze volgorde: combinatie-instelling → instelling per beeldscherm (hoofdbeeldscherm eerst) → standaardwaarde.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Er is geen extern beeldscherm aangesloten</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Volgt de instelling &apos;Als er geen extern beeldscherm is aangesloten&apos; ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Gebruikte instelling</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Deze combinatie</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Model {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Opgeslagen instellingen</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Instellingen voor beeldschermen en combinaties die nu niet zijn aangesloten. Aangesloten beeldschermen kun je hierboven wijzigen.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Geen instellingen voor losgekoppelde beeldschermen</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Als je een ander beeldscherm instelt, kun je de instelling ervan hier wijzigen of verwijderen nadat je het hebt losgekoppeld.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Combinatie: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} beeldschermen</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Deze instelling verwijderen</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Instelling voor geen extern beeldscherm</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Instelling voor combinatie &apos;{0}&apos;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Instelling voor &apos;{0}&apos;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Instelling voor &apos;{0}&apos; (gevonden op model)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Standaardwaarde bij aansluiten</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Stelt &apos;Als ik de klep sluit&apos; (aangesloten) in op &apos;Geen actie ondernemen&apos; zolang er een extern beeldscherm is aangesloten. Kan ook NumLock omschakelen op basis van de aangesloten beeldschermen.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Versie: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Broncode</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Bestanden</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Logboekmap openen</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Instellingenmap openen</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Onderbreken</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Het omschakelen van de klepinstelling en NumLock onderbreken</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Hervatten</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Het omschakelen van de klepinstelling en NumLock hervatten</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Status weergeven</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>De huidige status in een melding weergeven</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Instellingen openen</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>De instellingen van ClamshellWatcher openen</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher wordt niet uitgevoerd</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Start het via ClamshellWatcher in het menu Start.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Kan de klepinstelling niet wijzigen</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Onvoldoende machtigingen. Controleer of je bent aangemeld met een beheerdersaccount.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Niet afgesloten</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&apos;Als ik de klep sluit&apos; is ingesteld op &apos;Afsluiten&apos;, dus dit is niet automatisch uitgevoerd.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Kan niet naar de sluimerstand gaan. Controleer of de sluimerstand niet is uitgeschakeld.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Kan niet naar de slaapstand of de sluimerstand gaan. Controleer het logboek.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Kan &apos;Uitvoeren bij opstarten&apos; niet wijzigen</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Onvoldoende machtigingen of de taak is niet geregistreerd. Controleer of je bent aangemeld met een beheerdersaccount.</value></data>
+</root>

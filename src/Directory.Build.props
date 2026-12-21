@@ -1,0 +1,30 @@
+<Project>
+
+  <!--
+    src 以下のプロジェクトに共通の設定。
+
+    常駐（ClamshellWatcher.exe）と設定ウィンドウ（ClamshellWatcher.Settings.exe）は、
+    同じフォルダーに並べて配る（互いを起動し合い、.NET のランタイムも共有する）。
+    開発中のビルドでもそうなるよう、2 つの exe の出力先を
+    artifacts\bin\<Platform>\<Configuration>\ にそろえる。
+  -->
+  <PropertyGroup>
+    <!--
+      バージョンはここ 1 か所だけで決める（ModernFlyouts と同じ）。
+      常駐・設定ウィンドウ・共通ライブラリの版、設定ウィンドウのバージョン情報、常駐のログ、
+      MSI の版（installer\build-msi.ps1 がここから読む）がすべてこの値になる。
+      同じ版の MSI は上書きできないので、配る前に上げること。
+    -->
+    <Version>1.0.0</Version>
+
+    <!--
+      Platform を指定しないと AnyCPU になる（ソリューション経由では外から渡され、
+      プロジェクトの中では書き換えられない）。自己完結には RID が要るので、arm64 以外は x64 にする。
+    -->
+    <CwPlatform Condition="'$(Platform)' == 'arm64'">arm64</CwPlatform>
+    <CwPlatform Condition="'$(Platform)' != 'arm64'">x64</CwPlatform>
+
+    <CwAppOutputPath>$(MSBuildThisFileDirectory)..\artifacts\bin\$(CwPlatform)\$(Configuration)\</CwAppOutputPath>
+  </PropertyGroup>
+
+</Project>

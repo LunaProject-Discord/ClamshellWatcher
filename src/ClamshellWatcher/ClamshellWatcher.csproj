@@ -1,0 +1,61 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+
+    <!--
+      Windows SDK の WinRT 投影（Windows.System.DispatcherQueue と、トースト通知の
+      Windows.UI.Notifications）を使うため、Windows の版を付けた TFM にする。
+      UI フレームワーク（WinUI / WinForms / WPF）は使わない。画面は ClamshellWatcher.Settings が持つ。
+    -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RootNamespace>ClamshellWatcher</RootNamespace>
+    <AssemblyName>ClamshellWatcher</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <Product>ClamshellWatcher</Product>
+    <Description>外部ディスプレイ接続中だけ、電源接続時に蓋を閉じたときの動作を「何もしない」にする</Description>
+
+    <!-- 他の端末にも配る前提のため、.NET も同梱する。配布先に何かを入れてもらう必要をなくす。 -->
+    <SelfContained>true</SelfContained>
+
+    <!-- x64 と arm64 の両方を作る。RID と出力先は src\Directory.Build.props の CwPlatform から決める。 -->
+    <Platforms>x64;arm64</Platforms>
+    <RuntimeIdentifier>win-$(CwPlatform)</RuntimeIdentifier>
+    <OutputPath>$(CwAppOutputPath)</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <!-- exe 本体の絵柄（エクスプローラー・スタートメニューのショートカット）。tools\make-icon.ps1 で作る。 -->
+    <ApplicationIcon>..\..\assets\AppIcon.ico</ApplicationIcon>
+
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClamshellWatcher.Common\ClamshellWatcher.Common.csproj" />
+
+    <!-- SystemEvents.DisplaySettingsChanged のため。WinForms / WPF を使わないので単体で参照する。 -->
+    <PackageReference Include="Microsoft.Win32.SystemEvents" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      実行時に読む分（設定ウィンドウのタイトルバー・タスクバー、トースト通知の送り主）。exe への埋め込みとは別。
+      常駐と設定ウィンドウは同じフォルダーに出るので、どちらからも Assets\AppIcon.ico で読める。
+    -->
+    <Content Include="..\..\assets\AppIcon.ico" Link="Assets\AppIcon.ico" CopyToOutputDirectory="PreserveNewest" />
+
+    <!--
+      ジャンプリストのタスクのアイコン（tools\make-task-icons.ps1 で作る）。ジャンプリストは常駐が登録する。
+      Light・Dark の 2 組があり、タスクバーのライト / ダークに合わせて使い分ける。
+    -->
+    <Content Include="..\..\assets\Tasks\**\*.ico" Link="Assets\Tasks\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

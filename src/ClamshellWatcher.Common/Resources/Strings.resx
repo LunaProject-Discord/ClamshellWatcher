@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（英語。既定）。
+  キーは Strings.resx と Strings.ja.resx でそろえる。文言を足すときは両方に足すこと。
+  {0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher Settings</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Settings</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>General</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Lid</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>About</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher is not running</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>The lid setting and NumLock will not be switched. Your settings are saved and will be used when it starts.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Start</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Error</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Could not save the settings. Check the log.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Could not send the request to ClamshellWatcher. Make sure it is running.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Could not start ClamshellWatcher. Check the log.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Common_No" xml:space="preserve"><value>No</value></data>
+  <data name="Common_On" xml:space="preserve"><value>On</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>On</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Off</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>System default</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (battery)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS or similar</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Closed</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Do nothing</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Sleep</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Hibernate</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Shut down</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Unknown ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (main)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>External display</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>External display ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>External display</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Yes ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Power / Lid</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Power: {0} / Lid: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Unknown because ClamshellWatcher is not running.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Could not read the status.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (running)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (paused)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Paused</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Resumed</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>External display: {0} / Power: {1} / Lid: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>When the lid is closed (plugged in): {0} (your setting: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Cannot change it: insufficient permissions</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Status</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Features</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Behavior</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Additional settings</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Pause</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Paused</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Stops switching the lid setting and NumLock. The lid setting goes back to your setting.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>The lid setting and NumLock are not being switched. The lid setting stays at your setting.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Pause</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Resume</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>When the lid is closed (plugged in): {0} (your setting: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Run at startup</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Starts ClamshellWatcher when you sign in.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Cannot be changed because ClamshellWatcher is not running.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>The startup task is not registered, or its state cannot be read.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Language</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Reopen the settings window to apply the language. Notifications and the jump list change right away.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Reopen</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Exit ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Puts the lid setting back to your setting, then exits. It starts again the next time you sign in.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Exit</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Reset all settings to default</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Clears the lid, NumLock, and monitor settings and returns to the initial state. Also resumes if paused.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Reset</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Reset all settings?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>The lid, NumLock, and monitor settings will be returned to the defaults. This cannot be undone.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>While an external display is connected, sets &quot;When I close the lid&quot; (plugged in) to &quot;Do nothing&quot;.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Switch the lid setting</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>While an external display is connected, sets &quot;When I close the lid&quot; (plugged in) to &quot;Do nothing&quot;. Puts it back to your setting when the display is disconnected.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>When I close the lid (plugged in)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Your setting</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>The value restored when no external display is connected. If you change it in Windows settings, this follows.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Not changed because of insufficient permissions. Make sure you are signed in with an administrator account.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Paused, so your setting is kept.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>This feature is off, so your setting is kept.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>How it works</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Only the &quot;plugged in&quot; value of the active power plan is changed. The battery setting is never touched.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>If the external display is disconnected while the lid is closed, ClamshellWatcher does what Windows would do when the lid closes (sleep or hibernate). It never shuts down.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Switches NumLock to match the connected monitors.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Switch NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Switches NumLock to match the connected monitors. It only switches when the connected monitors change, and at startup, resume, and unlock.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Current NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Paused, so NumLock is not switched.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>This feature is off, so NumLock is not switched.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Defaults</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>When an external monitor is connected</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Used when neither the combination nor any single monitor has a setting.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>When no external monitor is connected</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;Restore previous state&quot; returns NumLock to how it was just before an external monitor was connected.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Don&apos;t change</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Restore previous state</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Not set (follow other settings)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Connected monitors</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Looks in this order: combination setting → single monitor setting (main display first) → default.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>No external monitor is connected</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Follows the &quot;When no external monitor is connected&quot; setting ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Setting in use</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>This combination</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Model {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Saved settings</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Settings for monitors and combinations that are not connected now. Connected ones can be changed above.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>No settings for disconnected monitors</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>If you set up another monitor, you can change or delete its setting here after disconnecting it.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Combination: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} monitors</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Delete this setting</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Setting for no external monitor</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Setting for combination &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Setting for &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Setting for &quot;{0}&quot; (matched by model)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Default when connected</value></data>
+  <data name="About_Description" xml:space="preserve"><value>While an external display is connected, sets &quot;When I close the lid&quot; (plugged in) to &quot;Do nothing&quot;. It can also switch NumLock to match the connected monitors.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Source code</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Files</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Open log folder</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Open settings folder</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Pause</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Pause switching the lid setting and NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Resume</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Resume switching the lid setting and NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Show status</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Show the current status in a notification</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Open settings</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Open the ClamshellWatcher settings</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher is not running</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Start it from ClamshellWatcher in the Start menu.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Cannot change the lid setting</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Insufficient permissions. Make sure you are signed in with an administrator account.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Did not shut down</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;When I close the lid&quot; is set to &quot;Shut down&quot;, so it was not done automatically.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Could not hibernate. Make sure hibernation is not turned off.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Could neither sleep nor hibernate. Check the log.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Could not change &quot;Run at startup&quot;</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Permissions are insufficient, or the task is not registered. Make sure you are signed in with an administrator account.</value></data>
+</root>

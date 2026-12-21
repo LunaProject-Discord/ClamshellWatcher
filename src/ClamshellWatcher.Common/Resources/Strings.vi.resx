@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Vietnamese）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Cài đặt ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Cài đặt</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Chung</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Nắp máy</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Giới thiệu</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher không chạy</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Cài đặt nắp máy và NumLock sẽ không được chuyển đổi. Cài đặt của bạn đã được lưu và sẽ được dùng khi ứng dụng khởi động.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Khởi động</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Lỗi</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Không thể lưu cài đặt. Hãy kiểm tra nhật ký.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Không thể gửi yêu cầu tới ClamshellWatcher. Hãy đảm bảo ứng dụng đang chạy.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Không thể khởi động ClamshellWatcher. Hãy kiểm tra nhật ký.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Không xác định</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Có</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Không</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Bật</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Tắt</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Bật</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Tắt</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Hủy</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Mặc định hệ thống</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (pin)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS hoặc tương tự</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Mở</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Đóng</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Không làm gì</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Ngủ</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Ngủ đông</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Tắt máy</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Không xác định ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (chính)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Màn hình ngoài</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Màn hình ngoài ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Màn hình ngoài</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Có ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Nguồn / Nắp máy</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Nguồn: {0} / Nắp máy: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Không xác định vì ClamshellWatcher không chạy.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Không thể đọc trạng thái.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (đang chạy)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (đã tạm dừng)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Đã tạm dừng</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Đã tiếp tục</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Màn hình ngoài: {0} / Nguồn: {1} / Nắp máy: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Khi tôi đóng nắp (đang cắm điện): {0} (cài đặt của bạn: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Không thể thay đổi: không đủ quyền</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Trạng thái</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Tính năng</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Hoạt động</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Cài đặt bổ sung</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Tạm dừng</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Đã tạm dừng</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Dừng chuyển đổi cài đặt nắp máy và NumLock. Cài đặt nắp máy sẽ trở về cài đặt của bạn.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Cài đặt nắp máy và NumLock không được chuyển đổi. Cài đặt nắp máy được giữ theo cài đặt của bạn.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Tạm dừng</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Tiếp tục</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Khi tôi đóng nắp (đang cắm điện): {0} (cài đặt của bạn: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Chạy khi khởi động</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Khởi động ClamshellWatcher khi bạn đăng nhập.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Không thể thay đổi vì ClamshellWatcher không chạy.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Tác vụ khởi động chưa được đăng ký hoặc không thể đọc trạng thái của tác vụ.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Ngôn ngữ</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Mở lại cửa sổ cài đặt để áp dụng ngôn ngữ. Thông báo và danh sách nhảy sẽ thay đổi ngay.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Mở lại</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Thoát ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Đưa cài đặt nắp máy về cài đặt của bạn rồi thoát. Ứng dụng sẽ khởi động lại vào lần đăng nhập tiếp theo.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Thoát</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Đặt lại tất cả cài đặt về mặc định</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Xóa cài đặt nắp máy, NumLock và màn hình, rồi trở về trạng thái ban đầu. Cũng tiếp tục nếu đang tạm dừng.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Đặt lại</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Đặt lại tất cả cài đặt?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Cài đặt nắp máy, NumLock và màn hình sẽ trở về mặc định. Không thể hoàn tác thao tác này.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Trong khi có màn hình ngoài được kết nối, đặt &quot;Khi tôi đóng nắp&quot; (đang cắm điện) thành &quot;Không làm gì&quot;.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Chuyển đổi cài đặt nắp máy</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Trong khi có màn hình ngoài được kết nối, đặt &quot;Khi tôi đóng nắp&quot; (đang cắm điện) thành &quot;Không làm gì&quot;. Trả về cài đặt của bạn khi ngắt kết nối màn hình.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Khi tôi đóng nắp (đang cắm điện)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Cài đặt của bạn</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Giá trị được khôi phục khi không có màn hình ngoài nào được kết nối. Nếu bạn thay đổi trong cài đặt Windows, giá trị này cũng thay đổi theo.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Chưa thay đổi vì không đủ quyền. Hãy đảm bảo bạn đã đăng nhập bằng tài khoản quản trị viên.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Đang tạm dừng nên cài đặt của bạn được giữ nguyên.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Tính năng này đang tắt nên cài đặt của bạn được giữ nguyên.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Cách hoạt động</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Chỉ thay đổi giá trị &quot;đang cắm điện&quot; của gói điện năng hiện hoạt. Cài đặt khi dùng pin không bao giờ bị thay đổi.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Nếu màn hình ngoài bị ngắt kết nối khi nắp đang đóng, ClamshellWatcher sẽ thực hiện thao tác mà Windows sẽ làm khi đóng nắp (ngủ hoặc ngủ đông). Ứng dụng không bao giờ tắt máy.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Chuyển đổi NumLock theo các màn hình được kết nối.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Chuyển đổi NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Chuyển đổi NumLock theo các màn hình được kết nối. Chỉ chuyển đổi khi các màn hình được kết nối thay đổi và khi khởi động, tiếp tục từ chế độ ngủ hoặc mở khóa.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>NumLock hiện tại</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Đang tạm dừng nên NumLock không được chuyển đổi.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Tính năng này đang tắt nên NumLock không được chuyển đổi.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Mặc định</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Khi có màn hình ngoài được kết nối</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Được dùng khi cả tổ hợp lẫn từng màn hình riêng lẻ đều không có cài đặt.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Khi không có màn hình ngoài nào được kết nối</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;Khôi phục trạng thái trước&quot; đưa NumLock về trạng thái ngay trước khi kết nối màn hình ngoài.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Không thay đổi</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Khôi phục trạng thái trước</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Chưa đặt (theo cài đặt khác)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Màn hình được kết nối</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Tìm theo thứ tự: cài đặt tổ hợp → cài đặt từng màn hình (ưu tiên màn hình chính) → mặc định.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Không có màn hình ngoài nào được kết nối</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Theo cài đặt &quot;Khi không có màn hình ngoài nào được kết nối&quot; ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Cài đặt đang dùng</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Tổ hợp này</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Kiểu máy {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Cài đặt đã lưu</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Cài đặt cho các màn hình và tổ hợp hiện không được kết nối. Các màn hình đang kết nối có thể được thay đổi ở trên.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Không có cài đặt cho màn hình chưa kết nối</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Nếu bạn thiết lập một màn hình khác, bạn có thể thay đổi hoặc xóa cài đặt của màn hình đó tại đây sau khi ngắt kết nối.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Tổ hợp: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} màn hình</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Xóa cài đặt này</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Cài đặt khi không có màn hình ngoài</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Cài đặt cho tổ hợp &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Cài đặt cho &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Cài đặt cho &quot;{0}&quot; (khớp theo kiểu máy)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Mặc định khi kết nối</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Trong khi có màn hình ngoài được kết nối, đặt &quot;Khi tôi đóng nắp&quot; (đang cắm điện) thành &quot;Không làm gì&quot;. Ứng dụng cũng có thể chuyển đổi NumLock theo các màn hình được kết nối.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Phiên bản: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Mã nguồn</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Tệp</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Mở thư mục nhật ký</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Mở thư mục cài đặt</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Tạm dừng</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Tạm dừng chuyển đổi cài đặt nắp máy và NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Tiếp tục</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Tiếp tục chuyển đổi cài đặt nắp máy và NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Hiển thị trạng thái</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Hiển thị trạng thái hiện tại trong thông báo</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Mở cài đặt</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Mở cài đặt ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher không chạy</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Hãy khởi động từ ClamshellWatcher trong menu Bắt đầu.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Không thể thay đổi cài đặt nắp máy</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Không đủ quyền. Hãy đảm bảo bạn đã đăng nhập bằng tài khoản quản trị viên.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Đã không tắt máy</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;Khi tôi đóng nắp&quot; được đặt thành &quot;Tắt máy&quot; nên thao tác này không được thực hiện tự động.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Không thể ngủ đông. Hãy đảm bảo chế độ ngủ đông chưa bị tắt.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Không thể ngủ cũng như ngủ đông. Hãy kiểm tra nhật ký.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Không thể thay đổi &quot;Chạy khi khởi động&quot;</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Không đủ quyền hoặc tác vụ chưa được đăng ký. Hãy đảm bảo bạn đã đăng nhập bằng tài khoản quản trị viên.</value></data>
+</root>

@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Icelandic）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Stillingar ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Stillingar</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Almennt</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Lok</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Um</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher er ekki í gangi</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Lokstillingu og NumLock verður ekki skipt. Stillingarnar þínar eru vistaðar og verða notaðar þegar forritið ræsist.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Ræsa</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Villa</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Ekki tókst að vista stillingarnar. Skoðaðu annálinn.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Ekki tókst að senda beiðnina til ClamshellWatcher. Gakktu úr skugga um að það sé í gangi.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Ekki tókst að ræsa ClamshellWatcher. Skoðaðu annálinn.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Óþekkt</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Já</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Nei</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Kveikt</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Slökkt</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Kveikt</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Slökkt</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Hætta við</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Sjálfgildi kerfis</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (rafhlaða)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS eða sambærilegt</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Opið</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Lokað</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Gera ekkert</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Svefn</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Dvali</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Slökkva</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Óþekkt ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (aðalskjár)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Ytri skjár</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Ytri skjár ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Ytri skjár</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Já ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Orka/lok</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Orka: {0} / lok: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Óþekkt vegna þess að ClamshellWatcher er ekki í gangi.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Ekki tókst að lesa stöðuna.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (í gangi)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (í hléi)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Í hléi</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Haldið áfram</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Ytri skjár: {0} / orka: {1} / lok: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Þegar lokinu er lokað (í sambandi): {0} (þín stilling: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Ekki hægt að breyta: ófullnægjandi heimildir</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Staða</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Eiginleikar</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Hegðun</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Fleiri stillingar</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Gera hlé</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Í hléi</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Hættir að skipta um lokstillingu og NumLock. Lokstillingin fer aftur í þína stillingu.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Lokstillingu og NumLock er ekki skipt. Lokstillingin helst í þinni stillingu.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Gera hlé</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Halda áfram</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Þegar lokinu er lokað (í sambandi): {0} (þín stilling: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Keyra við ræsingu</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Ræsir ClamshellWatcher þegar þú skráir þig inn.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Ekki hægt að breyta vegna þess að ClamshellWatcher er ekki í gangi.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Ræsingarverkið er ekki skráð eða ekki er hægt að lesa stöðu þess.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Tungumál</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Opnaðu stillingagluggann aftur til að virkja tungumálið. Tilkynningar og stökklistinn breytast strax.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Opna aftur</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Hætta í ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Setur lokstillinguna aftur í þína stillingu og hættir síðan. Forritið ræsist aftur næst þegar þú skráir þig inn.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Hætta</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Endurstilla allar stillingar á sjálfgildi</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Hreinsar stillingar fyrir lok, NumLock og skjái og fer aftur í upphafsstöðu. Heldur einnig áfram ef gert hefur verið hlé.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Endurstilla</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Endurstilla allar stillingar?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Stillingar fyrir lok, NumLock og skjái verða færðar aftur í sjálfgildi. Ekki er hægt að afturkalla þetta.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Stillir „Þegar ég loka lokinu“ (í sambandi) á „Gera ekkert“ meðan ytri skjár er tengdur.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Skipta um lokstillingu</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Stillir „Þegar ég loka lokinu“ (í sambandi) á „Gera ekkert“ meðan ytri skjár er tengdur. Setur hana aftur í þína stillingu þegar skjárinn er aftengdur.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Þegar ég loka lokinu (í sambandi)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Þín stilling</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Gildið sem er endurheimt þegar enginn ytri skjár er tengdur. Ef þú breytir því í stillingum Windows fylgir þetta með.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Ekki breytt vegna ófullnægjandi heimilda. Gakktu úr skugga um að þú sért skráð(ur) inn með stjórnandareikningi.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Í hléi, svo stillingin þín helst.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Slökkt er á þessum eiginleika, svo stillingin þín helst.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Hvernig þetta virkar</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Aðeins gildinu „í sambandi“ í virku orkuáætluninni er breytt. Rafhlöðustillingin er aldrei snert.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Ef ytri skjárinn er aftengdur meðan lokið er lokað gerir ClamshellWatcher það sem Windows myndi gera þegar lokinu er lokað (svefn eða dvali). Það slekkur aldrei á tölvunni.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Skiptir um NumLock eftir tengdum skjáum.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Skipta um NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Skiptir um NumLock eftir tengdum skjáum. Aðeins er skipt þegar tengdir skjáir breytast og við ræsingu, endurræsingu úr svefni og aflæsingu.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Núverandi NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Í hléi, svo NumLock er ekki skipt.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Slökkt er á þessum eiginleika, svo NumLock er ekki skipt.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Sjálfgildi</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Þegar ytri skjár er tengdur</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Notað þegar hvorki samsetningin né stakur skjár hefur stillingu.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Þegar enginn ytri skjár er tengdur</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>„Endurheimta fyrri stöðu“ setur NumLock aftur eins og það var rétt áður en ytri skjár var tengdur.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Ekki breyta</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Endurheimta fyrri stöðu</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Ekki stillt (fylgja öðrum stillingum)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Tengdir skjáir</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Leitar í þessari röð: stilling samsetningar → stilling staks skjás (aðalskjár fyrst) → sjálfgildi.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Enginn ytri skjár er tengdur</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Fylgir stillingunni „Þegar enginn ytri skjár er tengdur“ ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Stilling í notkun</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Þessi samsetning</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Gerð {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Vistaðar stillingar</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Stillingar fyrir skjái og samsetningar sem eru ekki tengd núna. Hægt er að breyta tengdum skjáum hér fyrir ofan.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Engar stillingar fyrir aftengda skjái</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Ef þú setur upp annan skjá geturðu breytt eða eytt stillingu hans hér eftir að hann hefur verið aftengdur.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Samsetning: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} skjáir</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Eyða þessari stillingu</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Stilling þegar enginn ytri skjár er tengdur</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Stilling fyrir samsetninguna „{0}“</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Stilling fyrir „{0}“</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Stilling fyrir „{0}“ (samsvörun eftir gerð)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Sjálfgildi við tengingu</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Stillir „Þegar ég loka lokinu“ (í sambandi) á „Gera ekkert“ meðan ytri skjár er tengdur. Getur einnig skipt um NumLock eftir tengdum skjáum.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Útgáfa: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Frumkóði</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Skrár</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Opna annálamöppu</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Opna stillingamöppu</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Gera hlé</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Gera hlé á skiptingu lokstillingar og NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Halda áfram</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Halda áfram skiptingu lokstillingar og NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Sýna stöðu</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Sýna núverandi stöðu í tilkynningu</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Opna stillingar</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Opna stillingar ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher er ekki í gangi</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Ræstu það úr ClamshellWatcher í upphafsvalmyndinni.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Ekki hægt að breyta lokstillingunni</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Ófullnægjandi heimildir. Gakktu úr skugga um að þú sért skráð(ur) inn með stjórnandareikningi.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Ekki var slökkt</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>„Þegar ég loka lokinu“ er stillt á „Slökkva“, svo það var ekki gert sjálfkrafa.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Ekki tókst að fara í dvala. Gakktu úr skugga um að ekki sé slökkt á dvala.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Hvorki tókst að fara í svefn né dvala. Skoðaðu annálinn.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Ekki tókst að breyta „Keyra við ræsingu“</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Heimildir eru ófullnægjandi eða verkið er ekki skráð. Gakktu úr skugga um að þú sért skráð(ur) inn með stjórnandareikningi.</value></data>
+</root>

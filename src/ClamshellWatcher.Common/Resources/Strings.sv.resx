@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Swedish）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Inställningar för ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Inställningar</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Allmänt</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Lock</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Om</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher körs inte</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Lockinställningen och NumLock växlas inte. Dina inställningar är sparade och används när programmet startar.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Starta</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Fel</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Det gick inte att spara inställningarna. Kontrollera loggen.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Det gick inte att skicka begäran till ClamshellWatcher. Kontrollera att det körs.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Det gick inte att starta ClamshellWatcher. Kontrollera loggen.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Okänt</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Ja</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Nej</value></data>
+  <data name="Common_On" xml:space="preserve"><value>På</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Av</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>På</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Av</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Avbryt</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Systemstandard</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (batteri)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS eller liknande</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Öppet</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Stängt</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Gör ingenting</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Strömsparläge</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Viloläge</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Stäng av</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Okänt ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (huvudskärm)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Extern skärm</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Extern skärm ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Extern skärm</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Ja ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Ström/lock</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Ström: {0} / lock: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Okänt eftersom ClamshellWatcher inte körs.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Det gick inte att läsa statusen.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (körs)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (pausat)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Pausat</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Återupptaget</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Extern skärm: {0} / ström: {1} / lock: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>När locket stängs (ansluten): {0} (din inställning: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Kan inte ändras: otillräcklig behörighet</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Status</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Funktioner</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Beteende</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Ytterligare inställningar</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Pausa</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Pausat</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Slutar växla lockinställningen och NumLock. Lockinställningen återgår till din inställning.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Lockinställningen och NumLock växlas inte. Lockinställningen behåller din inställning.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Pausa</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Återuppta</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>När locket stängs (ansluten): {0} (din inställning: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Kör vid start</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Startar ClamshellWatcher när du loggar in.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Kan inte ändras eftersom ClamshellWatcher inte körs.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Startuppgiften är inte registrerad, eller så går det inte att läsa dess tillstånd.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Språk</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Öppna inställningsfönstret igen för att tillämpa språket. Aviseringar och hopplistan ändras direkt.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Öppna igen</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Avsluta ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Återställer lockinställningen till din inställning och avslutar sedan. Programmet startar igen nästa gång du loggar in.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Avsluta</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Återställ alla inställningar till standard</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Rensar inställningarna för lock, NumLock och skärmar och återgår till ursprungsläget. Återupptar även om det är pausat.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Återställ</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Vill du återställa alla inställningar?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Inställningarna för lock, NumLock och skärmar återställs till standard. Det går inte att ångra.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Ställer in ”När jag stänger locket” (ansluten) på ”Gör ingenting” medan en extern skärm är ansluten.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Växla lockinställningen</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Ställer in ”När jag stänger locket” (ansluten) på ”Gör ingenting” medan en extern skärm är ansluten. Återställer din inställning när skärmen kopplas från.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>När jag stänger locket (ansluten)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Din inställning</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Värdet som återställs när ingen extern skärm är ansluten. Om du ändrar det i Windows-inställningarna följer detta med.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Inte ändrat på grund av otillräcklig behörighet. Kontrollera att du är inloggad med ett administratörskonto.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Pausat, så din inställning behålls.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Funktionen är avstängd, så din inställning behålls.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Så fungerar det</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Endast värdet för ”ansluten” i det aktiva energischemat ändras. Batteriinställningen ändras aldrig.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Om den externa skärmen kopplas från medan locket är stängt gör ClamshellWatcher det som Windows skulle göra när locket stängs (strömsparläge eller viloläge). Datorn stängs aldrig av.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Växlar NumLock efter de anslutna skärmarna.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Växla NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Växlar NumLock efter de anslutna skärmarna. Växlingen sker bara när de anslutna skärmarna ändras samt vid start, återupptagning och upplåsning.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Aktuellt NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Pausat, så NumLock växlas inte.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Funktionen är avstängd, så NumLock växlas inte.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Standardvärden</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>När en extern skärm är ansluten</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Används när varken kombinationen eller någon enskild skärm har en inställning.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>När ingen extern skärm är ansluten</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>”Återställ föregående läge” återställer NumLock till hur det var precis innan en extern skärm anslöts.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Ändra inte</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Återställ föregående läge</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Inte inställt (följ andra inställningar)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Anslutna skärmar</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Söker i den här ordningen: kombinationsinställning → inställning för enskild skärm (huvudskärmen först) → standard.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Ingen extern skärm är ansluten</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Följer inställningen ”När ingen extern skärm är ansluten” ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Inställning som används</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Den här kombinationen</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Modell {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Sparade inställningar</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Inställningar för skärmar och kombinationer som inte är anslutna nu. Anslutna kan ändras ovan.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Inga inställningar för frånkopplade skärmar</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Om du konfigurerar en annan skärm kan du ändra eller ta bort dess inställning här när den har kopplats från.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Kombination: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} skärmar</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Ta bort den här inställningen</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Inställning för ingen extern skärm</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Inställning för kombinationen ”{0}”</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Inställning för ”{0}”</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Inställning för ”{0}” (matchad efter modell)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Standard vid anslutning</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Ställer in ”När jag stänger locket” (ansluten) på ”Gör ingenting” medan en extern skärm är ansluten. Kan även växla NumLock efter de anslutna skärmarna.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Källkod</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Filer</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Öppna loggmappen</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Öppna inställningsmappen</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Pausa</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Pausa växlingen av lockinställningen och NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Återuppta</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Återuppta växlingen av lockinställningen och NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Visa status</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Visa aktuell status i en avisering</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Öppna inställningar</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Öppna inställningarna för ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher körs inte</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Starta det från ClamshellWatcher på Start-menyn.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Det går inte att ändra lockinställningen</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Otillräcklig behörighet. Kontrollera att du är inloggad med ett administratörskonto.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Datorn stängdes inte av</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>”När jag stänger locket” är inställt på ”Stäng av”, så det utfördes inte automatiskt.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Det gick inte att försätta datorn i viloläge. Kontrollera att viloläget inte är inaktiverat.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Det gick varken att försätta datorn i strömsparläge eller viloläge. Kontrollera loggen.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Det gick inte att ändra ”Kör vid start”</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Behörigheten är otillräcklig, eller så är uppgiften inte registrerad. Kontrollera att du är inloggad med ett administratörskonto.</value></data>
+</root>

@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Hungarian）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher beállításai</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Beállítások</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Általános</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Fedél</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Névjegy</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>A ClamshellWatcher nem fut</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>A fedélbeállítás és a NumLock nem lesz átváltva. A beállítások mentve vannak, és indításkor lesznek érvényesek.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Indítás</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Hiba</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Nem sikerült menteni a beállításokat. Ellenőrizze a naplót.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Nem sikerült elküldeni a kérést a ClamshellWatchernek. Győződjön meg arról, hogy fut.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Nem sikerült elindítani a ClamshellWatchert. Ellenőrizze a naplót.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Ismeretlen</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Igen</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Nem</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Be</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Ki</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Be</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Ki</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Rendszer alapértelmezése</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (akkumulátor)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS vagy hasonló</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Nyitva</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Lecsukva</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Ne történjen semmi</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Alvó állapot</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Hibernálás</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Leállítás</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Ismeretlen ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (fő)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Külső kijelző</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Külső kijelző ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Külső kijelző</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Igen ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Áramellátás / fedél</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Áramellátás: {0} / fedél: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Ismeretlen, mert a ClamshellWatcher nem fut.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Nem sikerült beolvasni az állapotot.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (fut)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (szüneteltetve)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Szüneteltetve</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Folytatva</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Külső kijelző: {0} / áramellátás: {1} / fedél: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>A fedél lecsukásakor (hálózati áramról): {0} (saját beállítás: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Nem módosítható: nincs elegendő jogosultság</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Állapot</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Funkciók</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Működés</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>További beállítások</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Szüneteltetés</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Szüneteltetve</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Leállítja a fedélbeállítás és a NumLock átváltását. A fedélbeállítás visszaáll a saját beállításra.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>A fedélbeállítás és a NumLock nincs átváltva. A fedélbeállítás a saját beállításon marad.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Szüneteltetés</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Folytatás</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>A fedél lecsukásakor (hálózati áramról): {0} (saját beállítás: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Futtatás indításkor</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Bejelentkezéskor elindítja a ClamshellWatchert.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Nem módosítható, mert a ClamshellWatcher nem fut.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Az indítási feladat nincs regisztrálva, vagy az állapota nem olvasható be.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Nyelv</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>A nyelv alkalmazásához nyissa meg újra a beállítások ablakát. Az értesítések és a gyorslista azonnal módosulnak.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Újbóli megnyitás</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Kilépés a ClamshellWatcherből</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Visszaállítja a fedélbeállítást a saját beállításra, majd kilép. A következő bejelentkezéskor újra elindul.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Kilépés</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Minden beállítás visszaállítása alapértelmezettre</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Törli a fedél-, a NumLock- és a monitorbeállításokat, és visszaállítja a kezdeti állapotot. A szüneteltetést is megszünteti.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Visszaállítás</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Visszaállítja az összes beállítást?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>A fedél-, a NumLock- és a monitorbeállítások visszaállnak az alapértelmezett értékekre. Ez nem vonható vissza.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Amíg külső kijelző csatlakozik, „A fedél lecsukásakor” beállítást (hálózati áramról) „Ne történjen semmi” értékre állítja.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Fedélbeállítás átváltása</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Amíg külső kijelző csatlakozik, „A fedél lecsukásakor” beállítást (hálózati áramról) „Ne történjen semmi” értékre állítja. A kijelző leválasztásakor visszaállítja a saját beállítást.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>A fedél lecsukásakor (hálózati áramról)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Saját beállítás</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Az az érték, amely visszaáll, ha nincs csatlakoztatva külső kijelző. Ha módosítja a Windows beállításaiban, itt is követi a változást.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Nincs módosítva, mert nincs elegendő jogosultság. Győződjön meg arról, hogy rendszergazdai fiókkal jelentkezett be.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Szüneteltetve, ezért a saját beállítás marad érvényben.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Ez a funkció ki van kapcsolva, ezért a saját beállítás marad érvényben.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Működés</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Csak az aktív energiaséma „Hálózati áramról” értéke módosul. Az akkumulátoros beállítás soha nem változik.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Ha a külső kijelzőt lecsukott fedél mellett választják le, a ClamshellWatcher azt teszi, amit a Windows tenne a fedél lecsukásakor (alvó állapot vagy hibernálás). Leállítást soha nem végez.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>A csatlakoztatott monitoroknak megfelelően váltja a NumLock állapotát.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>NumLock átváltása</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>A csatlakoztatott monitoroknak megfelelően váltja a NumLock állapotát. Csak akkor vált, ha a csatlakoztatott monitorok megváltoznak, valamint indításkor, folytatáskor és zárolás feloldásakor.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Jelenlegi NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Szüneteltetve, ezért a NumLock nincs átváltva.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Ez a funkció ki van kapcsolva, ezért a NumLock nincs átváltva.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Alapértelmezések</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Ha külső monitor csatlakozik</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Akkor használatos, ha sem a kombinációhoz, sem egyetlen monitorhoz nincs beállítás.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Ha nem csatlakozik külső monitor</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>Az „Előző állapot visszaállítása” a NumLock állapotát arra állítja vissza, ami közvetlenül a külső monitor csatlakoztatása előtt volt.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Ne módosuljon</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Előző állapot visszaállítása</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Nincs beállítva (más beállítások szerint)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Csatlakoztatott monitorok</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Keresési sorrend: kombináció beállítása → egyes monitor beállítása (először a fő kijelző) → alapértelmezés.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Nincs csatlakoztatva külső monitor</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>A „Ha nem csatlakozik külső monitor” beállítást ({0}) követi.</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Használt beállítás</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Ez a kombináció</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Modell: {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Mentett beállítások</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>A jelenleg nem csatlakoztatott monitorok és kombinációk beállításai. A csatlakoztatottakét fent módosíthatja.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Nincsenek beállítások leválasztott monitorokhoz</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Ha egy másik monitort is beállít, annak leválasztása után itt módosíthatja vagy törölheti a beállítását.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Kombináció: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} monitor</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Beállítás törlése</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Beállítás külső monitor nélkül</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>„{0}” kombináció beállítása</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>„{0}” beállítása</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>„{0}” beállítása (modell alapján egyezik)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Alapértelmezés csatlakoztatáskor</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Amíg külső kijelző csatlakozik, „A fedél lecsukásakor” beállítást (hálózati áramról) „Ne történjen semmi” értékre állítja. A NumLock állapotát is válthatja a csatlakoztatott monitoroknak megfelelően.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Verzió: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Forráskód</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Fájlok</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Naplómappa megnyitása</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Beállításmappa megnyitása</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Szüneteltetés</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>A fedélbeállítás és a NumLock átváltásának szüneteltetése</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Folytatás</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>A fedélbeállítás és a NumLock átváltásának folytatása</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Állapot megjelenítése</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>A jelenlegi állapot megjelenítése értesítésben</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Beállítások megnyitása</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>A ClamshellWatcher beállításainak megnyitása</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>A ClamshellWatcher nem fut</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Indítsa el a Start menü ClamshellWatcher elemével.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>A fedélbeállítás nem módosítható</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Nincs elegendő jogosultság. Győződjön meg arról, hogy rendszergazdai fiókkal jelentkezett be.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Nem történt leállítás</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>„A fedél lecsukásakor” beállítás értéke „Leállítás”, ezért ez nem történt meg automatikusan.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Nem sikerült hibernálni. Győződjön meg arról, hogy a hibernálás nincs kikapcsolva.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Sem az alvó állapotba, sem a hibernálásba nem sikerült váltani. Ellenőrizze a naplót.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Nem sikerült módosítani a „Futtatás indításkor” beállítást</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Nincs elegendő jogosultság, vagy a feladat nincs regisztrálva. Győződjön meg arról, hogy rendszergazdai fiókkal jelentkezett be.</value></data>
+</root>

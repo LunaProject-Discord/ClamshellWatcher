@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Greek）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Ρυθμίσεις ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Ρυθμίσεις</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Γενικά</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Καπάκι</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Πληροφορίες</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>Το ClamshellWatcher δεν εκτελείται</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Η ρύθμιση καπακιού και το NumLock δεν θα αλλάζουν. Οι ρυθμίσεις σας έχουν αποθηκευτεί και θα χρησιμοποιηθούν κατά την εκκίνηση.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Εκκίνηση</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Σφάλμα</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων. Ελέγξτε το αρχείο καταγραφής.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η αποστολή της αίτησης στο ClamshellWatcher. Βεβαιωθείτε ότι εκτελείται.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η εκκίνηση του ClamshellWatcher. Ελέγξτε το αρχείο καταγραφής.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Άγνωστο</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Ναι</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Όχι</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Ενεργό</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Ανενεργό</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Ενεργό</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Ανενεργό</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Άκυρο</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Προεπιλογή συστήματος</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (μπαταρία)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS ή παρόμοιο</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Ανοιχτό</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Κλειστό</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Καμία ενέργεια</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Αναστολή λειτουργίας</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Αδρανοποίηση</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Τερματισμός λειτουργίας</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Άγνωστο ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (κύρια)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Εξωτερική οθόνη</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Εξωτερική οθόνη ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Εξωτερική οθόνη</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Ναι ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Τροφοδοσία / καπάκι</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Τροφοδοσία: {0} / καπάκι: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Άγνωστο, επειδή το ClamshellWatcher δεν εκτελείται.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η ανάγνωση της κατάστασης.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (σε εκτέλεση)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (σε παύση)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Σε παύση</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Συνεχίστηκε</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Εξωτερική οθόνη: {0} / τροφοδοσία: {1} / καπάκι: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Όταν κλείνω το καπάκι (με τροφοδοσία): {0} (η ρύθμισή σας: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Δεν είναι δυνατή η αλλαγή: ανεπαρκή δικαιώματα</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Κατάσταση</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Δυνατότητες</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Συμπεριφορά</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Πρόσθετες ρυθμίσεις</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Παύση</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Σε παύση</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Σταματά την αλλαγή της ρύθμισης καπακιού και του NumLock. Η ρύθμιση καπακιού επανέρχεται στη ρύθμισή σας.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Η ρύθμιση καπακιού και το NumLock δεν αλλάζουν. Η ρύθμιση καπακιού παραμένει στη ρύθμισή σας.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Παύση</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Συνέχεια</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Όταν κλείνω το καπάκι (με τροφοδοσία): {0} (η ρύθμισή σας: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Εκτέλεση κατά την εκκίνηση</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Εκκινεί το ClamshellWatcher όταν συνδέεστε.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Δεν είναι δυνατή η αλλαγή, επειδή το ClamshellWatcher δεν εκτελείται.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Η εργασία εκκίνησης δεν έχει καταχωρηθεί ή δεν είναι δυνατή η ανάγνωση της κατάστασής της.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Γλώσσα</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Ανοίξτε ξανά το παράθυρο ρυθμίσεων για να εφαρμοστεί η γλώσσα. Οι ειδοποιήσεις και η λίστα μετάβασης αλλάζουν αμέσως.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Άνοιγμα ξανά</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Έξοδος από το ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Επαναφέρει τη ρύθμιση καπακιού στη ρύθμισή σας και, στη συνέχεια, τερματίζεται. Θα ξεκινήσει ξανά την επόμενη φορά που θα συνδεθείτε.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Έξοδος</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Επαναφορά όλων των ρυθμίσεων στις προεπιλογές</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Διαγράφει τις ρυθμίσεις καπακιού, NumLock και οθονών και επιστρέφει στην αρχική κατάσταση. Επίσης, συνεχίζει τη λειτουργία, εάν είναι σε παύση.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Επαναφορά</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Επαναφορά όλων των ρυθμίσεων;</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Οι ρυθμίσεις καπακιού, NumLock και οθονών θα επανέλθουν στις προεπιλογές. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Όσο είναι συνδεδεμένη μια εξωτερική οθόνη, ορίζει το «Όταν κλείνω το καπάκι» (με τροφοδοσία) σε «Καμία ενέργεια».</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Αλλαγή της ρύθμισης καπακιού</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Όσο είναι συνδεδεμένη μια εξωτερική οθόνη, ορίζει το «Όταν κλείνω το καπάκι» (με τροφοδοσία) σε «Καμία ενέργεια». Όταν η οθόνη αποσυνδεθεί, επαναφέρει τη ρύθμισή σας.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Όταν κλείνω το καπάκι (με τροφοδοσία)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Η ρύθμισή σας</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Η τιμή που επαναφέρεται όταν δεν είναι συνδεδεμένη εξωτερική οθόνη. Εάν την αλλάξετε στις ρυθμίσεις των Windows, ενημερώνεται και εδώ.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Δεν άλλαξε λόγω ανεπαρκών δικαιωμάτων. Βεβαιωθείτε ότι έχετε συνδεθεί με λογαριασμό διαχειριστή.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Σε παύση, επομένως διατηρείται η ρύθμισή σας.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Αυτή η δυνατότητα είναι απενεργοποιημένη, επομένως διατηρείται η ρύθμισή σας.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Πώς λειτουργεί</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Αλλάζει μόνο η τιμή «Με τροφοδοσία» του ενεργού σχεδίου παροχής ενέργειας. Η ρύθμιση για μπαταρία δεν αλλάζει ποτέ.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Εάν η εξωτερική οθόνη αποσυνδεθεί ενώ το καπάκι είναι κλειστό, το ClamshellWatcher κάνει ό,τι θα έκαναν τα Windows κατά το κλείσιμο του καπακιού (αναστολή λειτουργίας ή αδρανοποίηση). Δεν κάνει ποτέ τερματισμό λειτουργίας.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Αλλάζει το NumLock ανάλογα με τις συνδεδεμένες οθόνες.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Αλλαγή του NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Αλλάζει το NumLock ανάλογα με τις συνδεδεμένες οθόνες. Αλλάζει μόνο όταν αλλάζουν οι συνδεδεμένες οθόνες, καθώς και κατά την εκκίνηση, τη συνέχιση και το ξεκλείδωμα.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Τρέχον NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Σε παύση, επομένως το NumLock δεν αλλάζει.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Αυτή η δυνατότητα είναι απενεργοποιημένη, επομένως το NumLock δεν αλλάζει.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Προεπιλογές</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Όταν είναι συνδεδεμένη εξωτερική οθόνη</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Χρησιμοποιείται όταν δεν υπάρχει ρύθμιση ούτε για τον συνδυασμό ούτε για κάποια μεμονωμένη οθόνη.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Όταν δεν είναι συνδεδεμένη εξωτερική οθόνη</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>Η επιλογή «Επαναφορά προηγούμενης κατάστασης» επαναφέρει το NumLock στην κατάσταση που είχε ακριβώς πριν από τη σύνδεση εξωτερικής οθόνης.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Χωρίς αλλαγή</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Επαναφορά προηγούμενης κατάστασης</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Δεν έχει οριστεί (βάσει άλλων ρυθμίσεων)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Συνδεδεμένες οθόνες</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Σειρά αναζήτησης: ρύθμιση συνδυασμού → ρύθμιση μεμονωμένης οθόνης (πρώτα η κύρια οθόνη) → προεπιλογή.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Δεν είναι συνδεδεμένη εξωτερική οθόνη</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Ακολουθεί τη ρύθμιση «Όταν δεν είναι συνδεδεμένη εξωτερική οθόνη» ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Ρύθμιση σε χρήση</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Αυτός ο συνδυασμός</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Μοντέλο {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Αποθηκευμένες ρυθμίσεις</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Ρυθμίσεις για οθόνες και συνδυασμούς που δεν είναι συνδεδεμένοι τώρα. Τις συνδεδεμένες μπορείτε να τις αλλάξετε παραπάνω.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Δεν υπάρχουν ρυθμίσεις για αποσυνδεδεμένες οθόνες</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Εάν ρυθμίσετε μια άλλη οθόνη, μπορείτε να αλλάξετε ή να διαγράψετε τη ρύθμισή της εδώ, αφού την αποσυνδέσετε.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Συνδυασμός: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>Οθόνες: {0}</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Διαγραφή αυτής της ρύθμισης</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Ρύθμιση χωρίς εξωτερική οθόνη</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Ρύθμιση για τον συνδυασμό «{0}»</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Ρύθμιση για «{0}»</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Ρύθμιση για «{0}» (αντιστοίχιση βάσει μοντέλου)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Προεπιλογή κατά τη σύνδεση</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Όσο είναι συνδεδεμένη μια εξωτερική οθόνη, ορίζει το «Όταν κλείνω το καπάκι» (με τροφοδοσία) σε «Καμία ενέργεια». Μπορεί επίσης να αλλάζει το NumLock ανάλογα με τις συνδεδεμένες οθόνες.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Έκδοση: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Πηγαίος κώδικας</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Αρχεία</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Άνοιγμα φακέλου αρχείων καταγραφής</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Άνοιγμα φακέλου ρυθμίσεων</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Παύση</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Παύση της αλλαγής της ρύθμισης καπακιού και του NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Συνέχεια</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Συνέχιση της αλλαγής της ρύθμισης καπακιού και του NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Εμφάνιση κατάστασης</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Εμφάνιση της τρέχουσας κατάστασης σε ειδοποίηση</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Άνοιγμα ρυθμίσεων</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Άνοιγμα των ρυθμίσεων του ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>Το ClamshellWatcher δεν εκτελείται</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Εκκινήστε το από το ClamshellWatcher στο μενού «Έναρξη».</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Δεν είναι δυνατή η αλλαγή της ρύθμισης καπακιού</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Ανεπαρκή δικαιώματα. Βεβαιωθείτε ότι έχετε συνδεθεί με λογαριασμό διαχειριστή.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Δεν έγινε τερματισμός λειτουργίας</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>Το «Όταν κλείνω το καπάκι» έχει οριστεί σε «Τερματισμός λειτουργίας», επομένως δεν εκτελέστηκε αυτόματα.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η αδρανοποίηση. Βεβαιωθείτε ότι η αδρανοποίηση δεν είναι απενεργοποιημένη.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Δεν ήταν δυνατή ούτε η αναστολή λειτουργίας ούτε η αδρανοποίηση. Ελέγξτε το αρχείο καταγραφής.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Δεν ήταν δυνατή η αλλαγή της «Εκτέλεσης κατά την εκκίνηση»</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Τα δικαιώματα είναι ανεπαρκή ή η εργασία δεν έχει καταχωρηθεί. Βεβαιωθείτε ότι έχετε συνδεθεί με λογαριασμό διαχειριστή.</value></data>
+</root>

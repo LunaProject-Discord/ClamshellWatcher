@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Turkish）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher Ayarları</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Genel</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Kapak</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Hakkında</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher çalışmıyor</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Kapak ayarı ve NumLock değiştirilmeyecek. Ayarlarınız kaydedildi ve başlatıldığında kullanılacak.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Başlat</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Hata</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Ayarlar kaydedilemedi. Günlüğü kontrol edin.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>İstek ClamshellWatcher&apos;a gönderilemedi. Çalıştığından emin olun.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>ClamshellWatcher başlatılamadı. Günlüğü kontrol edin.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Bilinmiyor</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Evet</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Hayır</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Açık</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Açık</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Sistem varsayılanı</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (pil)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS veya benzeri</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Açık</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Hiçbir şey yapma</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Uyku</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Hazırda beklet</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Kapat</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Bilinmiyor ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (ana)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Harici ekran</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Harici ekran ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Harici ekran</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Evet ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Güç / kapak</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Güç: {0} / kapak: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>ClamshellWatcher çalışmadığı için bilinmiyor.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Durum okunamadı.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (çalışıyor)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (duraklatıldı)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Duraklatıldı</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Sürdürüldü</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Harici ekran: {0} / güç: {1} / kapak: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Kapak kapatıldığında (prize takılı): {0} (ayarınız: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Değiştirilemiyor: yetersiz izin</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Durum</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Özellikler</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Davranış</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Ek ayarlar</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Duraklat</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Duraklatıldı</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Kapak ayarının ve NumLock&apos;un değiştirilmesini durdurur. Kapak ayarı sizin ayarınıza geri döner.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Kapak ayarı ve NumLock değiştirilmiyor. Kapak ayarı sizin ayarınızda kalır.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Duraklat</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Sürdür</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Kapak kapatıldığında (prize takılı): {0} (ayarınız: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Başlangıçta çalıştır</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Oturum açtığınızda ClamshellWatcher&apos;ı başlatır.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>ClamshellWatcher çalışmadığı için değiştirilemez.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Başlangıç görevi kayıtlı değil veya durumu okunamıyor.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Dil</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Dili uygulamak için ayarlar penceresini yeniden açın. Bildirimler ve atlama listesi hemen değişir.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Yeniden aç</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>ClamshellWatcher&apos;dan çık</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Kapak ayarını sizin ayarınıza geri döndürür ve ardından çıkar. Bir sonraki oturum açışınızda yeniden başlar.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Çık</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Tüm ayarları varsayılana sıfırla</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Kapak, NumLock ve monitör ayarlarını temizler ve başlangıç durumuna döner. Duraklatılmışsa sürdürür.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Sıfırla</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Tüm ayarlar sıfırlansın mı?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Kapak, NumLock ve monitör ayarları varsayılanlara döndürülecek. Bu işlem geri alınamaz.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Harici ekran bağlıyken &quot;Kapağı kapattığımda&quot; (prize takılı) ayarını &quot;Hiçbir şey yapma&quot; olarak ayarlar.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Kapak ayarını değiştir</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Harici ekran bağlıyken &quot;Kapağı kapattığımda&quot; (prize takılı) ayarını &quot;Hiçbir şey yapma&quot; olarak ayarlar. Ekranın bağlantısı kesildiğinde sizin ayarınıza geri döndürür.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Kapağı kapattığımda (prize takılı)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Sizin ayarınız</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Harici ekran bağlı değilken geri yüklenen değer. Windows ayarlarında değiştirirseniz burası da buna uyar.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Yetersiz izin nedeniyle değiştirilmedi. Yönetici hesabıyla oturum açtığınızdan emin olun.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Duraklatıldığı için sizin ayarınız korunuyor.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Bu özellik kapalı olduğu için sizin ayarınız korunuyor.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Nasıl çalışır</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Yalnızca etkin güç planının &quot;Prize takılı&quot; değeri değiştirilir. Pil ayarına hiçbir zaman dokunulmaz.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Kapak kapalıyken harici ekranın bağlantısı kesilirse ClamshellWatcher, Windows&apos;un kapak kapatıldığında yapacağı işlemi (uyku veya hazırda bekletme) gerçekleştirir. Hiçbir zaman kapatma yapmaz.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>NumLock&apos;u bağlı monitörlere göre değiştirir.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>NumLock&apos;u değiştir</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>NumLock&apos;u bağlı monitörlere göre değiştirir. Yalnızca bağlı monitörler değiştiğinde ve başlatma, sürdürme ve kilit açma sırasında değiştirir.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Geçerli NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Duraklatıldığı için NumLock değiştirilmiyor.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Bu özellik kapalı olduğu için NumLock değiştirilmiyor.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Varsayılanlar</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Harici monitör bağlıyken</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Ne kombinasyon ne de tek bir monitör için ayar olmadığında kullanılır.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Harici monitör bağlı değilken</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;Önceki durumu geri yükle&quot;, NumLock&apos;u harici monitör bağlanmadan hemen önceki durumuna döndürür.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Değiştirme</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Önceki durumu geri yükle</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Ayarlanmadı (diğer ayarları izle)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Bağlı monitörler</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Arama sırası: kombinasyon ayarı → tek monitör ayarı (önce ana ekran) → varsayılan.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Bağlı harici monitör yok</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>&quot;Harici monitör bağlı değilken&quot; ayarını ({0}) izler.</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Kullanılan ayar</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Bu kombinasyon</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Model {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Kayıtlı ayarlar</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Şu anda bağlı olmayan monitörlerin ve kombinasyonların ayarları. Bağlı olanlar yukarıdan değiştirilebilir.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Bağlantısı kesilmiş monitörler için ayar yok</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Başka bir monitörü ayarlarsanız, bağlantısını kestikten sonra ayarını burada değiştirebilir veya silebilirsiniz.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Kombinasyon: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} monitör</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Bu ayarı sil</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Harici monitör yokken ayar</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>&quot;{0}&quot; kombinasyonu için ayar</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>&quot;{0}&quot; için ayar</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>&quot;{0}&quot; için ayar (modelle eşleşti)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Bağlıyken varsayılan</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Harici ekran bağlıyken &quot;Kapağı kapattığımda&quot; (prize takılı) ayarını &quot;Hiçbir şey yapma&quot; olarak ayarlar. Ayrıca NumLock&apos;u bağlı monitörlere göre değiştirebilir.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Sürüm: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Kaynak kodu</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Dosyalar</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Günlük klasörünü aç</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Ayarlar klasörünü aç</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Duraklat</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Kapak ayarının ve NumLock&apos;un değiştirilmesini duraklat</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Sürdür</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Kapak ayarının ve NumLock&apos;un değiştirilmesini sürdür</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Durumu göster</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Geçerli durumu bildirimde göster</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Ayarları aç</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>ClamshellWatcher ayarlarını aç</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher çalışmıyor</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Başlat menüsündeki ClamshellWatcher&apos;dan başlatın.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Kapak ayarı değiştirilemiyor</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Yetersiz izin. Yönetici hesabıyla oturum açtığınızdan emin olun.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Kapatılmadı</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;Kapağı kapattığımda&quot; ayarı &quot;Kapat&quot; olarak ayarlı olduğundan bu işlem otomatik olarak yapılmadı.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Hazırda bekletme yapılamadı. Hazırda bekletmenin kapalı olmadığından emin olun.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Ne uyku ne de hazırda bekletme yapılabildi. Günlüğü kontrol edin.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>&quot;Başlangıçta çalıştır&quot; değiştirilemedi</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>İzinler yetersiz veya görev kayıtlı değil. Yönetici hesabıyla oturum açtığınızdan emin olun.</value></data>
+</root>

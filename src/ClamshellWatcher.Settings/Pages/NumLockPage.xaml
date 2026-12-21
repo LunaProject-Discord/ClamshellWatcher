@@ -1,0 +1,56 @@
+<Page
+    x:Class="ClamshellWatcher.SettingsApp.Pages.NumLockPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:tk="using:CommunityToolkit.WinUI.Controls"
+    xmlns:res="using:ClamshellWatcher.Resources">
+
+    <ScrollViewer>
+        <Grid>
+            <StackPanel Style="{StaticResource SettingsPagePanelStyle}">
+
+                <tk:SettingsCard Margin="0,8,0,0"
+                                 Header="{x:Bind res:Strings.NumLock_Switch}"
+                                 Description="{x:Bind res:Strings.NumLock_SwitchDescription}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE765;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <ToggleSwitch x:Name="NumLockSwitch" Toggled="NumLockSwitch_Toggled" />
+                </tk:SettingsCard>
+
+                <tk:SettingsCard x:Name="StateCard" Header="{x:Bind res:Strings.NumLock_Current}">
+                    <tk:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE946;" />
+                    </tk:SettingsCard.HeaderIcon>
+                    <TextBlock x:Name="StateText" />
+                </tk:SettingsCard>
+
+                <!-- ============================ 既定値 ============================ -->
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.NumLock_DefaultsHeader}" />
+
+                <tk:SettingsCard Header="{x:Bind res:Strings.NumLock_ConnectedDefault}"
+                                 Description="{x:Bind res:Strings.NumLock_ConnectedDefaultDescription}">
+                    <ComboBox x:Name="ConnectedDefaultBox" MinWidth="200" SelectionChanged="ConnectedDefaultBox_SelectionChanged" />
+                </tk:SettingsCard>
+
+                <tk:SettingsCard Header="{x:Bind res:Strings.NumLock_Disconnected}"
+                                 Description="{x:Bind res:Strings.NumLock_DisconnectedDescription}">
+                    <ComboBox x:Name="DisconnectedBox" MinWidth="200" SelectionChanged="DisconnectedBox_SelectionChanged" />
+                </tk:SettingsCard>
+
+                <!-- ============================ 今つながっているモニター ============================ -->
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.NumLock_CurrentMonitorsHeader}" />
+                <TextBlock Style="{StaticResource SettingsHintStyle}"
+                           Text="{x:Bind res:Strings.NumLock_CurrentMonitorsHint}" />
+                <StackPanel x:Name="CurrentPanel" Spacing="4" />
+
+                <!-- ============================ 登録済みの設定 ============================ -->
+                <TextBlock Style="{StaticResource SettingsSectionHeaderStyle}" Text="{x:Bind res:Strings.NumLock_RulesHeader}" />
+                <TextBlock Style="{StaticResource SettingsHintStyle}"
+                           Text="{x:Bind res:Strings.NumLock_RulesHint}" />
+                <StackPanel x:Name="RulesPanel" Spacing="4" />
+
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

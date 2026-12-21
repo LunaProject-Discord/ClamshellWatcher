@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Polish）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Ustawienia ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Ustawienia</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Ogólne</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Pokrywa</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Informacje</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher nie jest uruchomiony</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Ustawienie pokrywy i NumLock nie będą przełączane. Ustawienia zostały zapisane i zostaną użyte po uruchomieniu.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Uruchom</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Błąd</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Nie można zapisać ustawień. Sprawdź dziennik.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Nie można wysłać żądania do ClamshellWatcher. Upewnij się, że jest uruchomiony.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Nie można uruchomić ClamshellWatcher. Sprawdź dziennik.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Nieznane</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Tak</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Nie</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Wł.</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Wył.</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Wł.</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Wył.</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Anuluj</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Domyślny systemu</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (bateria)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS lub podobne</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Otwarta</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Zamknięta</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Nic nie rób</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Uśpij</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Hibernuj</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Nieznane ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (główny)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Wyświetlacz zewnętrzny</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Wyświetlacz zewnętrzny ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Wyświetlacz zewnętrzny</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Tak ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Zasilanie / pokrywa</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Zasilanie: {0} / pokrywa: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Nieznany, ponieważ ClamshellWatcher nie jest uruchomiony.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Nie można odczytać stanu.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (uruchomiony)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (wstrzymany)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Wstrzymano</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Wznowiono</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Wyświetlacz zewnętrzny: {0} / zasilanie: {1} / pokrywa: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Po zamknięciu pokrywy (podłączony): {0} (Twoje ustawienie: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Nie można zmienić: niewystarczające uprawnienia</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Stan</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Funkcje</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Zachowanie</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Dodatkowe ustawienia</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Wstrzymaj</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Wstrzymano</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Zatrzymuje przełączanie ustawienia pokrywy i NumLock. Ustawienie pokrywy wraca do Twojego ustawienia.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Ustawienie pokrywy i NumLock nie są przełączane. Ustawienie pokrywy pozostaje zgodne z Twoim ustawieniem.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Wstrzymaj</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Wznów</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Po zamknięciu pokrywy (podłączony): {0} (Twoje ustawienie: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Uruchom przy starcie</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Uruchamia ClamshellWatcher po zalogowaniu się.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Nie można zmienić, ponieważ ClamshellWatcher nie jest uruchomiony.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Zadanie uruchamiania nie jest zarejestrowane lub nie można odczytać jego stanu.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Język</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Otwórz ponownie okno ustawień, aby zastosować język. Powiadomienia i lista szybkiego dostępu zmienią się od razu.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Otwórz ponownie</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Zakończ ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Przywraca Twoje ustawienie pokrywy, a następnie kończy działanie. Uruchomi się ponownie przy następnym zalogowaniu.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Zakończ</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Przywróć wszystkie ustawienia domyślne</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Czyści ustawienia pokrywy, NumLock i monitorów oraz przywraca stan początkowy. Wznawia też działanie, jeśli zostało wstrzymane.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Resetuj</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Zresetować wszystkie ustawienia?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Ustawienia pokrywy, NumLock i monitorów zostaną przywrócone do wartości domyślnych. Tej operacji nie można cofnąć.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Gdy podłączony jest wyświetlacz zewnętrzny, ustawia opcję „Po zamknięciu pokrywy” (podłączony) na „Nic nie rób”.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Przełączaj ustawienie pokrywy</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Gdy podłączony jest wyświetlacz zewnętrzny, ustawia opcję „Po zamknięciu pokrywy” (podłączony) na „Nic nie rób”. Po odłączeniu wyświetlacza przywraca Twoje ustawienie.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Po zamknięciu pokrywy (podłączony)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Twoje ustawienie</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Wartość przywracana, gdy nie jest podłączony żaden wyświetlacz zewnętrzny. Jeśli zmienisz ją w ustawieniach systemu Windows, zmieni się też tutaj.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Nie zmieniono z powodu niewystarczających uprawnień. Upewnij się, że logujesz się przy użyciu konta administratora.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Działanie jest wstrzymane, więc obowiązuje Twoje ustawienie.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Ta funkcja jest wyłączona, więc obowiązuje Twoje ustawienie.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Jak to działa</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Zmieniana jest tylko wartość „Podłączony” aktywnego planu zasilania. Ustawienie dla zasilania z baterii nigdy nie jest zmieniane.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Jeśli wyświetlacz zewnętrzny zostanie odłączony przy zamkniętej pokrywie, ClamshellWatcher wykona to, co system Windows zrobiłby po zamknięciu pokrywy (uśpienie lub hibernacja). Nigdy nie zamyka systemu.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Przełącza NumLock zależnie od podłączonych monitorów.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Przełączaj NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Przełącza NumLock zależnie od podłączonych monitorów. Przełącza tylko przy zmianie podłączonych monitorów oraz przy uruchomieniu, wznowieniu i odblokowaniu.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Bieżący stan NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Działanie jest wstrzymane, więc NumLock nie jest przełączany.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Ta funkcja jest wyłączona, więc NumLock nie jest przełączany.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Ustawienia domyślne</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Gdy podłączony jest monitor zewnętrzny</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Używane, gdy ani kombinacja, ani żaden pojedynczy monitor nie ma ustawienia.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Gdy nie jest podłączony żaden monitor zewnętrzny</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>Opcja „Przywróć poprzedni stan” przywraca NumLock do stanu sprzed podłączenia monitora zewnętrznego.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Nie zmieniaj</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Przywróć poprzedni stan</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Nie ustawiono (użyj innych ustawień)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Podłączone monitory</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Kolejność wyszukiwania: ustawienie kombinacji → ustawienie pojedynczego monitora (najpierw wyświetlacz główny) → ustawienie domyślne.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Nie podłączono żadnego monitora zewnętrznego</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Używane jest ustawienie „Gdy nie jest podłączony żaden monitor zewnętrzny” ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Używane ustawienie</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Ta kombinacja</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Model {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Zapisane ustawienia</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Ustawienia monitorów i kombinacji, które nie są teraz podłączone. Ustawienia podłączonych można zmienić powyżej.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Brak ustawień dla odłączonych monitorów</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Jeśli skonfigurujesz inny monitor, po jego odłączeniu możesz tutaj zmienić lub usunąć jego ustawienie.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Kombinacja: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>Liczba monitorów: {0}</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Usuń to ustawienie</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Ustawienie bez monitora zewnętrznego</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Ustawienie kombinacji „{0}”</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Ustawienie monitora „{0}”</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Ustawienie monitora „{0}” (dopasowane według modelu)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Domyślne po podłączeniu</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Gdy podłączony jest wyświetlacz zewnętrzny, ustawia opcję „Po zamknięciu pokrywy” (podłączony) na „Nic nie rób”. Może też przełączać NumLock zależnie od podłączonych monitorów.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Wersja: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Kod źródłowy</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Pliki</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Otwórz folder dzienników</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Otwórz folder ustawień</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Wstrzymaj</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Wstrzymaj przełączanie ustawienia pokrywy i NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Wznów</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Wznów przełączanie ustawienia pokrywy i NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Pokaż stan</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Pokaż bieżący stan w powiadomieniu</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Otwórz ustawienia</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Otwórz ustawienia ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher nie jest uruchomiony</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Uruchom go, wybierając ClamshellWatcher w menu Start.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Nie można zmienić ustawienia pokrywy</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Niewystarczające uprawnienia. Upewnij się, że logujesz się przy użyciu konta administratora.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Nie zamknięto systemu</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>Opcja „Po zamknięciu pokrywy” jest ustawiona na „Zamknij”, więc nie wykonano tego automatycznie.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Nie można przejść w stan hibernacji. Upewnij się, że hibernacja nie jest wyłączona.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Nie można przejść ani w stan uśpienia, ani w stan hibernacji. Sprawdź dziennik.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Nie można zmienić opcji „Uruchom przy starcie”</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Niewystarczające uprawnienia lub zadanie nie jest zarejestrowane. Upewnij się, że logujesz się przy użyciu konta administratora.</value></data>
+</root>

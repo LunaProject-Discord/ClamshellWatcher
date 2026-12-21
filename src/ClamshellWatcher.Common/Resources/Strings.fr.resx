@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（French）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Paramètres de ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Paramètres</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Général</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Capot</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>À propos</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher n’est pas en cours d’exécution</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Le paramètre du capot et NumLock ne seront pas basculés. Vos paramètres sont enregistrés et seront utilisés au démarrage.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Démarrer</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Erreur</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Impossible d’enregistrer les paramètres. Consultez le journal.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Impossible d’envoyer la demande à ClamshellWatcher. Vérifiez qu’il est en cours d’exécution.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Impossible de démarrer ClamshellWatcher. Consultez le journal.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Inconnu</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Oui</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Non</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Activé</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Activé</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Annuler</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Par défaut du système</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (batterie)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS ou similaire</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Ouvert</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Fermé</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Ne rien faire</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Mettre en veille</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Mettre en veille prolongée</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Arrêter</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Inconnu ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (principal)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Écran externe</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Écran externe ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Écran externe</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Oui ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Alimentation / Capot</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Alimentation : {0} / Capot : {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Inconnu, car ClamshellWatcher n’est pas en cours d’exécution.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Impossible de lire l’état.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (en cours d’exécution)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (suspendu)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Suspendu</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Repris</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Écran externe : {0} / Alimentation : {1} / Capot : {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Lorsque je ferme le capot (sur secteur) : {0} (votre paramètre : {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Modification impossible : autorisations insuffisantes</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>État</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Fonctionnalités</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Comportement</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Paramètres supplémentaires</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Suspendre</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Suspendu</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Arrête le basculement du paramètre du capot et de NumLock. Le paramètre du capot revient à votre paramètre.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Le paramètre du capot et NumLock ne sont pas basculés. Le paramètre du capot reste sur votre paramètre.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Suspendre</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Reprendre</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Lorsque je ferme le capot (sur secteur) : {0} (votre paramètre : {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock : {0} ({1} : {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Exécuter au démarrage</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Démarre ClamshellWatcher lorsque vous vous connectez.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Modification impossible, car ClamshellWatcher n’est pas en cours d’exécution.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>La tâche de démarrage n’est pas inscrite, ou son état ne peut pas être lu.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Langue</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Rouvrez la fenêtre des paramètres pour appliquer la langue. Les notifications et la liste de raccourcis changent immédiatement.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Rouvrir</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Quitter ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Rétablit votre paramètre du capot, puis quitte. Il redémarre à votre prochaine connexion.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Quitter</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Rétablir tous les paramètres par défaut</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Efface les paramètres du capot, de NumLock et des moniteurs, et revient à l’état initial. Reprend également si l’application est suspendue.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Réinitialiser</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Réinitialiser tous les paramètres ?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Les paramètres du capot, de NumLock et des moniteurs seront rétablis par défaut. Cette action est irréversible.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Tant qu’un écran externe est connecté, définit « Lorsque je ferme le capot » (sur secteur) sur « Ne rien faire ».</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Basculer le paramètre du capot</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Tant qu’un écran externe est connecté, définit « Lorsque je ferme le capot » (sur secteur) sur « Ne rien faire ». Rétablit votre paramètre lorsque l’écran est déconnecté.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Lorsque je ferme le capot (sur secteur)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Votre paramètre</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Valeur rétablie lorsqu’aucun écran externe n’est connecté. Si vous la modifiez dans les paramètres Windows, elle est mise à jour ici.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Non modifié en raison d’autorisations insuffisantes. Vérifiez que vous êtes connecté avec un compte administrateur.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Suspendu : votre paramètre est conservé.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Cette fonctionnalité est désactivée : votre paramètre est conservé.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Fonctionnement</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Seule la valeur « Sur secteur » du mode de gestion de l’alimentation actif est modifiée. Le paramètre sur batterie n’est jamais touché.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Si l’écran externe est déconnecté alors que le capot est fermé, ClamshellWatcher effectue ce que Windows ferait à la fermeture du capot (veille ou veille prolongée). Il n’arrête jamais l’ordinateur.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Bascule NumLock selon les moniteurs connectés.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Basculer NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Bascule NumLock selon les moniteurs connectés. Le basculement n’a lieu que lorsque les moniteurs connectés changent, ainsi qu’au démarrage, à la sortie de veille et au déverrouillage.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>État actuel de NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Suspendu : NumLock n’est pas basculé.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Cette fonctionnalité est désactivée : NumLock n’est pas basculé.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Valeurs par défaut</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Lorsqu’un moniteur externe est connecté</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Utilisé lorsque ni la combinaison ni aucun moniteur individuel n’a de paramètre.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Lorsqu’aucun moniteur externe n’est connecté</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>« Rétablir l’état précédent » remet NumLock dans l’état où il était juste avant la connexion d’un moniteur externe.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Ne pas modifier</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Rétablir l’état précédent</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Non défini (suivre les autres paramètres)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Moniteurs connectés</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Ordre de recherche : paramètre de la combinaison → paramètre du moniteur individuel (écran principal en premier) → valeur par défaut.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Aucun moniteur externe connecté</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Suit le paramètre « Lorsqu’aucun moniteur externe n’est connecté » ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Paramètre utilisé</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Cette combinaison</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Modèle {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Paramètres enregistrés</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Paramètres des moniteurs et combinaisons qui ne sont pas connectés actuellement. Ceux qui sont connectés peuvent être modifiés ci-dessus.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Aucun paramètre pour des moniteurs déconnectés</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Si vous configurez un autre moniteur, vous pourrez modifier ou supprimer son paramètre ici après l’avoir déconnecté.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Combinaison : {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} moniteurs</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Supprimer ce paramètre</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Paramètre sans moniteur externe</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Paramètre de la combinaison « {0} »</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Paramètre de « {0} »</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Paramètre de « {0} » (correspondance par modèle)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Valeur par défaut si connecté</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Tant qu’un écran externe est connecté, définit « Lorsque je ferme le capot » (sur secteur) sur « Ne rien faire ». Peut également basculer NumLock selon les moniteurs connectés.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version : {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Code source</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Fichiers</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Ouvrir le dossier des journaux</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Ouvrir le dossier des paramètres</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Suspendre</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Suspendre le basculement du paramètre du capot et de NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Reprendre</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Reprendre le basculement du paramètre du capot et de NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Afficher l’état</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Afficher l’état actuel dans une notification</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Ouvrir les paramètres</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Ouvrir les paramètres de ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher n’est pas en cours d’exécution</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Démarrez-le depuis ClamshellWatcher dans le menu Démarrer.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Impossible de modifier le paramètre du capot</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Autorisations insuffisantes. Vérifiez que vous êtes connecté avec un compte administrateur.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Arrêt non effectué</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>« Lorsque je ferme le capot » est défini sur « Arrêter » : l’arrêt n’a donc pas été effectué automatiquement.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Impossible de passer en veille prolongée. Vérifiez que la veille prolongée n’est pas désactivée.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Impossible de passer en veille ou en veille prolongée. Consultez le journal.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Impossible de modifier « Exécuter au démarrage »</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Autorisations insuffisantes, ou la tâche n’est pas inscrite. Vérifiez que vous êtes connecté avec un compte administrateur.</value></data>
+</root>

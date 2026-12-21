@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Indonesian）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Pengaturan ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Pengaturan</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Umum</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Penutup</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Tentang</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher tidak berjalan</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Pengaturan penutup dan NumLock tidak akan dialihkan. Pengaturan Anda disimpan dan akan digunakan saat aplikasi dimulai.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Mulai</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Kesalahan</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Tidak dapat menyimpan pengaturan. Periksa log.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Tidak dapat mengirim permintaan ke ClamshellWatcher. Pastikan aplikasi sedang berjalan.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>Tidak dapat memulai ClamshellWatcher. Periksa log.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Tidak diketahui</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Ya</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Tidak</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Aktif</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Nonaktif</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Aktif</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Nonaktif</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Batal</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Default sistem</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (baterai)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS atau sejenisnya</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Terbuka</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Tertutup</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Jangan lakukan apa-apa</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Tidur</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Hibernasi</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Matikan</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Tidak diketahui ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (utama)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Layar eksternal</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Layar eksternal ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Layar eksternal</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Ya ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Daya / Penutup</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Daya: {0} / Penutup: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Tidak diketahui karena ClamshellWatcher tidak berjalan.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Tidak dapat membaca status.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (berjalan)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (dijeda)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Dijeda</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Dilanjutkan</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Layar eksternal: {0} / Daya: {1} / Penutup: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Saat penutup ditutup (dicolokkan): {0} (pengaturan Anda: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Tidak dapat diubah: izin tidak memadai</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Status</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Fitur</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Perilaku</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Pengaturan tambahan</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Jeda</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Dijeda</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Menghentikan pengalihan pengaturan penutup dan NumLock. Pengaturan penutup kembali ke pengaturan Anda.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Pengaturan penutup dan NumLock tidak sedang dialihkan. Pengaturan penutup tetap pada pengaturan Anda.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Jeda</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Lanjutkan</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Saat penutup ditutup (dicolokkan): {0} (pengaturan Anda: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Jalankan saat startup</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Memulai ClamshellWatcher saat Anda masuk.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Tidak dapat diubah karena ClamshellWatcher tidak berjalan.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Tugas startup tidak terdaftar, atau statusnya tidak dapat dibaca.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Bahasa</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Buka kembali jendela pengaturan untuk menerapkan bahasa. Pemberitahuan dan jump list langsung berubah.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Buka kembali</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Keluar dari ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Mengembalikan pengaturan penutup ke pengaturan Anda, lalu keluar. Aplikasi akan dimulai lagi saat Anda masuk berikutnya.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Keluar</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Reset semua pengaturan ke default</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Menghapus pengaturan penutup, NumLock, dan monitor, lalu kembali ke keadaan awal. Juga melanjutkan jika sedang dijeda.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Reset</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Reset semua pengaturan?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Pengaturan penutup, NumLock, dan monitor akan dikembalikan ke default. Tindakan ini tidak dapat dibatalkan.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Selama layar eksternal tersambung, atur &quot;Ketika saya menutup penutup&quot; (dicolokkan) ke &quot;Jangan lakukan apa-apa&quot;.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Alihkan pengaturan penutup</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Selama layar eksternal tersambung, atur &quot;Ketika saya menutup penutup&quot; (dicolokkan) ke &quot;Jangan lakukan apa-apa&quot;. Kembali ke pengaturan Anda saat layar diputuskan.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Ketika saya menutup penutup (dicolokkan)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Pengaturan Anda</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Nilai yang dipulihkan saat tidak ada layar eksternal yang tersambung. Jika Anda mengubahnya di pengaturan Windows, nilai ini ikut berubah.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Tidak diubah karena izin tidak memadai. Pastikan Anda masuk dengan akun administrator.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Dijeda, jadi pengaturan Anda dipertahankan.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Fitur ini nonaktif, jadi pengaturan Anda dipertahankan.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Cara kerja</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Hanya nilai &quot;dicolokkan&quot; dari rencana daya aktif yang diubah. Pengaturan baterai tidak pernah disentuh.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Jika layar eksternal diputuskan saat penutup tertutup, ClamshellWatcher melakukan apa yang akan dilakukan Windows saat penutup ditutup (tidur atau hibernasi). Aplikasi ini tidak pernah mematikan komputer.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Mengalihkan NumLock sesuai monitor yang tersambung.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Alihkan NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Mengalihkan NumLock sesuai monitor yang tersambung. Hanya dialihkan saat monitor yang tersambung berubah, serta saat startup, dilanjutkan, dan dibuka kuncinya.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>NumLock saat ini</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Dijeda, jadi NumLock tidak dialihkan.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Fitur ini nonaktif, jadi NumLock tidak dialihkan.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Default</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Saat monitor eksternal tersambung</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Digunakan saat kombinasi maupun monitor tunggal tidak memiliki pengaturan.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Saat tidak ada monitor eksternal yang tersambung</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;Pulihkan keadaan sebelumnya&quot; mengembalikan NumLock ke keadaan tepat sebelum monitor eksternal disambungkan.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Jangan ubah</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Pulihkan keadaan sebelumnya</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Tidak diatur (ikuti pengaturan lain)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Monitor yang tersambung</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Mencari dalam urutan ini: pengaturan kombinasi → pengaturan monitor tunggal (layar utama terlebih dahulu) → default.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Tidak ada monitor eksternal yang tersambung</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Mengikuti pengaturan &quot;Saat tidak ada monitor eksternal yang tersambung&quot; ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Pengaturan yang digunakan</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Kombinasi ini</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Model {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Pengaturan tersimpan</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Pengaturan untuk monitor dan kombinasi yang saat ini tidak tersambung. Yang tersambung dapat diubah di atas.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Tidak ada pengaturan untuk monitor yang tidak tersambung</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Jika Anda mengatur monitor lain, Anda dapat mengubah atau menghapus pengaturannya di sini setelah memutuskannya.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Kombinasi: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} monitor</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Hapus pengaturan ini</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Pengaturan tanpa monitor eksternal</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Pengaturan untuk kombinasi &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Pengaturan untuk &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Pengaturan untuk &quot;{0}&quot; (dicocokkan berdasarkan model)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Default saat tersambung</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Selama layar eksternal tersambung, atur &quot;Ketika saya menutup penutup&quot; (dicolokkan) ke &quot;Jangan lakukan apa-apa&quot;. Juga dapat mengalihkan NumLock sesuai monitor yang tersambung.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Versi: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Kode sumber</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>File</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Buka folder log</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Buka folder pengaturan</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Jeda</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Jeda pengalihan pengaturan penutup dan NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Lanjutkan</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Lanjutkan pengalihan pengaturan penutup dan NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Tampilkan status</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Tampilkan status saat ini dalam pemberitahuan</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Buka pengaturan</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Buka pengaturan ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher tidak berjalan</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Mulai dari ClamshellWatcher di menu Mulai.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Tidak dapat mengubah pengaturan penutup</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Izin tidak memadai. Pastikan Anda masuk dengan akun administrator.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Tidak dimatikan</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;Ketika saya menutup penutup&quot; diatur ke &quot;Matikan&quot;, jadi tidak dilakukan secara otomatis.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Tidak dapat hibernasi. Pastikan hibernasi tidak dinonaktifkan.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Tidak dapat tidur maupun hibernasi. Periksa log.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>Tidak dapat mengubah &quot;Jalankan saat startup&quot;</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Izin tidak memadai, atau tugas tidak terdaftar. Pastikan Anda masuk dengan akun administrator.</value></data>
+</root>

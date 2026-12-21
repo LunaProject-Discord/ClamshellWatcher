@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    常駐（ClamshellWatcher）と設定ウィンドウ（ClamshellWatcher.Settings）の両方が使うもの。
+      - ログ
+      - 外部ディスプレイ・モニターの判定（QueryDisplayConfig）
+      - 動作中の常駐とのコマンドのやりとり
+      - 設定（settings.json）と状態（status.json）の読み書き
+    名前空間は常駐側と同じ ClamshellWatcher.* のまま。型は internal で、両方の exe にだけ見せる。
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RootNamespace>ClamshellWatcher</RootNamespace>
+    <AssemblyName>ClamshellWatcher.Common</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Platforms>x64;arm64</Platforms>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      画面・通知・ジャンプリストの文言。Strings.resx が英語（既定）、Strings.ja.resx が日本語。
+      ModernFlyouts と同じく resx で持つ。アクセス用のクラス（ClamshellWatcher.Resources.Strings）は
+      ビルド時に生成する。設定ウィンドウの XAML から x:Bind で参照するので public にする。
+      名前空間は「RootNamespace＋フォルダー名」にそろえる（埋め込まれるリソースの名前と一致させるため）。
+    -->
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <GenerateSource>true</GenerateSource>
+      <StronglyTypedClassName>Strings</StronglyTypedClassName>
+      <StronglyTypedNamespace>ClamshellWatcher.Resources</StronglyTypedNamespace>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <PublicClass>true</PublicClass>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="ClamshellWatcher" />
+    <InternalsVisibleTo Include="ClamshellWatcher.Settings" />
+  </ItemGroup>
+
+</Project>

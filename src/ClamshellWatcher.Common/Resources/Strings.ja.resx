@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（日本語）。
+  キーは Strings.resx と Strings.ja.resx でそろえる。文言を足すときは両方に足すこと。
+  {0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>ClamshellWatcher の設定</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>設定</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>全般</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>蓋の設定</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>バージョン情報</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher は動いていません</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>蓋の設定と NumLock は切り替わりません。設定は保存され、起動すると使われます。</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>起動する</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>エラー</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>設定を保存できませんでした。ログを確認してください。</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>ClamshellWatcher に指示を送れませんでした。動いているか確認してください。</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>ClamshellWatcher を起動できませんでした。ログを確認してください。</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>不明</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>あり</value></data>
+  <data name="Common_No" xml:space="preserve"><value>なし</value></data>
+  <data name="Common_On" xml:space="preserve"><value>ON</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>OFF</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>有効</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>無効</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>システムの既定値</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC（バッテリー）</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS など</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>開</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>閉</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>何もしない</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>スリープ</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>休止状態</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>シャットダウン</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>不明（{0}）</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0}（メイン）</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>外部ディスプレイ</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>外部ディスプレイ（{0}）</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>外部ディスプレイ</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>あり（{0} 台）</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>電源 / カバー</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>電源: {0} ／ カバー: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>ClamshellWatcher が動いていないため分かりません。</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>状態を読み込めませんでした。</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher（動作中）</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher（一時停止中）</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>一時停止しました</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>再開しました</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>外部ディスプレイ: {0} / 電源: {1} / カバー: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>カバーを閉じたとき（電源接続時）: {0}（既存の設定: {1}）</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> ※権限不足で変更できません</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>状態</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>機能</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>動作設定</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>追加設定</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>一時停止</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>一時停止中</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>蓋の設定と NumLock の切り替えを、まとめて止めます。蓋の設定は既存の設定に戻ります。</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>蓋の設定と NumLock は切り替わりません。蓋の設定は既存の設定のままです。</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>一時停止する</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>再開する</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>電源接続時にカバーを閉じたとき: {0}（既存の設定: {1}）</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0}（{1}: {2}）</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>起動時に実行</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>サインインしたときに ClamshellWatcher を起動します。</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>ClamshellWatcher が動いていないため変更できません。</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>起動用のタスクが登録されていないか、状態を読めません。</value></data>
+  <data name="General_Language" xml:space="preserve"><value>言語</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>言語は、設定ウィンドウを開き直すと反映されます。通知とジャンプリストはすぐに変わります。</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>開き直す</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>ClamshellWatcher を終了する</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>蓋の設定を既存の設定に戻してから終了します。次にサインインしたときに、また起動します。</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>終了する</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>すべての設定をデフォルトにリセット</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>蓋・NumLock の設定と、登録したモニターの設定をすべて消して、最初の状態に戻します。一時停止も解除します。</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>リセット</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>すべての設定をリセットしますか？</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>蓋・NumLock の設定と、登録したモニターの設定が、最初の状態に戻ります。元に戻すことはできません。</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>外部ディスプレイがある間、電源接続時にカバーを閉じたときの動作を「何もしない」にします。</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>蓋の設定を切り替える</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>外部ディスプレイがある間、電源接続時にカバーを閉じたときの動作を「何もしない」にします。外したら既存の設定に戻します。</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>電源接続時にカバーを閉じたとき</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>既存の設定</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>外部ディスプレイがないときに戻す値です。Windows の設定で変えると、ここも追いかけて変わります。</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>権限が足りず、変更できていません。管理者のアカウントでサインインしているか確認してください。</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>一時停止中のため、既存の設定のままです。</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>この機能を無効にしているため、既存の設定のままです。</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>動き</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>書き換えるのは、アクティブな電源プランの「電源に接続」側だけです。バッテリー駆動時の設定には触れません。</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>蓋を閉じたまま外部ディスプレイが外れたときは、Windows が蓋を閉じたときに行うはずの動作（スリープ・休止状態）を代わりに行います。シャットダウンだけは行いません。</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>つないでいるモニターに合わせて NumLock を切り替えます。</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>NumLock を切り替える</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>つないでいるモニターに合わせて NumLock を切り替えます。切り替えるのは接続先が変わったときと、起動・復帰・ロック解除のときだけです。</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>今の NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>一時停止中のため、切り替えていません。</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>この機能を無効にしているため、切り替えていません。</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>既定値</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>外部モニターをつないでいるとき</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>組み合わせにもモニター単体にも設定がないときに使います。</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>外部モニターをつないでいないとき</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>「接続前に戻す」は、外部モニターをつなぐ直前の状態に戻します。</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>変えない</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>接続前に戻す</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>未設定（ほかの設定に従う）</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>今つながっているモニター</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>組み合わせの設定 → モニター単体の設定（メインディスプレイを優先） → 既定値 の順に探します。</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>外部モニターはつながっていません</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>「外部モニターをつないでいないとき」の設定（{0}）に従います。</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>今使われる設定</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>この組み合わせ</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>型番 {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>登録済みの設定</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>今つながっていないモニターと組み合わせの設定です。今つながっているものは、上で変更できます。</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>今つながっていないモニターの設定はありません</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>ほかのモニターをつないで設定すると、外したあとにここで変更・削除できます。</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>組み合わせ: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} 台</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>この設定を削除</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>未接続時の設定</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>組み合わせ「{0}」の設定</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>「{0}」の設定</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>「{0}」の設定（型番で一致）</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>接続時の既定値</value></data>
+  <data name="About_Description" xml:space="preserve"><value>外部ディスプレイをつないでいる間だけ、電源接続時にカバーを閉じたときの動作を「何もしない」にします。つないでいるモニターに合わせて NumLock も切り替えられます。</value></data>
+  <data name="About_Version" xml:space="preserve"><value>バージョン : {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>ソースコード</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>ファイル</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>ログフォルダを開く</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>設定の保存場所を開く</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>一時停止</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>蓋の設定と NumLock の切り替えを一時停止します</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>再開</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>蓋の設定と NumLock の切り替えを再開します</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>状態を通知</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>今の状態を通知で表示します</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>設定を開く</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>ClamshellWatcher の設定を開きます</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher は動いていません</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>スタートメニューの ClamshellWatcher から起動してください。</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>蓋の設定を変更できません</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>権限が足りません。管理者のアカウントでサインインしているか確認してください。</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>シャットダウンは行いません</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>蓋を閉じたときの動作が「シャットダウン」のため、自動では行いませんでした。</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>休止状態にできませんでした。休止状態が無効になっていないか確認してください。</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>スリープも休止状態もできませんでした。ログを確認してください。</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>起動時に実行を変更できませんでした</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>権限が足りないか、タスクが登録されていません。管理者のアカウントでサインインしているか確認してください。</value></data>
+</root>

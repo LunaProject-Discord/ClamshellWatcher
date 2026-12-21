@@ -1,0 +1,116 @@
+<Window
+    x:Class="ClamshellWatcher.SettingsApp.SettingsWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:res="using:ClamshellWatcher.Resources">
+
+    <!--
+        ModernFlyouts・TouchKeyboard の設定画面と同じ組み方にする。
+        左に分類（NavigationView）、右に選んだ分類のページ。Mica の上に SettingsCard を並べる。
+        背景は透明にする。既定のままだと不透明な塗りが乗り、Mica が透けない。
+    -->
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <Grid x:Name="Root" Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!--
+            中身（Content）を持たせると 48 の高いタイトルバーになる（ModernFlyouts と同じ組み方）。
+            分類の開閉ボタンは TitleBar のものを使う。
+        -->
+        <TitleBar x:Name="AppTitleBar"
+                  Grid.Row="0"
+                  Title="ClamshellWatcher"
+                  Subtitle="{x:Bind res:Strings.Window_Subtitle}"
+                  IsBackButtonVisible="False"
+                  IsPaneToggleButtonVisible="True"
+                  PaneToggleRequested="AppTitleBar_PaneToggleRequested">
+            <TitleBar.Content>
+                <Grid />
+            </TitleBar.Content>
+            <TitleBar.IconSource>
+                <!-- ms-appx:/// はアンパッケージ実行では exe のあるフォルダーが起点。 -->
+                <ImageIconSource ImageSource="ms-appx:///Assets/AppIcon.ico" />
+            </TitleBar.IconSource>
+        </TitleBar>
+
+        <!-- 狭いウィンドウでは分類を畳む。開閉ボタンはタイトルバーにある。 -->
+        <NavigationView x:Name="NavView"
+                        Grid.Row="1"
+                        PaneDisplayMode="Auto"
+                        IsBackButtonVisible="Collapsed"
+                        IsSettingsVisible="False"
+                        IsPaneToggleButtonVisible="False"
+                        IsTitleBarAutoPaddingEnabled="False"
+                        ExpandedModeThresholdWidth="800"
+                        SelectionChanged="NavView_SelectionChanged">
+            <NavigationView.MenuItems>
+                <NavigationViewItem Tag="general" Content="{x:Bind res:Strings.Nav_General}">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE80F;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="lid" Content="{x:Bind res:Strings.Nav_Lid}">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE7F8;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem Tag="numlock" Content="{x:Bind res:Strings.Nav_NumLock}">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE765;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.MenuItems>
+            <NavigationView.FooterMenuItems>
+                <NavigationViewItem Tag="about" Content="{x:Bind res:Strings.Nav_About}">
+                    <NavigationViewItem.Icon>
+                        <FontIcon Glyph="&#xE946;" />
+                    </NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.FooterMenuItems>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <!-- ページの中身と同じ幅にそろえる（SettingsPagePanelStyle）。 -->
+                <TextBlock x:Name="HeaderText"
+                           Grid.Row="0"
+                           Margin="40,24,40,8"
+                           MaxWidth="1000"
+                           Style="{StaticResource TitleTextBlockStyle}" />
+
+                <!--
+                    どのページでも見えるよう、知らせはページの外に置く。
+                    閉じた InfoBar も高さ 0 の要素として残り、Spacing が余計に入る（タイトルの下が ModernFlyouts より広くなる）ので、
+                    閉じているときは Collapsed にする（SettingsWindow.xaml.cs の CollapseWhenClosed）。
+                -->
+                <StackPanel Grid.Row="1" Margin="40,0,40,0" MaxWidth="1000" Spacing="8">
+                    <InfoBar x:Name="NotRunningBar"
+                             Severity="Warning"
+                             Title="{x:Bind res:Strings.NotRunning_Title}"
+                             Message="{x:Bind res:Strings.NotRunning_Message}"
+                             IsClosable="False"
+                             IsOpen="False"
+                             Visibility="Collapsed">
+                        <InfoBar.ActionButton>
+                            <Button Content="{x:Bind res:Strings.NotRunning_Start}" Click="StartResident_Click" />
+                        </InfoBar.ActionButton>
+                    </InfoBar>
+
+                    <InfoBar x:Name="ErrorBar" Severity="Error" Title="{x:Bind res:Strings.Error_Title}" IsClosable="True" IsOpen="False" Visibility="Collapsed" />
+                </StackPanel>
+
+                <Frame x:Name="ContentFrame" Grid.Row="2" Navigated="ContentFrame_Navigated" />
+            </Grid>
+        </NavigationView>
+    </Grid>
+</Window>

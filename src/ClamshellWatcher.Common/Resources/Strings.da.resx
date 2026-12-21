@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Danish）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>Indstillinger for ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>Indstillinger</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>Generelt</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>Låg</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Om</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher kører ikke</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>Lågindstillingen og NumLock skiftes ikke. Dine indstillinger er gemt og bruges, når programmet starter.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>Start</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Fejl</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>Indstillingerne kunne ikke gemmes. Se logfilen.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>Anmodningen kunne ikke sendes til ClamshellWatcher. Kontrollér, at det kører.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>ClamshellWatcher kunne ikke startes. Se logfilen.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>Ukendt</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Ja</value></data>
+  <data name="Common_No" xml:space="preserve"><value>Nej</value></data>
+  <data name="Common_On" xml:space="preserve"><value>Til</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>Fra</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>Til</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>Fra</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Annuller</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>Systemstandard</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (batteri)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS eller lignende</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>Åben</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>Lukket</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>Gør intet</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>Slumre</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>Dvale</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>Luk computeren</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>Ukendt ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (primær)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>Ekstern skærm</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>Ekstern skærm ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>Ekstern skærm</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>Ja ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>Strøm/låg</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>Strøm: {0} / låg: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>Ukendt, fordi ClamshellWatcher ikke kører.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>Status kunne ikke læses.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (kører)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (sat på pause)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>Sat på pause</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>Genoptaget</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>Ekstern skærm: {0} / strøm: {1} / låg: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>Når låget lukkes (tilsluttet): {0} (din indstilling: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * Kan ikke ændres: utilstrækkelige tilladelser</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>Status</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>Funktioner</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>Funktionsmåde</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>Yderligere indstillinger</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>Sæt på pause</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>Sat på pause</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>Holder op med at skifte lågindstillingen og NumLock. Lågindstillingen vender tilbage til din indstilling.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>Lågindstillingen og NumLock skiftes ikke. Lågindstillingen forbliver på din indstilling.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>Sæt på pause</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>Genoptag</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>Når låget lukkes (tilsluttet): {0} (din indstilling: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>Kør ved opstart</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>Starter ClamshellWatcher, når du logger på.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>Kan ikke ændres, fordi ClamshellWatcher ikke kører.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>Opstartsopgaven er ikke registreret, eller dens tilstand kan ikke læses.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Sprog</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>Åbn indstillingsvinduet igen for at anvende sproget. Meddelelser og jumplisten ændres med det samme.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>Åbn igen</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>Afslut ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>Sætter lågindstillingen tilbage til din indstilling og afslutter derefter. Programmet starter igen, næste gang du logger på.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>Afslut</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>Nulstil alle indstillinger til standard</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>Rydder indstillingerne for låg, NumLock og skærme og vender tilbage til starttilstanden. Genoptager også, hvis det er sat på pause.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>Nulstil</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>Vil du nulstille alle indstillinger?</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>Indstillingerne for låg, NumLock og skærme nulstilles til standard. Dette kan ikke fortrydes.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>Indstiller &quot;Når jeg lukker låget&quot; (tilsluttet) til &quot;Gør intet&quot;, mens en ekstern skærm er tilsluttet.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>Skift lågindstillingen</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>Indstiller &quot;Når jeg lukker låget&quot; (tilsluttet) til &quot;Gør intet&quot;, mens en ekstern skærm er tilsluttet. Sætter den tilbage til din indstilling, når skærmen frakobles.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>Når jeg lukker låget (tilsluttet)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>Din indstilling</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>Den værdi, der gendannes, når ingen ekstern skærm er tilsluttet. Hvis du ændrer den i Windows-indstillinger, følger denne med.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>Ikke ændret på grund af utilstrækkelige tilladelser. Kontrollér, at du er logget på med en administratorkonto.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>Sat på pause, så din indstilling bevares.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>Denne funktion er slået fra, så din indstilling bevares.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>Sådan fungerer det</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>Kun værdien for &quot;tilsluttet&quot; i den aktive strømstyringsplan ændres. Batteriindstillingen røres aldrig.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>Hvis den eksterne skærm frakobles, mens låget er lukket, gør ClamshellWatcher det, Windows ville gøre, når låget lukkes (slumre eller dvale). Computeren lukkes aldrig.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>Skifter NumLock efter de tilsluttede skærme.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>Skift NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>Skifter NumLock efter de tilsluttede skærme. Der skiftes kun, når de tilsluttede skærme ændres, og ved opstart, genoptagelse og oplåsning.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>Aktuel NumLock</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>Sat på pause, så NumLock skiftes ikke.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>Denne funktion er slået fra, så NumLock skiftes ikke.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>Standarder</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>Når en ekstern skærm er tilsluttet</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>Bruges, når hverken kombinationen eller en enkelt skærm har en indstilling.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>Når ingen ekstern skærm er tilsluttet</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>&quot;Gendan tidligere tilstand&quot; sætter NumLock tilbage til, som den var lige før en ekstern skærm blev tilsluttet.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>Ændr ikke</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>Gendan tidligere tilstand</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>Ikke angivet (følg andre indstillinger)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>Tilsluttede skærme</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>Søger i denne rækkefølge: kombinationsindstilling → indstilling for enkelt skærm (primær skærm først) → standard.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>Ingen ekstern skærm er tilsluttet</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>Følger indstillingen &quot;Når ingen ekstern skærm er tilsluttet&quot; ({0}).</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>Anvendt indstilling</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>Denne kombination</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>Model {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>Gemte indstillinger</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>Indstillinger for skærme og kombinationer, der ikke er tilsluttet nu. Tilsluttede kan ændres ovenfor.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>Ingen indstillinger for frakoblede skærme</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>Hvis du konfigurerer en anden skærm, kan du ændre eller slette dens indstilling her, når den er frakoblet.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>Kombination: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} skærme</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>Slet denne indstilling</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>Indstilling for ingen ekstern skærm</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>Indstilling for kombinationen &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>Indstilling for &quot;{0}&quot;</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>Indstilling for &quot;{0}&quot; (matchet efter model)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>Standard ved tilslutning</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Indstiller &quot;Når jeg lukker låget&quot; (tilsluttet) til &quot;Gør intet&quot;, mens en ekstern skærm er tilsluttet. Kan også skifte NumLock efter de tilsluttede skærme.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>Kildekode</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>Filer</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>Åbn logmappen</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>Åbn indstillingsmappen</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>Sæt på pause</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>Sæt skift af lågindstillingen og NumLock på pause</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>Genoptag</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>Genoptag skift af lågindstillingen og NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>Vis status</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>Vis den aktuelle status i en meddelelse</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>Åbn indstillinger</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>Åbn indstillingerne for ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher kører ikke</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>Start det fra ClamshellWatcher i menuen Start.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>Lågindstillingen kan ikke ændres</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>Utilstrækkelige tilladelser. Kontrollér, at du er logget på med en administratorkonto.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>Computeren blev ikke lukket</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>&quot;Når jeg lukker låget&quot; er indstillet til &quot;Luk computeren&quot;, så det blev ikke gjort automatisk.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>Kunne ikke gå i dvale. Kontrollér, at dvale ikke er slået fra.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>Kunne hverken gå i slumre eller dvale. Se logfilen.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>&quot;Kør ved opstart&quot; kunne ikke ændres</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>Tilladelserne er utilstrækkelige, eller opgaven er ikke registreret. Kontrollér, at du er logget på med en administratorkonto.</value></data>
+</root>

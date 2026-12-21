@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ClamshellWatcher の文言（Persian）。
+  キーは Strings.resx とそろえる。{0} などは string.Format で埋める位置。
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Window_Title" xml:space="preserve"><value>تنظیمات ClamshellWatcher</value></data>
+  <data name="Window_Subtitle" xml:space="preserve"><value>تنظیمات</value></data>
+  <data name="Nav_General" xml:space="preserve"><value>عمومی</value></data>
+  <data name="Nav_Lid" xml:space="preserve"><value>درب</value></data>
+  <data name="Nav_NumLock" xml:space="preserve"><value>NumLock</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>درباره</value></data>
+  <data name="NotRunning_Title" xml:space="preserve"><value>ClamshellWatcher در حال اجرا نیست</value></data>
+  <data name="NotRunning_Message" xml:space="preserve"><value>تنظیم درب و NumLock تغییر نخواهند کرد. تنظیمات شما ذخیره شده‌اند و هنگام شروع استفاده خواهند شد.</value></data>
+  <data name="NotRunning_Start" xml:space="preserve"><value>شروع</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>خطا</value></data>
+  <data name="Error_SaveFailed" xml:space="preserve"><value>ذخیره تنظیمات ممکن نشد. گزارش را بررسی کنید.</value></data>
+  <data name="Error_SendFailed" xml:space="preserve"><value>ارسال درخواست به ClamshellWatcher ممکن نشد. مطمئن شوید که در حال اجرا است.</value></data>
+  <data name="Error_StartFailed" xml:space="preserve"><value>شروع ClamshellWatcher ممکن نشد. گزارش را بررسی کنید.</value></data>
+  <data name="Common_Unknown" xml:space="preserve"><value>نامشخص</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>بله</value></data>
+  <data name="Common_No" xml:space="preserve"><value>خیر</value></data>
+  <data name="Common_On" xml:space="preserve"><value>روشن</value></data>
+  <data name="Common_Off" xml:space="preserve"><value>خاموش</value></data>
+  <data name="Common_Enabled" xml:space="preserve"><value>روشن</value></data>
+  <data name="Common_Disabled" xml:space="preserve"><value>خاموش</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>لغو</value></data>
+  <data name="Language_SystemDefault" xml:space="preserve"><value>پیش‌فرض سیستم</value></data>
+  <data name="Power_Ac" xml:space="preserve"><value>AC</value></data>
+  <data name="Power_Battery" xml:space="preserve"><value>DC (باتری)</value></data>
+  <data name="Power_ShortTerm" xml:space="preserve"><value>UPS یا مشابه</value></data>
+  <data name="Lid_Open" xml:space="preserve"><value>باز</value></data>
+  <data name="Lid_Closed" xml:space="preserve"><value>بسته</value></data>
+  <data name="LidAction_DoNothing" xml:space="preserve"><value>هیچ کاری انجام نده</value></data>
+  <data name="LidAction_Sleep" xml:space="preserve"><value>خواب</value></data>
+  <data name="LidAction_Hibernate" xml:space="preserve"><value>خواب زمستانی</value></data>
+  <data name="LidAction_ShutDown" xml:space="preserve"><value>خاموش کردن</value></data>
+  <data name="LidAction_Other" xml:space="preserve"><value>نامشخص ({0})</value></data>
+  <data name="Monitor_Primary" xml:space="preserve"><value>{0} (اصلی)</value></data>
+  <data name="Monitor_Unnamed" xml:space="preserve"><value>نمایشگر خارجی</value></data>
+  <data name="Monitor_UnnamedWithModel" xml:space="preserve"><value>نمایشگر خارجی ({0})</value></data>
+  <data name="Status_ExternalDisplay" xml:space="preserve"><value>نمایشگر خارجی</value></data>
+  <data name="Status_ExternalCount" xml:space="preserve"><value>بله ({0})</value></data>
+  <data name="Status_PowerLid" xml:space="preserve"><value>برق / درب</value></data>
+  <data name="Status_PowerLidValue" xml:space="preserve"><value>برق: {0} / درب: {1}</value></data>
+  <data name="Status_NotRunning" xml:space="preserve"><value>نامشخص، زیرا ClamshellWatcher در حال اجرا نیست.</value></data>
+  <data name="Status_ReadFailed" xml:space="preserve"><value>خواندن وضعیت ممکن نشد.</value></data>
+  <data name="Status_TitleRunning" xml:space="preserve"><value>ClamshellWatcher (در حال اجرا)</value></data>
+  <data name="Status_TitlePaused" xml:space="preserve"><value>ClamshellWatcher (مکث‌شده)</value></data>
+  <data name="Status_TitlePausedNow" xml:space="preserve"><value>مکث شد</value></data>
+  <data name="Status_TitleResumedNow" xml:space="preserve"><value>ازسرگیری شد</value></data>
+  <data name="Status_Line1" xml:space="preserve"><value>نمایشگر خارجی: {0} / برق: {1} / درب: {2}</value></data>
+  <data name="Status_Line2" xml:space="preserve"><value>هنگام بستن درب (متصل به برق): {0} (تنظیم شما: {1})</value></data>
+  <data name="Status_AccessDeniedSuffix" xml:space="preserve"><value> * امکان تغییر نیست: مجوزهای ناکافی</value></data>
+  <data name="General_StatusHeader" xml:space="preserve"><value>وضعیت</value></data>
+  <data name="General_FeaturesHeader" xml:space="preserve"><value>ویژگی‌ها</value></data>
+  <data name="General_BehaviorHeader" xml:space="preserve"><value>رفتار</value></data>
+  <data name="General_AdditionalHeader" xml:space="preserve"><value>تنظیمات بیشتر</value></data>
+  <data name="General_PauseHeader" xml:space="preserve"><value>مکث</value></data>
+  <data name="General_PausedHeader" xml:space="preserve"><value>مکث‌شده</value></data>
+  <data name="General_PauseDescription" xml:space="preserve"><value>تغییر تنظیم درب و NumLock را متوقف می‌کند. تنظیم درب به تنظیم شما برمی‌گردد.</value></data>
+  <data name="General_PausedDescription" xml:space="preserve"><value>تنظیم درب و NumLock تغییر نمی‌کنند. تنظیم درب روی تنظیم شما باقی می‌ماند.</value></data>
+  <data name="General_PauseButton" xml:space="preserve"><value>مکث</value></data>
+  <data name="General_ResumeButton" xml:space="preserve"><value>ازسرگیری</value></data>
+  <data name="General_LidSummary" xml:space="preserve"><value>هنگام بستن درب (متصل به برق): {0} (تنظیم شما: {1})</value></data>
+  <data name="General_NumLockSummary" xml:space="preserve"><value>NumLock: {0} ({1}: {2})</value></data>
+  <data name="General_AutoStart" xml:space="preserve"><value>اجرا هنگام راه‌اندازی</value></data>
+  <data name="General_AutoStartDescription" xml:space="preserve"><value>هنگام ورود به سیستم، ClamshellWatcher را شروع می‌کند.</value></data>
+  <data name="General_AutoStartNotRunning" xml:space="preserve"><value>قابل تغییر نیست، زیرا ClamshellWatcher در حال اجرا نیست.</value></data>
+  <data name="General_AutoStartUnavailable" xml:space="preserve"><value>وظیفه راه‌اندازی ثبت نشده است یا وضعیت آن قابل خواندن نیست.</value></data>
+  <data name="General_Language" xml:space="preserve"><value>زبان</value></data>
+  <data name="General_LanguageRestart" xml:space="preserve"><value>برای اعمال زبان، پنجره تنظیمات را دوباره باز کنید. اعلان‌ها و فهرست پرش بلافاصله تغییر می‌کنند.</value></data>
+  <data name="General_LanguageRestartButton" xml:space="preserve"><value>باز کردن دوباره</value></data>
+  <data name="General_Exit" xml:space="preserve"><value>خروج از ClamshellWatcher</value></data>
+  <data name="General_ExitDescription" xml:space="preserve"><value>تنظیم درب را به تنظیم شما برمی‌گرداند و سپس خارج می‌شود. دفعه بعد که وارد سیستم شوید، دوباره شروع می‌شود.</value></data>
+  <data name="General_ExitButton" xml:space="preserve"><value>خروج</value></data>
+  <data name="General_Reset" xml:space="preserve"><value>بازنشانی همه تنظیمات به پیش‌فرض</value></data>
+  <data name="General_ResetDescription" xml:space="preserve"><value>تنظیمات درب، NumLock و نمایشگرها را پاک می‌کند و به حالت اولیه برمی‌گرداند. اگر مکث شده باشد، آن را نیز از سر می‌گیرد.</value></data>
+  <data name="General_ResetButton" xml:space="preserve"><value>بازنشانی</value></data>
+  <data name="General_ResetConfirmTitle" xml:space="preserve"><value>همه تنظیمات بازنشانی شوند؟</value></data>
+  <data name="General_ResetConfirmMessage" xml:space="preserve"><value>تنظیمات درب، NumLock و نمایشگرها به پیش‌فرض برمی‌گردند. این کار قابل واگرد نیست.</value></data>
+  <data name="Lid_Description" xml:space="preserve"><value>تا زمانی که نمایشگر خارجی متصل است، «وقتی درب را می‌بندم» (متصل به برق) را روی «هیچ کاری انجام نده» تنظیم می‌کند.</value></data>
+  <data name="Lid_Switch" xml:space="preserve"><value>تغییر تنظیم درب</value></data>
+  <data name="Lid_SwitchDescription" xml:space="preserve"><value>تا زمانی که نمایشگر خارجی متصل است، «وقتی درب را می‌بندم» (متصل به برق) را روی «هیچ کاری انجام نده» تنظیم می‌کند. هنگام قطع اتصال نمایشگر، آن را به تنظیم شما برمی‌گرداند.</value></data>
+  <data name="Lid_Current" xml:space="preserve"><value>وقتی درب را می‌بندم (متصل به برق)</value></data>
+  <data name="Lid_Baseline" xml:space="preserve"><value>تنظیم شما</value></data>
+  <data name="Lid_BaselineDescription" xml:space="preserve"><value>مقداری که وقتی نمایشگر خارجی متصل نیست بازیابی می‌شود. اگر آن را در تنظیمات Windows تغییر دهید، این مقدار نیز از آن پیروی می‌کند.</value></data>
+  <data name="Lid_AccessDenied" xml:space="preserve"><value>به دلیل مجوزهای ناکافی تغییر نکرد. مطمئن شوید با حساب سرپرست وارد شده‌اید.</value></data>
+  <data name="Lid_Paused" xml:space="preserve"><value>مکث شده است، بنابراین تنظیم شما حفظ می‌شود.</value></data>
+  <data name="Lid_Disabled" xml:space="preserve"><value>این ویژگی خاموش است، بنابراین تنظیم شما حفظ می‌شود.</value></data>
+  <data name="Lid_HowItWorksHeader" xml:space="preserve"><value>نحوه کار</value></data>
+  <data name="Lid_HowItWorks1" xml:space="preserve"><value>فقط مقدار «متصل به برق» در طرح انرژی فعال تغییر می‌کند. تنظیم باتری هرگز تغییر نمی‌کند.</value></data>
+  <data name="Lid_HowItWorks2" xml:space="preserve"><value>اگر نمایشگر خارجی در حالی که درب بسته است قطع شود، ClamshellWatcher همان کاری را انجام می‌دهد که Windows هنگام بستن درب انجام می‌داد (خواب یا خواب زمستانی). هرگز سیستم را خاموش نمی‌کند.</value></data>
+  <data name="NumLock_Description" xml:space="preserve"><value>NumLock را متناسب با نمایشگرهای متصل تغییر می‌دهد.</value></data>
+  <data name="NumLock_Switch" xml:space="preserve"><value>تغییر NumLock</value></data>
+  <data name="NumLock_SwitchDescription" xml:space="preserve"><value>NumLock را متناسب با نمایشگرهای متصل تغییر می‌دهد. فقط هنگام تغییر نمایشگرهای متصل و هنگام راه‌اندازی، ازسرگیری و باز کردن قفل تغییر می‌دهد.</value></data>
+  <data name="NumLock_Current" xml:space="preserve"><value>NumLock فعلی</value></data>
+  <data name="NumLock_Paused" xml:space="preserve"><value>مکث شده است، بنابراین NumLock تغییر نمی‌کند.</value></data>
+  <data name="NumLock_Disabled" xml:space="preserve"><value>این ویژگی خاموش است، بنابراین NumLock تغییر نمی‌کند.</value></data>
+  <data name="NumLock_SourceValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="NumLock_DefaultsHeader" xml:space="preserve"><value>پیش‌فرض‌ها</value></data>
+  <data name="NumLock_ConnectedDefault" xml:space="preserve"><value>وقتی نمایشگر خارجی متصل است</value></data>
+  <data name="NumLock_ConnectedDefaultDescription" xml:space="preserve"><value>وقتی نه ترکیب و نه هیچ نمایشگر تکی تنظیمی ندارد، استفاده می‌شود.</value></data>
+  <data name="NumLock_Disconnected" xml:space="preserve"><value>وقتی نمایشگر خارجی متصل نیست</value></data>
+  <data name="NumLock_DisconnectedDescription" xml:space="preserve"><value>«بازیابی حالت قبلی» NumLock را به حالتی برمی‌گرداند که درست پیش از اتصال نمایشگر خارجی داشت.</value></data>
+  <data name="NumLock_Keep" xml:space="preserve"><value>تغییر نده</value></data>
+  <data name="NumLock_Restore" xml:space="preserve"><value>بازیابی حالت قبلی</value></data>
+  <data name="NumLock_RuleUnset" xml:space="preserve"><value>تنظیم نشده (پیروی از تنظیمات دیگر)</value></data>
+  <data name="NumLock_CurrentMonitorsHeader" xml:space="preserve"><value>نمایشگرهای متصل</value></data>
+  <data name="NumLock_CurrentMonitorsHint" xml:space="preserve"><value>به این ترتیب جستجو می‌کند: تنظیم ترکیب ← تنظیم نمایشگر تکی (ابتدا نمایشگر اصلی) ← پیش‌فرض.</value></data>
+  <data name="NumLock_NoMonitors" xml:space="preserve"><value>هیچ نمایشگر خارجی متصل نیست</value></data>
+  <data name="NumLock_NoMonitorsDescription" xml:space="preserve"><value>از تنظیم «وقتی نمایشگر خارجی متصل نیست» ({0}) پیروی می‌کند.</value></data>
+  <data name="NumLock_InUse" xml:space="preserve"><value>تنظیم در حال استفاده</value></data>
+  <data name="NumLock_ThisCombination" xml:space="preserve"><value>این ترکیب</value></data>
+  <data name="NumLock_Model" xml:space="preserve"><value>مدل {0}</value></data>
+  <data name="NumLock_RulesHeader" xml:space="preserve"><value>تنظیمات ذخیره‌شده</value></data>
+  <data name="NumLock_RulesHint" xml:space="preserve"><value>تنظیمات نمایشگرها و ترکیب‌هایی که اکنون متصل نیستند. موارد متصل را می‌توانید در بالا تغییر دهید.</value></data>
+  <data name="NumLock_NoRules" xml:space="preserve"><value>تنظیمی برای نمایشگرهای قطع‌شده وجود ندارد</value></data>
+  <data name="NumLock_NoRulesDescription" xml:space="preserve"><value>اگر نمایشگر دیگری را تنظیم کنید، پس از قطع اتصال آن می‌توانید تنظیمش را اینجا تغییر دهید یا حذف کنید.</value></data>
+  <data name="NumLock_CombinationRule" xml:space="preserve"><value>ترکیب: {0}</value></data>
+  <data name="NumLock_MonitorCount" xml:space="preserve"><value>{0} نمایشگر</value></data>
+  <data name="NumLock_DeleteRule" xml:space="preserve"><value>حذف این تنظیم</value></data>
+  <data name="NumLockSource_Disconnected" xml:space="preserve"><value>تنظیم برای حالت بدون نمایشگر خارجی</value></data>
+  <data name="NumLockSource_Combination" xml:space="preserve"><value>تنظیم برای ترکیب «{0}»</value></data>
+  <data name="NumLockSource_Monitor" xml:space="preserve"><value>تنظیم برای «{0}»</value></data>
+  <data name="NumLockSource_MonitorModel" xml:space="preserve"><value>تنظیم برای «{0}» (مطابقت بر اساس مدل)</value></data>
+  <data name="NumLockSource_ConnectedDefault" xml:space="preserve"><value>پیش‌فرض هنگام اتصال</value></data>
+  <data name="About_Description" xml:space="preserve"><value>تا زمانی که نمایشگر خارجی متصل است، «وقتی درب را می‌بندم» (متصل به برق) را روی «هیچ کاری انجام نده» تنظیم می‌کند. همچنین می‌تواند NumLock را متناسب با نمایشگرهای متصل تغییر دهد.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>نسخه: {0}</value></data>
+  <data name="About_SourceCode" xml:space="preserve"><value>کد منبع</value></data>
+  <data name="About_SourceCodeDescription" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="About_FilesHeader" xml:space="preserve"><value>فایل‌ها</value></data>
+  <data name="About_OpenLogs" xml:space="preserve"><value>باز کردن پوشه گزارش‌ها</value></data>
+  <data name="About_OpenData" xml:space="preserve"><value>باز کردن پوشه تنظیمات</value></data>
+  <data name="JumpList_Pause" xml:space="preserve"><value>مکث</value></data>
+  <data name="JumpList_PauseDescription" xml:space="preserve"><value>مکث در تغییر تنظیم درب و NumLock</value></data>
+  <data name="JumpList_Resume" xml:space="preserve"><value>ازسرگیری</value></data>
+  <data name="JumpList_ResumeDescription" xml:space="preserve"><value>ازسرگیری تغییر تنظیم درب و NumLock</value></data>
+  <data name="JumpList_Status" xml:space="preserve"><value>نمایش وضعیت</value></data>
+  <data name="JumpList_StatusDescription" xml:space="preserve"><value>نمایش وضعیت فعلی در یک اعلان</value></data>
+  <data name="JumpList_Settings" xml:space="preserve"><value>باز کردن تنظیمات</value></data>
+  <data name="JumpList_SettingsDescription" xml:space="preserve"><value>باز کردن تنظیمات ClamshellWatcher</value></data>
+  <data name="Notify_NotRunningTitle" xml:space="preserve"><value>ClamshellWatcher در حال اجرا نیست</value></data>
+  <data name="Notify_NotRunning" xml:space="preserve"><value>آن را از ClamshellWatcher در منوی شروع اجرا کنید.</value></data>
+  <data name="Notify_AccessDeniedTitle" xml:space="preserve"><value>تغییر تنظیم درب ممکن نیست</value></data>
+  <data name="Notify_AccessDenied" xml:space="preserve"><value>مجوزهای ناکافی. مطمئن شوید با حساب سرپرست وارد شده‌اید.</value></data>
+  <data name="Notify_ShutDownSkippedTitle" xml:space="preserve"><value>خاموش نشد</value></data>
+  <data name="Notify_ShutDownSkipped" xml:space="preserve"><value>«وقتی درب را می‌بندم» روی «خاموش کردن» تنظیم شده است، بنابراین به‌طور خودکار انجام نشد.</value></data>
+  <data name="Notify_HibernateFailed" xml:space="preserve"><value>رفتن به خواب زمستانی ممکن نشد. مطمئن شوید که خواب زمستانی خاموش نیست.</value></data>
+  <data name="Notify_SleepFailed" xml:space="preserve"><value>رفتن به خواب یا خواب زمستانی ممکن نشد. گزارش را بررسی کنید.</value></data>
+  <data name="Notify_AutoStartFailedTitle" xml:space="preserve"><value>تغییر «اجرا هنگام راه‌اندازی» ممکن نشد</value></data>
+  <data name="Notify_AutoStartFailed" xml:space="preserve"><value>مجوزها ناکافی هستند یا وظیفه ثبت نشده است. مطمئن شوید با حساب سرپرست وارد شده‌اید.</value></data>
+</root>
